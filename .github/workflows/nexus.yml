@@ -14,6 +14,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -28,10 +30,13 @@ jobs:
           ZYLA_API_KEY: ${{ secrets.ZYLA_API_KEY }}
         run: python nexus_data.py
 
+      - name: Run NEXUS Engine
+        run: python nexus_engine.py
+
       - name: Save market data
         run: |
           git config user.name "NEXUS Bot"
           git config user.email "nexus-bot@users.noreply.github.com"
           git add docs/data/
-          git diff --cached --quiet || git commit -m "Update NEXUS market data"
+          git diff --cached --quiet || git commit -m "Update NEXUS market intelligence"
           git push
