@@ -3,408 +3,496 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NEXUS MARKET FLOW 2.0</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXUS | ODDS MOVEMENT</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#05070c;color:#e8efff;font-family:Arial,sans-serif}
-header{min-height:76px;background:#0b1220;border-bottom:1px solid #1b3150;padding:15px 25px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:20px 25px;background:#0b1220;border-bottom:1px solid #20334e;display:flex;justify-content:space-between;align-items:center;gap:12px}
 .logo{font-size:23px;font-weight:900;letter-spacing:3px}
 .logo span{color:#249bff}
 .status{font-size:12px;color:#39d99b}
-.layout{display:flex;min-height:calc(100vh - 76px)}
-nav{width:220px;flex-shrink:0;background:#09101c;padding:20px 12px;border-right:1px solid #17263b}
-nav button{display:block;width:100%;padding:13px;margin:4px 0;background:transparent;color:#9eacc2;border:0;text-align:left;border-radius:7px;cursor:pointer}
-nav button:hover,nav button.active{background:#142744;color:#39baff}
-main{flex:1;padding:25px;min-width:0;overflow:hidden}
-h2{font-size:19px;color:#42baff;margin-top:8px}
-h3{font-size:15px;color:#42baff}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:15px;margin-bottom:25px}
+main{max-width:1450px;margin:auto;padding:25px}
+h2{font-size:17px;color:#42baff}
+h3{font-size:14px;color:#9eacc2}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}
 .card,.panel{background:#101a2b;border:1px solid #20334e;border-radius:10px;padding:18px}
-.panel{margin-bottom:20px;overflow-x:auto}
-.card small{color:#8e9db5}
-.value{font-size:27px;font-weight:bold;color:#36baff;margin-top:12px}
-table{width:100%;border-collapse:collapse;font-size:13px;min-width:650px}
-th,td{text-align:left;padding:12px;border-bottom:1px solid #25334a;white-space:nowrap}
+.card small{color:#8e9db5;font-size:11px}
+.value{font-size:25px;color:#39baff;font-weight:bold;margin-top:10px}
+.controls{display:grid;grid-template-columns:2fr 1.3fr 1.3fr;gap:12px}
+label{display:block;color:#9eacc2;font-size:11px;margin-bottom:7px}
+select,input{width:100%;padding:12px;background:#080f1c;border:1px solid #30445f;border-radius:6px;color:white}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.stat{background:#091322;border:1px solid #20334e;padding:15px;border-radius:8px}
+.stat small{display:block;color:#8e9db5;font-size:11px}
+.stat strong{display:block;margin-top:8px;font-size:22px}
+.positive{color:#39d99b}
+.negative{color:#ff7373}
+.chart-wrap{height:360px;position:relative;width:100%}
+canvas{width:100%;height:100%;display:block}
+.chart-empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;color:#8493aa;padding:20px;pointer-events:none}
+table{width:100%;border-collapse:collapse;min-width:650px;font-size:12px}
+th,td{text-align:left;padding:12px;border-bottom:1px solid #25334a}
 th{color:#8da3c0}
-.empty{text-align:center;color:#8493aa;padding:30px}
-input,select{background:#080f1c;border:1px solid #30445f;border-radius:6px;padding:11px;color:white;width:100%;margin:7px 0 15px}
-label{color:#9eacc2;font-size:12px}
-.action{background:#1679d3;border:0;padding:11px 17px;color:white;border-radius:6px;cursor:pointer}
-.result{font-size:19px;color:#39baff;margin-top:15px}
-.page{display:none}
-.page.active{display:block}
-.toolbar{display:grid;grid-template-columns:2fr 1fr;gap:10px}
-.tag{display:inline-block;padding:5px 8px;border-radius:5px;background:#142744;color:#53bdff;font-size:11px}
-.green{color:#39d99b}
-.red{color:#ff7373}
-.muted{color:#8493aa}
-footer{color:#64758d;font-size:11px;margin-top:30px}
-@media(max-width:700px){
- .layout{display:block}
- nav{width:100%;display:flex;overflow-x:auto;padding:8px}
- nav button{min-width:130px}
- main{padding:14px}
- header{padding:14px}
+td{color:#dce7fa}
+button{background:#1679d3;border:0;padding:8px 12px;color:white;border-radius:5px;cursor:pointer}
+.table-wrap{overflow-x:auto}
+.muted{color:#8493aa;font-size:12px}
+footer{padding:20px;color:#64758d;text-align:center;font-size:11px}
+@media(max-width:750px){
+ main{padding:13px}
+ header{padding:15px}
  .logo{font-size:17px}
- .toolbar{grid-template-columns:1fr}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .controls{grid-template-columns:1fr}
+ .stats{grid-template-columns:1fr}
+ .chart-wrap{height:280px}
 }
 </style>
 </head>
 <body>
-
 <header>
- <div class="logo">NEXUS <span>MARKET FLOW</span></div>
- <div id="systemStatus" class="status">● CONNECTING...</div>
+ <div class="logo">NEXUS <span>ODDS MOVEMENT</span></div>
+ <div id="status" class="status">● CONNECTING</div>
 </header>
 
-<div class="layout">
-<nav>
- <button class="active" onclick="showPage('dashboard',this)">Dashboard</button>
- <button onclick="showPage('live',this)">Live Scanner</button>
- <button onclick="showPage('prematch',this)">Prematch Scanner</button>
- <button onclick="showPage('wrong',this)">Wrong Lines</button>
- <button onclick="showPage('drops',this)">Dropping Odds</button>
- <button onclick="showPage('steam',this)">Steam Moves</button>
- <button onclick="showPage('ev',this)">+EV Scanner</button>
- <button onclick="showPage('calculators',this)">Calculators</button>
- <button onclick="showPage('clv',this)">CLV Tracker</button>
- <button onclick="showPage('history',this)">History</button>
- <button onclick="showPage('settings',this)">Settings</button>
-</nav>
-
 <main>
+ <h2>ODDS MOVEMENT TERMINAL</h2>
 
-<section id="dashboard" class="page active">
-<h2>MARKET OVERVIEW</h2>
-<div class="grid">
- <div class="card"><small>LIVE MATCHES</small><div class="value" id="liveCount">--</div></div>
- <div class="card"><small>PREMATCH MATCHES</small><div class="value" id="prematchCount">--</div></div>
- <div class="card"><small>ODDS DROPS</small><div class="value" id="dropCount">--</div></div>
- <div class="card"><small>MARKET SELECTIONS</small><div class="value" id="selectionCount">--</div></div>
-</div>
+ <div class="grid">
+  <div class="card"><small>LIVE MATCHES</small><div class="value" id="liveCount">--</div></div>
+  <div class="card"><small>PREMATCH MATCHES</small><div class="value" id="preCount">--</div></div>
+  <div class="card"><small>TRACKED SELECTIONS</small><div class="value" id="selectionCount">--</div></div>
+  <div class="card"><small>HISTORY RECORDS</small><div class="value" id="snapshotCount">--</div></div>
+ </div>
 
-<div class="panel">
-<h2>LIVE MARKET SCANNER</h2>
-<table>
-<thead><tr><th>Match</th><th>Score</th><th>Market</th><th>Selection</th><th>Odds</th></tr></thead>
-<tbody id="dashboardTable"><tr><td colspan="5" class="empty">Loading data...</td></tr></tbody>
-</table>
-</div>
+ <div class="panel">
+  <h2>SELECT MARKET</h2>
+  <div class="controls">
+   <div>
+    <label>MATCH</label>
+    <select id="matchSelect"></select>
+   </div>
+   <div>
+    <label>MARKET</label>
+    <select id="marketSelect"></select>
+   </div>
+   <div>
+    <label>SELECTION</label>
+    <select id="selectionSelect"></select>
+   </div>
+  </div>
 
-<div class="panel">
-<h2>SYSTEM INFORMATION</h2>
-<p>Provider: <strong>Stoiximan</strong></p>
-<p>Football data: <strong id="footballStatus">Loading...</strong></p>
-<p>Last update: <strong id="lastUpdate">--</strong></p>
-<p>Strong signals: <span class="muted">Not yet configured</span></p>
-</div>
-</section>
+  <div class="stats">
+   <div class="stat"><small>OPENING ODDS</small><strong id="opening">--</strong></div>
+   <div class="stat"><small>CURRENT ODDS</small><strong id="current">--</strong></div>
+   <div class="stat"><small>ODDS MOVEMENT</small><strong id="movement">--</strong></div>
+  </div>
+ </div>
 
-<section id="live" class="page">
-<h2>LIVE SCANNER</h2>
-<div class="panel">
-<div class="toolbar">
-<input id="liveSearch" placeholder="Search team, league or market..." oninput="renderMatches('live')">
-<select id="liveMarket" onchange="renderMatches('live')"><option value="">All markets</option></select>
-</div>
-<div id="liveTable"></div>
-</div>
-</section>
+ <div class="panel">
+  <h2>ODDS HISTORY CHART</h2>
+  <p class="muted">Horizontal axis: recording time | Vertical axis: decimal odds</p>
+  <div class="chart-wrap">
+   <canvas id="chart"></canvas>
+   <div id="chartEmpty" class="chart-empty">Select a market to view its odds history.</div>
+  </div>
+  <p class="muted" id="chartInfo">Waiting for historical data...</p>
+ </div>
 
-<section id="prematch" class="page">
-<h2>PREMATCH SCANNER</h2>
-<div class="panel">
-<div class="toolbar">
-<input id="prematchSearch" placeholder="Search team, league or market..." oninput="renderMatches('prematch')">
-<select id="prematchMarket" onchange="renderMatches('prematch')"><option value="">All markets</option></select>
-</div>
-<div id="prematchTable"></div>
-</div>
-</section>
+ <div class="panel">
+  <h2>AVAILABLE ODDS</h2>
+  <div class="table-wrap">
+   <table>
+    <thead>
+     <tr><th>Match</th><th>Market</th><th>Selection</th><th>Odds</th><th>History</th></tr>
+    </thead>
+    <tbody id="oddsTable">
+     <tr><td colspan="5">Loading...</td></tr>
+    </tbody>
+   </table>
+  </div>
+ </div>
 
-<section id="wrong" class="page">
-<h2>WRONG LINE DETECTOR</h2>
-<div class="panel">
-<p>Stoiximan odds are loaded. To detect genuinely incorrect lines, NEXUS also needs independent bookmaker odds or a reliable external fair-odds reference.</p>
-<p class="muted">No unverified value bets will be displayed as opportunities.</p>
-<span class="tag">EXTERNAL COMPARISON REQUIRED</span>
-</div>
-</section>
-
-<section id="drops" class="page">
-<h2>DROPPING ODDS</h2>
-<div class="panel">
-<p class="muted">Historical odds movements detected by comparing the latest snapshot with the previous snapshot.</p>
-<div id="dropsTable"></div>
-</div>
-</section>
-
-<section id="steam" class="page">
-<h2>STEAM MOVES</h2>
-<div class="panel">
-<p>Steam movement analysis requires synchronized odds from multiple independent bookmakers.</p>
-<span class="tag">AWAITING MULTI-BOOKMAKER DATA</span>
-</div>
-</section>
-
-<section id="ev" class="page">
-<h2>+EV SCANNER</h2>
-<div class="panel">
-<p>Positive expected value requires an independent fair probability estimate and a comparable Stoiximan price.</p>
-<span class="tag">AWAITING FAIR ODDS DATA</span>
-</div>
-</section>
-
-<section id="calculators" class="page">
-<h2>VALUE CALCULATORS</h2>
-<div class="grid">
-<div class="panel">
-<h3>EV CALCULATOR</h3>
-<label>Odds</label>
-<input id="evOdds" type="number" step="0.01" value="2.10">
-<label>Estimated probability (%)</label>
-<input id="evProb" type="number" step="0.1" value="55">
-<label>Stake (€)</label>
-<input id="evStake" type="number" value="10">
-<button class="action" onclick="calculateEV()">Calculate EV</button>
-<div class="result" id="evResult">--</div>
-</div>
-<div class="panel">
-<h3>NO-VIG CALCULATOR</h3>
-<label>Home odds</label>
-<input id="homeOdds" type="number" step="0.01" value="2.00">
-<label>Draw odds</label>
-<input id="drawOdds" type="number" step="0.01" value="3.40">
-<label>Away odds</label>
-<input id="awayOdds" type="number" step="0.01" value="3.80">
-<button class="action" onclick="calculateNoVig()">Calculate No-Vig</button>
-<div class="result" id="noVigResult">--</div>
-</div>
-</div>
-</section>
-
-<section id="clv" class="page">
-<h2>CLV TRACKER</h2>
-<div class="panel">
-<p>Closing Line Value tracking requires stored entry odds and a later closing-odds snapshot.</p>
-<span class="tag">HISTORICAL TRACKING REQUIRED</span>
-</div>
-</section>
-
-<section id="history" class="page">
-<h2>MARKET HISTORY</h2>
-<div class="panel">
-<p>Current market snapshot and detected odds movements.</p>
-<div id="historyInfo" class="muted">Loading history...</div>
-</div>
-</section>
-
-<section id="settings" class="page">
-<h2>SYSTEM SETTINGS</h2>
-<div class="panel">
-<p>Scanner: LIVE + PREMATCH</p>
-<p>Target bookmaker: STOIXIMAN</p>
-<p>Data provider: Zyla Stoiximan API</p>
-<p>Engine: NEXUS MARKET ENGINE</p>
-<p>Deployment: GitHub Actions + GitHub Pages</p>
-<p>Data source: <code>docs/data/normalized.json</code></p>
-<p>Refresh: Reload dashboard to fetch the latest published data.</p>
-</div>
-</section>
-
-<footer>NEXUS MARKET FLOW 2.0 | STOIXIMAN MARKET INTELLIGENCE</footer>
+ <div class="panel">
+  <h2>DATA INFORMATION</h2>
+  <p class="muted">Provider: Stoiximan</p>
+  <p class="muted">Last update: <span id="lastUpdate">--</span></p>
+  <p class="muted">Last history recording: <span id="historyUpdate">--</span></p>
+  <p class="muted">Each successful scan adds a timestamped odds snapshot. Historical points are not invented.</p>
+ </div>
 </main>
-</div>
+
+<footer>NEXUS MARKET FLOW | ODDS MOVEMENT TERMINAL</footer>
 
 <script>
-let nexusData = null;
-let allMatches = [];
-let allDrops = [];
+let marketData=null;
+let historyData=null;
+let matches=[];
+let selectionsByKey={};
 
-function showPage(id,button){
- document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
- document.getElementById(id).classList.add('active');
- document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
- button.classList.add('active');
- if(id==='live') renderMatches('live');
- if(id==='prematch') renderMatches('prematch');
- if(id==='drops') renderDrops();
-}
+const $=id=>document.getElementById(id);
 
-function escapeHTML(value){
- return String(value ?? '').replace(/[&<>"']/g,c=>({
+function safe(value){
+ return String(value??'').replace(/[&<>"']/g,c=>({
   '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
  }[c]));
 }
 
-function formatOdds(value){
+function oddsFormat(value){
  const n=Number(value);
  return Number.isFinite(n)&&n>1?n.toFixed(2):'--';
 }
 
-function scoreText(score){
- if(!score || typeof score!=='object') return '--';
- const home=score.home ?? '';
- const away=score.away ?? '';
- return home!=='' || away!=='' ? `${home} - ${away}` : '--';
+function localTime(value){
+ const date=new Date(value);
+ if(Number.isNaN(date.getTime())) return String(value);
+ return date.toLocaleString([],{
+  day:'2-digit',month:'2-digit',
+  hour:'2-digit',minute:'2-digit'
+ });
 }
 
-function buildRows(matches){
- let rows=[];
- (matches||[]).forEach(match=>{
+function matchLabel(match){
+ return `${match.home} - ${match.away}`;
+}
+
+function selectionKey(match,market,selection){
+ return [
+  match.mode,match.event_id,market.id,selection.id
+ ].join('|');
+}
+
+function allRows(){
+ const rows=[];
+ matches.forEach(match=>{
   (match.markets||[]).forEach(market=>{
    (market.selections||[]).forEach(selection=>{
-    rows.push({match,market,selection});
+    const key=selectionKey(match,market,selection);
+    const row={key,match,market,selection};
+    rows.push(row);
+    selectionsByKey[key]=row;
    });
   });
  });
  return rows;
 }
 
-function renderTable(rows){
- if(!rows.length) return '<div class="empty">No market data available.</div>';
- let html='<table><thead><tr><th>Match</th><th>League</th><th>Score</th><th>Market</th><th>Selection</th><th>Odds</th></tr></thead><tbody>';
- rows.forEach(({match,market,selection})=>{
-  html+=`<tr>
-   <td><strong>${escapeHTML(match.home)} - ${escapeHTML(match.away)}</strong></td>
-   <td>${escapeHTML(match.league||'--')}</td>
-   <td>${escapeHTML(scoreText(match.score))}</td>
-   <td>${escapeHTML(market.name)}</td>
-   <td>${escapeHTML(selection.name||selection.full_name)}</td>
-   <td class="green"><strong>${formatOdds(selection.odds)}</strong></td>
-  </tr>`;
- });
- html+='</tbody></table>';
- return html;
-}
+function populateMatches(){
+ const select=$('matchSelect');
+ const old=select.value;
+ select.innerHTML='';
 
-function renderMatches(mode){
- if(!nexusData) return;
- const live=mode==='live';
- const matches=allMatches.filter(m=>Boolean(m.is_live)===live);
- const search=(document.getElementById(mode+'Search')?.value||'').toLowerCase();
- const marketFilter=document.getElementById(mode+'Market')?.value||'';
-
- let rows=buildRows(matches).filter(row=>{
-  const text=[row.match.home,row.match.away,row.match.league,row.match.country,row.market.name,row.selection.name].join(' ').toLowerCase();
-  return text.includes(search)&&(!marketFilter||row.market.name===marketFilter);
+ matches.forEach((match,index)=>{
+  const option=document.createElement('option');
+  option.value=String(index);
+  option.textContent=
+   `${match.is_live?'LIVE':'PREMATCH'} | ${matchLabel(match)}`;
+  select.appendChild(option);
  });
 
- document.getElementById(mode+'Table').innerHTML=renderTable(rows);
+ if(old!==''&&Number(old)<matches.length) select.value=old;
+ populateMarkets();
 }
 
-function setupMarketFilters(){
- ['live','prematch'].forEach(mode=>{
-  const select=document.getElementById(mode+'Market');
-  const matches=allMatches.filter(m=>Boolean(m.is_live)===(mode==='live'));
-  const names=[...new Set(matches.flatMap(m=>(m.markets||[]).map(x=>x.name)).filter(Boolean))].sort();
-  select.innerHTML='<option value="">All markets</option>'+names.map(n=>`<option value="${escapeHTML(n)}">${escapeHTML(n)}</option>`).join('');
+function populateMarkets(){
+ const match=matches[Number($('matchSelect').value)];
+ const select=$('marketSelect');
+ select.innerHTML='';
+
+ if(!match) return;
+
+ (match.markets||[]).forEach(market=>{
+  const option=document.createElement('option');
+  option.value=market.id;
+  option.textContent=market.name;
+  select.appendChild(option);
  });
+
+ populateSelections();
 }
 
-function renderDrops(){
- const target=document.getElementById('dropsTable');
- if(!allDrops.length){
-  target.innerHTML='<div class="empty">No historical odds drops detected yet. A previous snapshot is needed for comparison.</div>';
+function populateSelections(){
+ const match=matches[Number($('matchSelect').value)];
+ const market=match?.markets?.find(
+  m=>String(m.id)===$('marketSelect').value
+ );
+
+ const select=$('selectionSelect');
+ select.innerHTML='';
+
+ if(!market) return;
+
+ (market.selections||[]).forEach(selection=>{
+  const option=document.createElement('option');
+  option.value=selection.id;
+  option.textContent=
+   `${selection.name||selection.full_name} @ ${oddsFormat(selection.odds)}`;
+  select.appendChild(option);
+ });
+
+ drawSelected();
+}
+
+function selectedKey(){
+ const match=matches[Number($('matchSelect').value)];
+ if(!match) return null;
+
+ const market=match.markets.find(
+  m=>String(m.id)===$('marketSelect').value
+ );
+ if(!market) return null;
+
+ const selection=market.selections.find(
+  s=>String(s.id)===$('selectionSelect').value
+ );
+ if(!selection) return null;
+
+ return selectionKey(match,market,selection);
+}
+
+function getPoints(key){
+ const snapshots=historyData?.snapshots||[];
+ const points=[];
+
+ snapshots.forEach(snapshot=>{
+  const item=snapshot.odds?.[key];
+  if(!item) return;
+
+  const time=new Date(snapshot.timestamp).getTime();
+  const odds=Number(item.odds);
+
+  if(Number.isFinite(time)&&Number.isFinite(odds)&&odds>1){
+   points.push({time,odds,rawTime:snapshot.timestamp});
+  }
+ });
+
+ return points.sort((a,b)=>a.time-b.time);
+}
+
+function drawSelected(){
+ const key=selectedKey();
+ const points=key?getPoints(key):[];
+
+ const match=matches[Number($('matchSelect').value)];
+ const market=match?.markets?.find(
+  m=>String(m.id)===$('marketSelect').value
+ );
+ const selection=market?.selections?.find(
+  s=>String(s.id)===$('selectionSelect').value
+ );
+
+ const opening=points.length?points[0].odds:selection?.odds;
+ const current=selection?.odds;
+
+ $('opening').textContent=opening?oddsFormat(opening):'--';
+ $('current').textContent=current?oddsFormat(current):'--';
+
+ const movement=$('movement');
+ movement.className='';
+
+ if(opening&&current&&points.length>=2){
+  const percent=(current-opening)/opening*100;
+  movement.textContent=(percent>0?'+':'')+percent.toFixed(2)+'%';
+  movement.classList.add(percent<0?'negative':percent>0?'positive':'');
+ }else{
+  movement.textContent='Awaiting history';
+ }
+
+ drawChart(points);
+
+ $('chartInfo').textContent=
+  `${points.length} historical recording(s) for this selection.`;
+}
+
+function drawChart(points){
+ const canvas=$('chart');
+ const ctx=canvas.getContext('2d');
+ const rect=canvas.getBoundingClientRect();
+ const ratio=window.devicePixelRatio||1;
+
+ canvas.width=Math.max(1,rect.width*ratio);
+ canvas.height=Math.max(1,rect.height*ratio);
+ ctx.setTransform(ratio,0,0,ratio,0,0);
+
+ const width=rect.width;
+ const height=rect.height;
+ ctx.clearRect(0,0,width,height);
+
+ const empty=$('chartEmpty');
+
+ if(!points.length){
+  empty.style.display='flex';
+  empty.textContent='No historical recording yet. The first successful scan creates the first point.';
   return;
  }
- let html='<table><thead><tr><th>Match</th><th>Market</th><th>Selection</th><th>Previous</th><th>Current</th><th>Drop</th></tr></thead><tbody>';
- allDrops.forEach(d=>{
-  html+=`<tr>
-   <td>${escapeHTML(d.event)}</td>
-   <td>${escapeHTML(d.market)}</td>
-   <td>${escapeHTML(d.selection)}</td>
-   <td>${formatOdds(d.previous_odds)}</td>
-   <td>${formatOdds(d.current_odds)}</td>
-   <td class="red">${escapeHTML(d.drop_percent)}%</td>
-  </tr>`;
- });
- target.innerHTML=html+'</tbody></table>';
+
+ empty.style.display='none';
+
+ const left=55,right=20,top=20,bottom=48;
+ const plotW=width-left-right;
+ const plotH=height-top-bottom;
+
+ const values=points.map(p=>p.odds);
+ let min=Math.min(...values);
+ let max=Math.max(...values);
+
+ if(min===max){
+  min-=0.1;
+  max+=0.1;
+ }else{
+  const padding=(max-min)*0.15;
+  min-=padding;
+  max+=padding;
+ }
+
+ const minTime=points[0].time;
+ const maxTime=points[points.length-1].time;
+ const timeRange=maxTime-minTime;
+
+ const x=p=>left+(timeRange===0?plotW/2:(p.time-minTime)/timeRange*plotW);
+ const y=value=>top+(max-value)/(max-min)*plotH;
+
+ ctx.font='11px Arial';
+ ctx.fillStyle='#8493aa';
+ ctx.strokeStyle='#25334a';
+ ctx.lineWidth=1;
+
+ for(let i=0;i<=4;i++){
+  const value=min+(max-min)*i/4;
+  const py=y(value);
+  ctx.beginPath();
+  ctx.moveTo(left,py);
+  ctx.lineTo(width-right,py);
+  ctx.stroke();
+  ctx.fillText(value.toFixed(2),5,py+4);
+ }
+
+ const labels=Math.min(points.length,5);
+ for(let i=0;i<labels;i++){
+  const index=labels===1?0:Math.round(i*(points.length-1)/(labels-1));
+  const point=points[index];
+  const px=x(point);
+  ctx.fillStyle='#8493aa';
+  ctx.textAlign='center';
+  ctx.fillText(
+   new Date(point.time).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}),
+   px,height-25
+  );
+  ctx.fillText(
+   new Date(point.time).toLocaleDateString([],{day:'2-digit',month:'2-digit'}),
+   px,height-10
+  );
+ }
+
+ ctx.textAlign='left';
+
+ if(points.length===1){
+  ctx.fillStyle='#29baff';
+  ctx.beginPath();
+  ctx.arc(x(points[0]),y(points[0].odds),5,0,Math.PI*2);
+  ctx.fill();
+ }else{
+  ctx.strokeStyle='#29baff';
+  ctx.lineWidth=2.5;
+  ctx.beginPath();
+
+  points.forEach((point,index)=>{
+   const px=x(point);
+   const py=y(point.odds);
+   if(index===0) ctx.moveTo(px,py);
+   else ctx.lineTo(px,py);
+  });
+
+  ctx.stroke();
+
+  points.forEach(point=>{
+   ctx.fillStyle='#39d99b';
+   ctx.beginPath();
+   ctx.arc(x(point),y(point.odds),3.5,0,Math.PI*2);
+   ctx.fill();
+  });
+ }
+
+ ctx.fillStyle='#e8efff';
+ ctx.font='bold 11px Arial';
+ ctx.fillText('ODDS',left,12);
 }
 
-async function loadNexus(){
- const status=document.getElementById('systemStatus');
+function renderTable(){
+ const rows=allRows();
+ $('oddsTable').innerHTML=rows.map(row=>`
+  <tr>
+   <td>${safe(matchLabel(row.match))}</td>
+   <td>${safe(row.market.name)}</td>
+   <td>${safe(row.selection.name||row.selection.full_name)}</td>
+   <td>${oddsFormat(row.selection.odds)}</td>
+   <td><button data-key="${safe(row.key)}">VIEW CHART</button></td>
+  </tr>
+ `).join('')||'<tr><td colspan="5">No selections available.</td></tr>';
+
+ $('oddsTable').querySelectorAll('button[data-key]').forEach(button=>{
+  button.addEventListener('click',()=>{
+   const row=selectionsByKey[button.dataset.key];
+   if(!row) return;
+
+   const matchIndex=matches.indexOf(row.match);
+   $('matchSelect').value=String(matchIndex);
+   populateMarkets();
+   $('marketSelect').value=row.market.id;
+   populateSelections();
+   $('selectionSelect').value=row.selection.id;
+   drawSelected();
+   window.scrollTo({top:0,behavior:'smooth'});
+  });
+ });
+}
+
+async function start(){
  try{
-  const response=await fetch('./data/normalized.json?t='+Date.now(),{cache:'no-store'});
-  if(!response.ok) throw new Error('HTTP '+response.status);
-  nexusData=await response.json();
+  const [marketResponse,historyResponse]=await Promise.all([
+   fetch('./data/normalized.json?t='+Date.now(),{cache:'no-store'}),
+   fetch('./data/odds_history.json?t='+Date.now(),{cache:'no-store'})
+  ]);
 
-  allMatches=nexusData.matches||[];
-  allDrops=nexusData.drops||[];
+  if(!marketResponse.ok) throw new Error('normalized.json HTTP '+marketResponse.status);
+  if(!historyResponse.ok) throw new Error('odds_history.json HTTP '+historyResponse.status);
 
-  const live=allMatches.filter(m=>m.is_live);
-  const prematch=allMatches.filter(m=>!m.is_live);
-  const selections=buildRows(allMatches);
+  marketData=await marketResponse.json();
+  historyData=await historyResponse.json();
 
-  document.getElementById('liveCount').textContent=live.length;
-  document.getElementById('prematchCount').textContent=prematch.length;
-  document.getElementById('dropCount').textContent=allDrops.length;
-  document.getElementById('selectionCount').textContent=selections.length;
-  document.getElementById('footballStatus').textContent='Connected';
-  document.getElementById('lastUpdate').textContent=nexusData.updated_at||'Not available';
+  matches=marketData.matches||[];
 
-  const dashboardRows=buildRows(live).slice(0,12);
-  document.getElementById('dashboardTable').innerHTML=dashboardRows.length
-   ? '<table><thead><tr><th>Match</th><th>Score</th><th>Market</th><th>Selection</th><th>Odds</th></tr></thead><tbody>'+
-    dashboardRows.map(({match,market,selection})=>`<tr>
-     <td>${escapeHTML(match.home)} - ${escapeHTML(match.away)}</td>
-     <td>${escapeHTML(scoreText(match.score))}</td>
-     <td>${escapeHTML(market.name)}</td>
-     <td>${escapeHTML(selection.name||selection.full_name)}</td>
-     <td class="green">${formatOdds(selection.odds)}</td>
-    </tr>`).join('')+'</tbody></table>'
-   : '<div class="empty">No live football selections in the current data.</div>';
+  $('liveCount').textContent=matches.filter(m=>m.is_live).length;
+  $('preCount').textContent=matches.filter(m=>!m.is_live).length;
+  $('selectionCount').textContent=allRows().length;
+  $('snapshotCount').textContent=historyData.snapshot_count??historyData.snapshots?.length??0;
 
-  document.getElementById('historyInfo').textContent=
-   `${allMatches.length} matches | ${selections.length} selections | ${allDrops.length} detected drops | Updated: ${nexusData.updated_at||'unknown'}`;
+  $('lastUpdate').textContent=marketData.updated_at||'--';
 
-  setupMarketFilters();
-  renderDrops();
-  status.textContent='● DATA CONNECTED';
-  status.style.color='#39d99b';
+  const snapshots=historyData.snapshots||[];
+  $('historyUpdate').textContent=
+   snapshots.length?localTime(snapshots[snapshots.length-1].timestamp):'--';
+
+  populateMatches();
+  renderTable();
+
+  $('status').textContent='● DATA CONNECTED';
  }catch(error){
   console.error(error);
-  status.textContent='● DATA ERROR';
-  status.style.color='#ff7373';
-  document.getElementById('footballStatus').textContent='Could not load data';
-  document.getElementById('dashboardTable').innerHTML=
-   '<tr><td colspan="5" class="empty">Could not load normalized.json. Check that GitHub Pages is enabled and the data file is published.</td></tr>';
+  $('status').textContent='● DATA ERROR';
+  $('status').style.color='#ff7373';
+  $('chartEmpty').textContent=
+   'Could not load market/history data. Check GitHub Pages files.';
  }
 }
 
-function calculateEV(){
- const odds=Number(document.getElementById('evOdds').value);
- const probability=Number(document.getElementById('evProb').value)/100;
- const stake=Number(document.getElementById('evStake').value);
- if(odds<=1||probability<=0||probability>1||stake<=0){
-  document.getElementById('evResult').textContent='Invalid inputs';
-  return;
- }
- const ev=(probability*odds-1)*100;
- const money=stake*(probability*odds-1);
- document.getElementById('evResult').textContent=
-  'EV: '+ev.toFixed(2)+'% | Expected value: €'+money.toFixed(2);
-}
+$('matchSelect').addEventListener('change',populateMarkets);
+$('marketSelect').addEventListener('change',populateSelections);
+$('selectionSelect').addEventListener('change',drawSelected);
+window.addEventListener('resize',drawSelected);
 
-function calculateNoVig(){
- const values=[
-  Number(document.getElementById('homeOdds').value),
-  Number(document.getElementById('drawOdds').value),
-  Number(document.getElementById('awayOdds').value)
- ];
- if(values.some(x=>x<=1)){
-  document.getElementById('noVigResult').textContent='Invalid odds';
-  return;
- }
- const probs=values.map(x=>1/x);
- const total=probs.reduce((a,b)=>a+b,0);
- const fair=probs.map(p=>(p/total*100).toFixed(2)+'%');
- document.getElementById('noVigResult').textContent=
-  'Home: '+fair[0]+' | Draw: '+fair[1]+' | Away: '+fair[2];
-}
-
-loadNexus();
+start();
 </script>
 </body>
 </html>
