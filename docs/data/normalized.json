@@ -1,401 +1,26 @@
 {
   "provider": "Stoiximan",
-  "updated_at": "2026-11-30T22:35:09.755962+00:00",
-  "total_matches": 19,
-  "live_matches": 19,
+  "updated_at": "2026-11-30T22:40:31.575393+00:00",
+  "total_matches": 21,
+  "live_matches": 21,
   "prematch_matches": 0,
-  "total_markets": 75,
-  "total_selections": 191,
+  "total_markets": 63,
+  "total_selections": 162,
   "drops": [
     {
-      "event_id": "96458096",
+      "event_id": "96481382",
       "mode": "LIVE",
-      "home": "FC Barcelona (Voodoo) (Esports)",
-      "away": "Arsenal (Kenzo) (Esports)",
-      "league": "GT Leagues - 2x6 minutes match",
-      "market_id": "3091289968",
-      "market": "Next Team to Score (Goal 1)",
-      "selection_id": "10928147496",
-      "selection": "No Score",
-      "odds": 16.0,
-      "previous_odds": 60.0,
-      "current_odds": 16.0,
-      "drop_percent": 73.33
-    },
-    {
-      "event_id": "96481738",
-      "mode": "LIVE",
-      "home": "Barcelona (Dov1n) (Esports)",
-      "away": "Real Madrid (malverz) (Esports)",
-      "league": "Battle - La Liga - 2x4 minutes match",
-      "market_id": "3092144328",
-      "market": "Match Result",
-      "selection_id": "10931390965",
-      "selection": "1",
-      "odds": 1.42,
-      "previous_odds": 2.75,
-      "current_odds": 1.42,
-      "drop_percent": 48.36
-    },
-    {
-      "event_id": "96459150",
-      "mode": "LIVE",
-      "home": "FC Bayern Munich (Punk) (Esports)",
-      "away": "Paris Saint Germain (Walnut) (Esports)",
-      "league": "GT Leagues - 2x6 minutes match",
-      "market_id": "3091319853",
-      "market": "Match Result",
-      "selection_id": "10928266401",
-      "selection": "2",
-      "odds": 1.6,
-      "previous_odds": 2.45,
-      "current_odds": 1.6,
-      "drop_percent": 34.69
-    },
-    {
-      "event_id": "96395929",
-      "mode": "LIVE",
-      "home": "CD Choloma II",
-      "away": "Real Espana II",
-      "league": "Reserve League",
-      "market_id": "3093569880",
-      "market": "Next Team to Score (Goal 4)",
-      "selection_id": "10937118321",
-      "selection": "No Score",
-      "odds": 2.42,
-      "previous_odds": 3.3,
-      "current_odds": 2.42,
-      "drop_percent": 26.67
-    },
-    {
-      "event_id": "96494835",
-      "mode": "LIVE",
-      "home": "CD Olimpia II",
-      "away": "Estrella Roja II",
-      "league": "Reserve League",
-      "market_id": "3093523104",
-      "market": "Next Team to Score (Goal 5)",
-      "selection_id": "10936930860",
-      "selection": "No Score",
-      "odds": 2.37,
-      "previous_odds": 3.05,
-      "current_odds": 2.37,
-      "drop_percent": 22.3
-    },
-    {
-      "event_id": "96395928",
-      "mode": "LIVE",
-      "home": "Atletico Indepediente II",
-      "away": "CD Platense II",
-      "league": "Reserve League",
-      "market_id": "3093565293",
-      "market": "Next Team to Score (Goal 3)",
-      "selection_id": "10937099524",
-      "selection": "No Score",
-      "odds": 2.12,
-      "previous_odds": 2.65,
-      "current_odds": 2.12,
-      "drop_percent": 20.0
-    },
-    {
-      "event_id": "96395928",
-      "mode": "LIVE",
-      "home": "Atletico Indepediente II",
-      "away": "CD Platense II",
-      "league": "Reserve League",
-      "market_id": "3093479308",
-      "market": "Over/Under Total Goals",
-      "selection_id": "10936751964",
-      "selection": "Under 2.5",
-      "odds": 2.1,
-      "previous_odds": 2.62,
-      "current_odds": 2.1,
-      "drop_percent": 19.85
-    },
-    {
-      "event_id": "96395929",
-      "mode": "LIVE",
-      "home": "CD Choloma II",
-      "away": "Real Espana II",
-      "league": "Reserve League",
-      "market_id": "3089053882",
-      "market": "Match Result",
-      "selection_id": "10919783854",
-      "selection": "1",
-      "odds": 1.4,
-      "previous_odds": 1.72,
-      "current_odds": 1.4,
-      "drop_percent": 18.6
-    },
-    {
-      "event_id": "96481738",
-      "mode": "LIVE",
-      "home": "Barcelona (Dov1n) (Esports)",
-      "away": "Real Madrid (malverz) (Esports)",
-      "league": "Battle - La Liga - 2x4 minutes match",
-      "market_id": "3092144328",
-      "market": "Match Result",
-      "selection_id": "10931390966",
-      "selection": "X",
-      "odds": 4.25,
-      "previous_odds": 5.2,
-      "current_odds": 4.25,
-      "drop_percent": 18.27
-    },
-    {
-      "event_id": "96458096",
-      "mode": "LIVE",
-      "home": "FC Barcelona (Voodoo) (Esports)",
-      "away": "Arsenal (Kenzo) (Esports)",
-      "league": "GT Leagues - 2x6 minutes match",
-      "market_id": "3091289967",
-      "market": "Match Result",
-      "selection_id": "10928147493",
-      "selection": "X",
-      "odds": 3.6,
-      "previous_odds": 4.3,
-      "current_odds": 3.6,
-      "drop_percent": 16.28
-    },
-    {
-      "event_id": "96131508",
-      "mode": "LIVE",
-      "home": "Waterhouse",
-      "away": "Molynes United",
-      "league": "Premier League",
-      "market_id": "3080488629",
-      "market": "Next Team to Score (Goal 1)",
-      "selection_id": "10885891560",
-      "selection": "No Score",
-      "odds": 8.0,
-      "previous_odds": 9.5,
-      "current_odds": 8.0,
-      "drop_percent": 15.79
-    },
-    {
-      "event_id": "96481738",
-      "mode": "LIVE",
-      "home": "Barcelona (Dov1n) (Esports)",
-      "away": "Real Madrid (malverz) (Esports)",
-      "league": "Battle - La Liga - 2x4 minutes match",
-      "market_id": "3093558947",
-      "market": "Over/Under Total Goals",
-      "selection_id": "10937070248",
-      "selection": "Over 7.5",
-      "odds": 1.72,
-      "previous_odds": 2.02,
-      "current_odds": 1.72,
-      "drop_percent": 14.85
-    },
-    {
-      "event_id": "96131508",
-      "mode": "LIVE",
-      "home": "Waterhouse",
-      "away": "Molynes United",
-      "league": "Premier League",
-      "market_id": "3092253410",
-      "market": "Over/Under First Half Goals",
-      "selection_id": "10931847361",
-      "selection": "Under 0.5",
-      "odds": 1.75,
-      "previous_odds": 2.02,
-      "current_odds": 1.75,
-      "drop_percent": 13.37
-    },
-    {
-      "event_id": "96395929",
-      "mode": "LIVE",
-      "home": "CD Choloma II",
-      "away": "Real Espana II",
-      "league": "Reserve League",
-      "market_id": "3089053875",
-      "market": "Draw No Bet",
-      "selection_id": "10919783833",
-      "selection": "CD Choloma II",
-      "odds": 1.06,
-      "previous_odds": 1.21,
-      "current_odds": 1.06,
-      "drop_percent": 12.4
-    },
-    {
-      "event_id": "96395930",
-      "mode": "LIVE",
-      "home": "Olancho FC II",
-      "away": "CD Motagua II",
-      "league": "Reserve League",
-      "market_id": "3089053950",
+      "home": "S.L. Benfica (JKey) (Esports)",
+      "away": "SC Braga (R0ge) (Esports)",
+      "league": "Battle - Primera - 2x4 minutes match",
+      "market_id": "3092139108",
       "market": "Both Teams to Score",
-      "selection_id": "10919784020",
+      "selection_id": "10931373491",
       "selection": "No",
-      "odds": 1.95,
-      "previous_odds": 2.15,
-      "current_odds": 1.95,
-      "drop_percent": 9.3
-    },
-    {
-      "event_id": "96131508",
-      "mode": "LIVE",
-      "home": "Waterhouse",
-      "away": "Molynes United",
-      "league": "Premier League",
-      "market_id": "3092253420",
-      "market": "Over/Under Total Goals",
-      "selection_id": "10931847382",
-      "selection": "Under 2.5",
-      "odds": 1.62,
-      "previous_odds": 1.78,
-      "current_odds": 1.62,
-      "drop_percent": 8.99
-    },
-    {
-      "event_id": "96465341",
-      "mode": "LIVE",
-      "home": "Vila Real CE",
-      "away": "CEFAT CE",
-      "league": "Copa Fares Lopes",
-      "market_id": "3091592178",
-      "market": "Next Team to Score (Goal 1)",
-      "selection_id": "10929247505",
-      "selection": "No Score",
-      "odds": 3.6,
-      "previous_odds": 3.95,
-      "current_odds": 3.6,
-      "drop_percent": 8.86
-    },
-    {
-      "event_id": "96395930",
-      "mode": "LIVE",
-      "home": "Olancho FC II",
-      "away": "CD Motagua II",
-      "league": "Reserve League",
-      "market_id": "3089053955",
-      "market": "Match Result",
-      "selection_id": "10919784035",
-      "selection": "1",
-      "odds": 1.015,
-      "previous_odds": 1.11,
-      "current_odds": 1.015,
-      "drop_percent": 8.56
-    },
-    {
-      "event_id": "96395928",
-      "mode": "LIVE",
-      "home": "Atletico Indepediente II",
-      "away": "CD Platense II",
-      "league": "Reserve League",
-      "market_id": "3089053804",
-      "market": "Both Teams to Score",
-      "selection_id": "10919783631",
-      "selection": "No",
-      "odds": 1.24,
-      "previous_odds": 1.35,
-      "current_odds": 1.24,
-      "drop_percent": 8.15
-    },
-    {
-      "event_id": "96465341",
-      "mode": "LIVE",
-      "home": "Vila Real CE",
-      "away": "CEFAT CE",
-      "league": "Copa Fares Lopes",
-      "market_id": "3092026921",
-      "market": "Over/Under First Half Goals",
-      "selection_id": "10930925672",
-      "selection": "Under 0.5",
-      "odds": 1.31,
-      "previous_odds": 1.42,
-      "current_odds": 1.31,
-      "drop_percent": 7.75
-    },
-    {
-      "event_id": "96131508",
-      "mode": "LIVE",
-      "home": "Waterhouse",
-      "away": "Molynes United",
-      "league": "Premier League",
-      "market_id": "3080488597",
-      "market": "Match Result",
-      "selection_id": "10885891408",
-      "selection": "X",
-      "odds": 3.9,
-      "previous_odds": 4.2,
-      "current_odds": 3.9,
-      "drop_percent": 7.14
-    },
-    {
-      "event_id": "96395929",
-      "mode": "LIVE",
-      "home": "CD Choloma II",
-      "away": "Real Espana II",
-      "league": "Reserve League",
-      "market_id": "3089053876",
-      "market": "Double Chance",
-      "selection_id": "10919783835",
-      "selection": "1X",
-      "odds": 1.06,
-      "previous_odds": 1.14,
-      "current_odds": 1.06,
-      "drop_percent": 7.02
-    },
-    {
-      "event_id": "96395929",
-      "mode": "LIVE",
-      "home": "CD Choloma II",
-      "away": "Real Espana II",
-      "league": "Reserve League",
-      "market_id": "3093569880",
-      "market": "Next Team to Score (Goal 4)",
-      "selection_id": "10937118320",
-      "selection": "CD Choloma II",
-      "odds": 3.35,
-      "previous_odds": 3.6,
-      "current_odds": 3.35,
-      "drop_percent": 6.94
-    },
-    {
-      "event_id": "96395929",
-      "mode": "LIVE",
-      "home": "CD Choloma II",
-      "away": "Real Espana II",
-      "league": "Reserve League",
-      "market_id": "3089053876",
-      "market": "Double Chance",
-      "selection_id": "10919783837",
-      "selection": "12",
-      "odds": 1.24,
-      "previous_odds": 1.33,
-      "current_odds": 1.24,
-      "drop_percent": 6.77
-    },
-    {
-      "event_id": "96131508",
-      "mode": "LIVE",
-      "home": "Waterhouse",
-      "away": "Molynes United",
-      "league": "Premier League",
-      "market_id": "3080488626",
-      "market": "Double Chance",
-      "selection_id": "10885891552",
-      "selection": "X2",
-      "odds": 2.72,
-      "previous_odds": 2.9,
-      "current_odds": 2.72,
-      "drop_percent": 6.21
-    },
-    {
-      "event_id": "96465341",
-      "mode": "LIVE",
-      "home": "Vila Real CE",
-      "away": "CEFAT CE",
-      "league": "Copa Fares Lopes",
-      "market_id": "3093544498",
-      "market": "Over/Under Total Goals",
-      "selection_id": "10937006470",
-      "selection": "Under 1.5",
-      "odds": 1.65,
-      "previous_odds": 1.75,
-      "current_odds": 1.65,
-      "drop_percent": 5.71
+      "odds": 2.27,
+      "previous_odds": 4.55,
+      "current_odds": 2.27,
+      "drop_percent": 50.11
     },
     {
       "event_id": "96459150",
@@ -407,40 +32,295 @@
       "market": "Match Result",
       "selection_id": "10928266400",
       "selection": "X",
-      "odds": 4.15,
-      "previous_odds": 4.4,
-      "current_odds": 4.15,
-      "drop_percent": 5.68
+      "odds": 2.25,
+      "previous_odds": 4.15,
+      "current_odds": 2.25,
+      "drop_percent": 45.78
     },
     {
-      "event_id": "96465341",
+      "event_id": "96458096",
       "mode": "LIVE",
-      "home": "Vila Real CE",
-      "away": "CEFAT CE",
-      "league": "Copa Fares Lopes",
-      "market_id": "3091592174",
-      "market": "Draw No Bet",
-      "selection_id": "10929247494",
-      "selection": "Vila Real CE",
-      "odds": 1.85,
-      "previous_odds": 1.95,
-      "current_odds": 1.85,
-      "drop_percent": 5.13
-    },
-    {
-      "event_id": "96465341",
-      "mode": "LIVE",
-      "home": "Vila Real CE",
-      "away": "CEFAT CE",
-      "league": "Copa Fares Lopes",
-      "market_id": "3091592181",
+      "home": "FC Barcelona (Voodoo) (Esports)",
+      "away": "Arsenal (Kenzo) (Esports)",
+      "league": "GT Leagues - 2x6 minutes match",
+      "market_id": "3091289967",
       "market": "Match Result",
-      "selection_id": "10929247516",
+      "selection_id": "10928147492",
+      "selection": "1",
+      "odds": 1.33,
+      "previous_odds": 2.42,
+      "current_odds": 1.33,
+      "drop_percent": 45.04
+    },
+    {
+      "event_id": "96458590",
+      "mode": "LIVE",
+      "home": "Lille OSC (Fred) (Esports)",
+      "away": "SSC Napoli (Jose) (Esports)",
+      "league": "GT Leagues - 2x6 minutes match",
+      "market_id": "3091305125",
+      "market": "Match Result",
+      "selection_id": "10928206320",
       "selection": "X",
-      "odds": 2.35,
-      "previous_odds": 2.47,
-      "current_odds": 2.35,
-      "drop_percent": 4.86
+      "odds": 2.2,
+      "previous_odds": 3.95,
+      "current_odds": 2.2,
+      "drop_percent": 44.3
+    },
+    {
+      "event_id": "96481504",
+      "mode": "LIVE",
+      "home": "Sporting CP (RossFCDK) (Esports)",
+      "away": "Vitoria SC (Inquisitor) (Esports)",
+      "league": "Battle - Primera - 2x4 minutes match",
+      "market_id": "3092141540",
+      "market": "Match Result",
+      "selection_id": "10931383303",
+      "selection": "2",
+      "odds": 1.23,
+      "previous_odds": 2.2,
+      "current_odds": 1.23,
+      "drop_percent": 44.09
+    },
+    {
+      "event_id": "96458590",
+      "mode": "LIVE",
+      "home": "Lille OSC (Fred) (Esports)",
+      "away": "SSC Napoli (Jose) (Esports)",
+      "league": "GT Leagues - 2x6 minutes match",
+      "market_id": "3091305125",
+      "market": "Match Result",
+      "selection_id": "10928206319",
+      "selection": "1",
+      "odds": 3.0,
+      "previous_odds": 5.3,
+      "current_odds": 3.0,
+      "drop_percent": 43.4
+    },
+    {
+      "event_id": "96399690",
+      "mode": "LIVE",
+      "home": "Germany (Sebastian) (Esports)",
+      "away": "Portugal (Felix) (Esports)",
+      "league": "eAdriatic League - International - 2x5 minutes match",
+      "market_id": "3089171121",
+      "market": "Match Result",
+      "selection_id": "10920246044",
+      "selection": "2",
+      "odds": 1.22,
+      "previous_odds": 2.15,
+      "current_odds": 1.22,
+      "drop_percent": 43.26
+    },
+    {
+      "event_id": "96459150",
+      "mode": "LIVE",
+      "home": "FC Bayern Munich (Punk) (Esports)",
+      "away": "Paris Saint Germain (Walnut) (Esports)",
+      "league": "GT Leagues - 2x6 minutes match",
+      "market_id": "3093573257",
+      "market": "Over/Under Total Goals",
+      "selection_id": "10937129142",
+      "selection": "Under 3.5",
+      "odds": 1.31,
+      "previous_odds": 2.3,
+      "current_odds": 1.31,
+      "drop_percent": 43.04
+    },
+    {
+      "event_id": "96481382",
+      "mode": "LIVE",
+      "home": "S.L. Benfica (JKey) (Esports)",
+      "away": "SC Braga (R0ge) (Esports)",
+      "league": "Battle - Primera - 2x4 minutes match",
+      "market_id": "3092139112",
+      "market": "Match Result",
+      "selection_id": "10931373499",
+      "selection": "2",
+      "odds": 1.4,
+      "previous_odds": 2.22,
+      "current_odds": 1.4,
+      "drop_percent": 36.94
+    },
+    {
+      "event_id": "96459150",
+      "mode": "LIVE",
+      "home": "FC Bayern Munich (Punk) (Esports)",
+      "away": "Paris Saint Germain (Walnut) (Esports)",
+      "league": "GT Leagues - 2x6 minutes match",
+      "market_id": "3091319853",
+      "market": "Match Result",
+      "selection_id": "10928266399",
+      "selection": "1",
+      "odds": 2.8,
+      "previous_odds": 4.0,
+      "current_odds": 2.8,
+      "drop_percent": 30.0
+    },
+    {
+      "event_id": "96395930",
+      "mode": "LIVE",
+      "home": "Olancho FC II",
+      "away": "CD Motagua II",
+      "league": "Reserve League",
+      "market_id": "3089053955",
+      "market": "Match Result",
+      "selection_id": "10919784036",
+      "selection": "X",
+      "odds": 7.7,
+      "previous_odds": 10.75,
+      "current_odds": 7.7,
+      "drop_percent": 28.37
+    },
+    {
+      "event_id": "96494835",
+      "mode": "LIVE",
+      "home": "CD Olimpia II",
+      "away": "Estrella Roja II",
+      "league": "Reserve League",
+      "market_id": "3093523104",
+      "market": "Next Team to Score (Goal 5)",
+      "selection_id": "10936930860",
+      "selection": "No Score",
+      "odds": 1.75,
+      "previous_odds": 2.37,
+      "current_odds": 1.75,
+      "drop_percent": 26.16
+    },
+    {
+      "event_id": "96494835",
+      "mode": "LIVE",
+      "home": "CD Olimpia II",
+      "away": "Estrella Roja II",
+      "league": "Reserve League",
+      "market_id": "3092942766",
+      "market": "Over/Under Total Goals",
+      "selection_id": "10934654230",
+      "selection": "Under 4.5",
+      "odds": 1.75,
+      "previous_odds": 2.35,
+      "current_odds": 1.75,
+      "drop_percent": 25.53
+    },
+    {
+      "event_id": "96399663",
+      "mode": "LIVE",
+      "home": "Spain (Iron) (Esports)",
+      "away": "France (Kristof) (Esports)",
+      "league": "eAdriatic League - International - 2x5 minutes match",
+      "market_id": "3089170621",
+      "market": "Match Result",
+      "selection_id": "10920244730",
+      "selection": "2",
+      "odds": 1.4,
+      "previous_odds": 1.85,
+      "current_odds": 1.4,
+      "drop_percent": 24.32
+    },
+    {
+      "event_id": "96395929",
+      "mode": "LIVE",
+      "home": "CD Choloma II",
+      "away": "Real Espana II",
+      "league": "Reserve League",
+      "market_id": "3093569880",
+      "market": "Next Team to Score (Goal 4)",
+      "selection_id": "10937118321",
+      "selection": "No Score",
+      "odds": 1.85,
+      "previous_odds": 2.42,
+      "current_odds": 1.85,
+      "drop_percent": 23.55
+    },
+    {
+      "event_id": "96395930",
+      "mode": "LIVE",
+      "home": "Olancho FC II",
+      "away": "CD Motagua II",
+      "league": "Reserve League",
+      "market_id": "3089053955",
+      "market": "Match Result",
+      "selection_id": "10919784037",
+      "selection": "2",
+      "odds": 23.0,
+      "previous_odds": 30.0,
+      "current_odds": 23.0,
+      "drop_percent": 23.33
+    },
+    {
+      "event_id": "96395929",
+      "mode": "LIVE",
+      "home": "CD Choloma II",
+      "away": "Real Espana II",
+      "league": "Reserve League",
+      "market_id": "3091852671",
+      "market": "Over/Under Total Goals",
+      "selection_id": "10930230865",
+      "selection": "Under 3.5",
+      "odds": 1.83,
+      "previous_odds": 2.37,
+      "current_odds": 1.83,
+      "drop_percent": 22.78
+    },
+    {
+      "event_id": "96395928",
+      "mode": "LIVE",
+      "home": "Atletico Indepediente II",
+      "away": "CD Platense II",
+      "league": "Reserve League",
+      "market_id": "3093479308",
+      "market": "Over/Under Total Goals",
+      "selection_id": "10936751964",
+      "selection": "Under 2.5",
+      "odds": 1.72,
+      "previous_odds": 2.1,
+      "current_odds": 1.72,
+      "drop_percent": 18.1
+    },
+    {
+      "event_id": "96395928",
+      "mode": "LIVE",
+      "home": "Atletico Indepediente II",
+      "away": "CD Platense II",
+      "league": "Reserve League",
+      "market_id": "3093565293",
+      "market": "Next Team to Score (Goal 3)",
+      "selection_id": "10937099524",
+      "selection": "No Score",
+      "odds": 1.75,
+      "previous_odds": 2.12,
+      "current_odds": 1.75,
+      "drop_percent": 17.45
+    },
+    {
+      "event_id": "96395929",
+      "mode": "LIVE",
+      "home": "CD Choloma II",
+      "away": "Real Espana II",
+      "league": "Reserve League",
+      "market_id": "3089053882",
+      "market": "Match Result",
+      "selection_id": "10919783854",
+      "selection": "1",
+      "odds": 1.16,
+      "previous_odds": 1.4,
+      "current_odds": 1.16,
+      "drop_percent": 17.14
+    },
+    {
+      "event_id": "96395929",
+      "mode": "LIVE",
+      "home": "CD Choloma II",
+      "away": "Real Espana II",
+      "league": "Reserve League",
+      "market_id": "3093569880",
+      "market": "Next Team to Score (Goal 4)",
+      "selection_id": "10937118320",
+      "selection": "CD Choloma II",
+      "odds": 2.87,
+      "previous_odds": 3.35,
+      "current_odds": 2.87,
+      "drop_percent": 14.33
     },
     {
       "event_id": "96131508",
@@ -448,14 +328,74 @@
       "home": "Waterhouse",
       "away": "Molynes United",
       "league": "Premier League",
-      "market_id": "3080488627",
-      "market": "Both Teams to Score",
-      "selection_id": "10885891555",
-      "selection": "No",
+      "market_id": "3092253410",
+      "market": "Over/Under First Half Goals",
+      "selection_id": "10931847361",
+      "selection": "Under 0.5",
       "odds": 1.5,
-      "previous_odds": 1.57,
+      "previous_odds": 1.75,
       "current_odds": 1.5,
-      "drop_percent": 4.46
+      "drop_percent": 14.29
+    },
+    {
+      "event_id": "96481382",
+      "mode": "LIVE",
+      "home": "S.L. Benfica (JKey) (Esports)",
+      "away": "SC Braga (R0ge) (Esports)",
+      "league": "Battle - Primera - 2x4 minutes match",
+      "market_id": "3092139112",
+      "market": "Match Result",
+      "selection_id": "10931373498",
+      "selection": "X",
+      "odds": 3.8,
+      "previous_odds": 4.4,
+      "current_odds": 3.8,
+      "drop_percent": 13.64
+    },
+    {
+      "event_id": "96131508",
+      "mode": "LIVE",
+      "home": "Waterhouse",
+      "away": "Molynes United",
+      "league": "Premier League",
+      "market_id": "3080488629",
+      "market": "Next Team to Score (Goal 1)",
+      "selection_id": "10885891560",
+      "selection": "No Score",
+      "odds": 7.0,
+      "previous_odds": 8.0,
+      "current_odds": 7.0,
+      "drop_percent": 12.5
+    },
+    {
+      "event_id": "96465341",
+      "mode": "LIVE",
+      "home": "Vila Real CE",
+      "away": "CEFAT CE",
+      "league": "Copa Fares Lopes",
+      "market_id": "3092026921",
+      "market": "Over/Under First Half Goals",
+      "selection_id": "10930925672",
+      "selection": "Under 0.5",
+      "odds": 1.16,
+      "previous_odds": 1.31,
+      "current_odds": 1.16,
+      "drop_percent": 11.45
+    },
+    {
+      "event_id": "96395929",
+      "mode": "LIVE",
+      "home": "CD Choloma II",
+      "away": "Real Espana II",
+      "league": "Reserve League",
+      "market_id": "3089053876",
+      "market": "Double Chance",
+      "selection_id": "10919783837",
+      "selection": "12",
+      "odds": 1.11,
+      "previous_odds": 1.24,
+      "current_odds": 1.11,
+      "drop_percent": 10.48
     },
     {
       "event_id": "96399663",
@@ -467,40 +407,25 @@
       "market": "Match Result",
       "selection_id": "10920244729",
       "selection": "X",
-      "odds": 4.9,
-      "previous_odds": 5.1,
-      "current_odds": 4.9,
-      "drop_percent": 3.92
+      "odds": 4.45,
+      "previous_odds": 4.9,
+      "current_odds": 4.45,
+      "drop_percent": 9.18
     },
     {
-      "event_id": "96465341",
+      "event_id": "96494835",
       "mode": "LIVE",
-      "home": "Vila Real CE",
-      "away": "CEFAT CE",
-      "league": "Copa Fares Lopes",
-      "market_id": "3091592180",
-      "market": "To Qualify",
-      "selection_id": "10929247513",
-      "selection": "Vila Real CE",
-      "odds": 1.83,
-      "previous_odds": 1.9,
-      "current_odds": 1.83,
-      "drop_percent": 3.68
-    },
-    {
-      "event_id": "96465341",
-      "mode": "LIVE",
-      "home": "Vila Real CE",
-      "away": "CEFAT CE",
-      "league": "Copa Fares Lopes",
-      "market_id": "3091592175",
-      "market": "Double Chance",
-      "selection_id": "10929247496",
-      "selection": "1X",
-      "odds": 1.37,
-      "previous_odds": 1.42,
-      "current_odds": 1.37,
-      "drop_percent": 3.52
+      "home": "CD Olimpia II",
+      "away": "Estrella Roja II",
+      "league": "Reserve League",
+      "market_id": "3093523104",
+      "market": "Next Team to Score (Goal 5)",
+      "selection_id": "10936930861",
+      "selection": "Estrella Roja II",
+      "odds": 25.0,
+      "previous_odds": 27.0,
+      "current_odds": 25.0,
+      "drop_percent": 7.41
     },
     {
       "event_id": "96131508",
@@ -512,10 +437,175 @@
       "market": "Draw No Bet",
       "selection_id": "10885891550",
       "selection": "Molynes United",
-      "odds": 5.5,
-      "previous_odds": 5.7,
-      "current_odds": 5.5,
-      "drop_percent": 3.51
+      "odds": 5.1,
+      "previous_odds": 5.5,
+      "current_odds": 5.1,
+      "drop_percent": 7.27
+    },
+    {
+      "event_id": "96131508",
+      "mode": "LIVE",
+      "home": "Waterhouse",
+      "away": "Molynes United",
+      "league": "Premier League",
+      "market_id": "3080488597",
+      "market": "Match Result",
+      "selection_id": "10885891408",
+      "selection": "X",
+      "odds": 3.65,
+      "previous_odds": 3.9,
+      "current_odds": 3.65,
+      "drop_percent": 6.41
+    },
+    {
+      "event_id": "96131508",
+      "mode": "LIVE",
+      "home": "Waterhouse",
+      "away": "Molynes United",
+      "league": "Premier League",
+      "market_id": "3080488626",
+      "market": "Double Chance",
+      "selection_id": "10885891552",
+      "selection": "X2",
+      "odds": 2.55,
+      "previous_odds": 2.72,
+      "current_odds": 2.55,
+      "drop_percent": 6.25
+    },
+    {
+      "event_id": "96131508",
+      "mode": "LIVE",
+      "home": "Waterhouse",
+      "away": "Molynes United",
+      "league": "Premier League",
+      "market_id": "3092253420",
+      "market": "Over/Under Total Goals",
+      "selection_id": "10931847382",
+      "selection": "Under 2.5",
+      "odds": 1.52,
+      "previous_odds": 1.62,
+      "current_odds": 1.52,
+      "drop_percent": 6.17
+    },
+    {
+      "event_id": "96131508",
+      "mode": "LIVE",
+      "home": "Waterhouse",
+      "away": "Molynes United",
+      "league": "Premier League",
+      "market_id": "3080488597",
+      "market": "Match Result",
+      "selection_id": "10885891409",
+      "selection": "2",
+      "odds": 6.5,
+      "previous_odds": 6.9,
+      "current_odds": 6.5,
+      "drop_percent": 5.8
+    },
+    {
+      "event_id": "96465341",
+      "mode": "LIVE",
+      "home": "Vila Real CE",
+      "away": "CEFAT CE",
+      "league": "Copa Fares Lopes",
+      "market_id": "3091592178",
+      "market": "Next Team to Score (Goal 1)",
+      "selection_id": "10929247505",
+      "selection": "No Score",
+      "odds": 3.4,
+      "previous_odds": 3.6,
+      "current_odds": 3.4,
+      "drop_percent": 5.56
+    },
+    {
+      "event_id": "96465341",
+      "mode": "LIVE",
+      "home": "Vila Real CE",
+      "away": "CEFAT CE",
+      "league": "Copa Fares Lopes",
+      "market_id": "3093544498",
+      "market": "Over/Under Total Goals",
+      "selection_id": "10937006470",
+      "selection": "Under 1.5",
+      "odds": 1.57,
+      "previous_odds": 1.65,
+      "current_odds": 1.57,
+      "drop_percent": 4.85
+    },
+    {
+      "event_id": "96395928",
+      "mode": "LIVE",
+      "home": "Atletico Indepediente II",
+      "away": "CD Platense II",
+      "league": "Reserve League",
+      "market_id": "3089053804",
+      "market": "Both Teams to Score",
+      "selection_id": "10919783631",
+      "selection": "No",
+      "odds": 1.18,
+      "previous_odds": 1.24,
+      "current_odds": 1.18,
+      "drop_percent": 4.84
+    },
+    {
+      "event_id": "96395929",
+      "mode": "LIVE",
+      "home": "CD Choloma II",
+      "away": "Real Espana II",
+      "league": "Reserve League",
+      "market_id": "3089053876",
+      "market": "Double Chance",
+      "selection_id": "10919783835",
+      "selection": "1X",
+      "odds": 1.01,
+      "previous_odds": 1.06,
+      "current_odds": 1.01,
+      "drop_percent": 4.72
+    },
+    {
+      "event_id": "96395929",
+      "mode": "LIVE",
+      "home": "CD Choloma II",
+      "away": "Real Espana II",
+      "league": "Reserve League",
+      "market_id": "3089053875",
+      "market": "Draw No Bet",
+      "selection_id": "10919783833",
+      "selection": "CD Choloma II",
+      "odds": 1.01,
+      "previous_odds": 1.06,
+      "current_odds": 1.01,
+      "drop_percent": 4.72
+    },
+    {
+      "event_id": "96465341",
+      "mode": "LIVE",
+      "home": "Vila Real CE",
+      "away": "CEFAT CE",
+      "league": "Copa Fares Lopes",
+      "market_id": "3091592181",
+      "market": "Match Result",
+      "selection_id": "10929247516",
+      "selection": "X",
+      "odds": 2.27,
+      "previous_odds": 2.35,
+      "current_odds": 2.27,
+      "drop_percent": 3.4
+    },
+    {
+      "event_id": "96131508",
+      "mode": "LIVE",
+      "home": "Waterhouse",
+      "away": "Molynes United",
+      "league": "Premier League",
+      "market_id": "3080488627",
+      "market": "Both Teams to Score",
+      "selection_id": "10885891555",
+      "selection": "No",
+      "odds": 1.45,
+      "previous_odds": 1.5,
+      "current_odds": 1.45,
+      "drop_percent": 3.33
     },
     {
       "event_id": "96465341",
@@ -527,25 +617,10 @@
       "market": "Both Teams to Score",
       "selection_id": "10929247500",
       "selection": "No",
-      "odds": 1.32,
-      "previous_odds": 1.36,
-      "current_odds": 1.32,
-      "drop_percent": 2.94
-    },
-    {
-      "event_id": "96465341",
-      "mode": "LIVE",
-      "home": "Vila Real CE",
-      "away": "CEFAT CE",
-      "league": "Copa Fares Lopes",
-      "market_id": "3091592181",
-      "market": "Match Result",
-      "selection_id": "10929247515",
-      "selection": "1",
-      "odds": 2.92,
-      "previous_odds": 3.0,
-      "current_odds": 2.92,
-      "drop_percent": 2.67
+      "odds": 1.29,
+      "previous_odds": 1.32,
+      "current_odds": 1.29,
+      "drop_percent": 2.27
     }
   ],
   "matches": [
@@ -560,7 +635,7 @@
       "start_time": 1796073180000,
       "score": {
         "home": "3",
-        "away": "0"
+        "away": "1"
       },
       "markets": [
         {
@@ -571,88 +646,68 @@
               "id": "10919784035",
               "name": "1",
               "full_name": "Olancho FC II",
-              "odds": 1.015,
+              "odds": 1.07,
               "handicap": null
             },
             {
               "id": "10919784036",
               "name": "X",
               "full_name": "Draw",
-              "odds": 10.75,
+              "odds": 7.7,
               "handicap": null
             },
             {
               "id": "10919784037",
               "name": "2",
               "full_name": "CD Motagua II",
-              "odds": 30.0,
+              "odds": 23.0,
               "handicap": null
             }
           ]
         },
         {
-          "id": "3093499539",
+          "id": "3093573665",
           "name": "Over/Under Total Goals",
           "selections": [
             {
-              "id": "10936830187",
-              "name": "Over 4.5",
+              "id": "10937130076",
+              "name": "Over 5.5",
               "full_name": "Over",
-              "odds": 2.15,
-              "handicap": 4.5
+              "odds": 2.42,
+              "handicap": 5.5
             },
             {
-              "id": "10936830188",
-              "name": "Under 4.5",
+              "id": "10937130077",
+              "name": "Under 5.5",
               "full_name": "Under",
-              "odds": 1.57,
-              "handicap": 4.5
+              "odds": 1.45,
+              "handicap": 5.5
             }
           ]
         },
         {
-          "id": "3093573673",
-          "name": "Next Team to Score (Goal 4)",
+          "id": "3093581708",
+          "name": "Next Team to Score (Goal 5)",
           "selections": [
             {
-              "id": "10937130093",
+              "id": "10937170893",
               "name": "Olancho FC II",
               "full_name": "Olancho FC II",
               "odds": 2.55,
               "handicap": null
             },
             {
-              "id": "10937130094",
+              "id": "10937170894",
               "name": "No Score",
               "full_name": "No Score",
-              "odds": 3.55,
+              "odds": 3.1,
               "handicap": null
             },
             {
-              "id": "10937130095",
+              "id": "10937170895",
               "name": "CD Motagua II",
               "full_name": "CD Motagua II",
-              "odds": 2.25,
-              "handicap": null
-            }
-          ]
-        },
-        {
-          "id": "3089053950",
-          "name": "Both Teams to Score",
-          "selections": [
-            {
-              "id": "10919784019",
-              "name": "Yes",
-              "full_name": "Yes",
-              "odds": 1.72,
-              "handicap": null
-            },
-            {
-              "id": "10919784020",
-              "name": "No",
-              "full_name": "No",
-              "odds": 1.95,
+              "odds": 2.5,
               "handicap": null
             }
           ]
@@ -666,11 +721,11 @@
       "away": "Portugal (Felix) (Esports)",
       "league": "eAdriatic League - International - 2x5 minutes match",
       "country": "Esoccer",
-      "is_live": false,
+      "is_live": true,
       "start_time": 1796078100000,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "2",
+        "away": "4"
       },
       "markets": [
         {
@@ -681,21 +736,68 @@
               "id": "10920246042",
               "name": "1",
               "full_name": "Germany (Sebastian) (Esports)",
-              "odds": 2.18,
+              "odds": 7.6,
               "handicap": null
             },
             {
               "id": "10920246043",
               "name": "X",
               "full_name": "Draw",
-              "odds": 5.4,
+              "odds": 5.6,
               "handicap": null
             },
             {
               "id": "10920246044",
               "name": "2",
               "full_name": "Portugal (Felix) (Esports)",
-              "odds": 2.15,
+              "odds": 1.22,
+              "handicap": null
+            }
+          ]
+        },
+        {
+          "id": "3093580538",
+          "name": "Over/Under Total Goals",
+          "selections": [
+            {
+              "id": "10937166224",
+              "name": "Over 10.5",
+              "full_name": "Over",
+              "odds": 2.3,
+              "handicap": 10.5
+            },
+            {
+              "id": "10937166225",
+              "name": "Under 10.5",
+              "full_name": "Under",
+              "odds": 1.5,
+              "handicap": 10.5
+            }
+          ]
+        },
+        {
+          "id": "3093581933",
+          "name": "Next Team to Score (Goal 7)",
+          "selections": [
+            {
+              "id": "10937171588",
+              "name": "Germany (Sebastian) (Esports)",
+              "full_name": "Germany (Sebastian) (Esports)",
+              "odds": 1.87,
+              "handicap": null
+            },
+            {
+              "id": "10937171589",
+              "name": "No Score",
+              "full_name": "No Score",
+              "odds": 60.0,
+              "handicap": null
+            },
+            {
+              "id": "10937171590",
+              "name": "Portugal (Felix) (Esports)",
+              "full_name": "Portugal (Felix) (Esports)",
+              "odds": 1.72,
               "handicap": null
             }
           ]
@@ -712,7 +814,7 @@
       "is_live": true,
       "start_time": 1796077800000,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "1"
       },
       "markets": [
@@ -724,21 +826,21 @@
               "id": "10928266399",
               "name": "1",
               "full_name": "FC Bayern Munich (Punk) (Esports)",
-              "odds": 4.0,
+              "odds": 2.8,
               "handicap": null
             },
             {
               "id": "10928266400",
               "name": "X",
               "full_name": "Draw",
-              "odds": 4.15,
+              "odds": 2.25,
               "handicap": null
             },
             {
               "id": "10928266401",
               "name": "2",
               "full_name": "Paris Saint Germain (Walnut) (Esports)",
-              "odds": 1.6,
+              "odds": 3.1,
               "handicap": null
             }
           ]
@@ -751,41 +853,127 @@
               "id": "10937129141",
               "name": "Over 3.5",
               "full_name": "Over",
-              "odds": 1.5,
+              "odds": 3.0,
               "handicap": 3.5
             },
             {
               "id": "10937129142",
               "name": "Under 3.5",
               "full_name": "Under",
-              "odds": 2.3,
+              "odds": 1.31,
               "handicap": 3.5
             }
           ]
         },
         {
-          "id": "3093573280",
-          "name": "Next Team to Score (Goal 2)",
+          "id": "3093581158",
+          "name": "Next Team to Score (Goal 3)",
           "selections": [
             {
-              "id": "10937129194",
+              "id": "10937167879",
               "name": "FC Bayern Munich (Punk) (Esports)",
               "full_name": "FC Bayern Munich (Punk) (Esports)",
-              "odds": 1.78,
+              "odds": 2.4,
               "handicap": null
             },
             {
-              "id": "10937129195",
+              "id": "10937167880",
               "name": "No Score",
               "full_name": "No Score",
-              "odds": 19.0,
+              "odds": 3.05,
               "handicap": null
             },
             {
-              "id": "10937129196",
+              "id": "10937167881",
               "name": "Paris Saint Germain (Walnut) (Esports)",
               "full_name": "Paris Saint Germain (Walnut) (Esports)",
-              "odds": 1.93,
+              "odds": 2.6,
+              "handicap": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "96399600",
+      "mode": "LIVE",
+      "home": "Spain (Iron) (Esports)",
+      "away": "England (Kaizen) (Esports)",
+      "league": "eAdriatic League - International - 2x5 minutes match",
+      "country": "Esoccer",
+      "is_live": false,
+      "start_time": 1796079000000,
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "markets": [
+        {
+          "id": "3089169886",
+          "name": "Match Result",
+          "selections": [
+            {
+              "id": "10920242823",
+              "name": "1",
+              "full_name": "Spain (Iron) (Esports)",
+              "odds": 2.2,
+              "handicap": null
+            },
+            {
+              "id": "10920242824",
+              "name": "X",
+              "full_name": "Draw",
+              "odds": 4.9,
+              "handicap": null
+            },
+            {
+              "id": "10920242825",
+              "name": "2",
+              "full_name": "England (Kaizen) (Esports)",
+              "odds": 2.22,
+              "handicap": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "96399270",
+      "mode": "LIVE",
+      "home": "France (Kristof) (Esports)",
+      "away": "Portugal (Felix) (Esports)",
+      "league": "eAdriatic League - International - 2x5 minutes match",
+      "country": "Esoccer",
+      "is_live": false,
+      "start_time": 1796079000000,
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "markets": [
+        {
+          "id": "3089165668",
+          "name": "Match Result",
+          "selections": [
+            {
+              "id": "10920230159",
+              "name": "1",
+              "full_name": "France (Kristof) (Esports)",
+              "odds": 2.0,
+              "handicap": null
+            },
+            {
+              "id": "10920230160",
+              "name": "X",
+              "full_name": "Draw",
+              "odds": 5.4,
+              "handicap": null
+            },
+            {
+              "id": "10920230161",
+              "name": "2",
+              "full_name": "Portugal (Felix) (Esports)",
+              "odds": 2.35,
               "handicap": null
             }
           ]
@@ -802,7 +990,7 @@
       "is_live": true,
       "start_time": 1796077800000,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "1"
       },
       "markets": [
@@ -814,68 +1002,68 @@
               "id": "10928206319",
               "name": "1",
               "full_name": "Lille OSC (Fred) (Esports)",
-              "odds": 5.3,
+              "odds": 3.0,
               "handicap": null
             },
             {
               "id": "10928206320",
               "name": "X",
               "full_name": "Draw",
-              "odds": 3.95,
+              "odds": 2.2,
               "handicap": null
             },
             {
               "id": "10928206321",
               "name": "2",
               "full_name": "SSC Napoli (Jose) (Esports)",
-              "odds": 1.47,
+              "odds": 3.0,
               "handicap": null
             }
           ]
         },
         {
-          "id": "3093514667",
+          "id": "3093572899",
           "name": "Over/Under Total Goals",
           "selections": [
             {
-              "id": "10936890862",
-              "name": "Over 3.5",
+              "id": "10937128099",
+              "name": "Over 2.5",
               "full_name": "Over",
-              "odds": 2.25,
-              "handicap": 3.5
+              "odds": 1.33,
+              "handicap": 2.5
             },
             {
-              "id": "10936890863",
-              "name": "Under 3.5",
+              "id": "10937128100",
+              "name": "Under 2.5",
               "full_name": "Under",
-              "odds": 1.53,
-              "handicap": 3.5
+              "odds": 2.87,
+              "handicap": 2.5
             }
           ]
         },
         {
-          "id": "3093573593",
-          "name": "Next Team to Score (Goal 2)",
+          "id": "3093578240",
+          "name": "Next Team to Score (Goal 3)",
           "selections": [
             {
-              "id": "10937129925",
+              "id": "10937154567",
               "name": "Lille OSC (Fred) (Esports)",
               "full_name": "Lille OSC (Fred) (Esports)",
-              "odds": 1.98,
+              "odds": 2.52,
               "handicap": null
             },
             {
-              "id": "10937129926",
+              "id": "10937154568",
               "name": "No Score",
               "full_name": "No Score",
-              "odds": 8.5,
+              "odds": 2.92,
               "handicap": null
             },
             {
-              "id": "10937129927",
+              "id": "10937154569",
               "name": "SSC Napoli (Jose) (Esports)",
               "full_name": "SSC Napoli (Jose) (Esports)",
-              "odds": 1.98,
+              "odds": 2.55,
               "handicap": null
             }
           ]
@@ -904,21 +1092,21 @@
               "id": "10929247515",
               "name": "1",
               "full_name": "Vila Real CE",
-              "odds": 2.92,
+              "odds": 2.95,
               "handicap": null
             },
             {
               "id": "10929247516",
               "name": "X",
               "full_name": "Draw",
-              "odds": 2.35,
+              "odds": 2.27,
               "handicap": null
             },
             {
               "id": "10929247517",
               "name": "2",
               "full_name": "CEFAT CE",
-              "odds": 2.92,
+              "odds": 3.05,
               "handicap": null
             }
           ]
@@ -931,14 +1119,14 @@
               "id": "10929247513",
               "name": "Vila Real CE",
               "full_name": "Vila Real CE",
-              "odds": 1.83,
+              "odds": 1.82,
               "handicap": null
             },
             {
               "id": "10929247514",
               "name": "CEFAT CE",
               "full_name": "CEFAT CE",
-              "odds": 1.83,
+              "odds": 1.85,
               "handicap": null
             }
           ]
@@ -951,14 +1139,14 @@
               "id": "10937006469",
               "name": "Over 1.5",
               "full_name": "Over",
-              "odds": 2.02,
+              "odds": 2.15,
               "handicap": 1.5
             },
             {
               "id": "10937006470",
               "name": "Under 1.5",
               "full_name": "Under",
-              "odds": 1.65,
+              "odds": 1.57,
               "handicap": 1.5
             }
           ]
@@ -971,21 +1159,21 @@
               "id": "10929247504",
               "name": "Vila Real CE",
               "full_name": "Vila Real CE",
-              "odds": 2.45,
+              "odds": 2.42,
               "handicap": null
             },
             {
               "id": "10929247505",
               "name": "No Score",
               "full_name": "No Score",
-              "odds": 3.6,
+              "odds": 3.4,
               "handicap": null
             },
             {
               "id": "10929247506",
               "name": "CEFAT CE",
               "full_name": "CEFAT CE",
-              "odds": 2.32,
+              "odds": 2.45,
               "handicap": null
             }
           ]
@@ -998,14 +1186,14 @@
               "id": "10930925671",
               "name": "Over 0.5",
               "full_name": "Over",
-              "odds": 2.95,
+              "odds": 4.25,
               "handicap": 0.5
             },
             {
               "id": "10930925672",
               "name": "Under 0.5",
               "full_name": "Under",
-              "odds": 1.31,
+              "odds": 1.16,
               "handicap": 0.5
             }
           ]
@@ -1018,7 +1206,7 @@
               "id": "10929247496",
               "name": "1X",
               "full_name": "1X",
-              "odds": 1.37,
+              "odds": 1.35,
               "handicap": null
             },
             {
@@ -1032,7 +1220,7 @@
               "id": "10929247498",
               "name": "12",
               "full_name": "12",
-              "odds": 1.47,
+              "odds": 1.5,
               "handicap": null
             }
           ]
@@ -1045,14 +1233,14 @@
               "id": "10929247499",
               "name": "Yes",
               "full_name": "Yes",
-              "odds": 2.9,
+              "odds": 3.05,
               "handicap": null
             },
             {
               "id": "10929247500",
               "name": "No",
               "full_name": "No",
-              "odds": 1.32,
+              "odds": 1.29,
               "handicap": null
             }
           ]
@@ -1065,14 +1253,131 @@
               "id": "10929247494",
               "name": "Vila Real CE",
               "full_name": "Vila Real CE",
-              "odds": 1.85,
+              "odds": 1.82,
               "handicap": null
             },
             {
               "id": "10929247495",
               "name": "CEFAT CE",
               "full_name": "CEFAT CE",
-              "odds": 1.85,
+              "odds": 1.88,
+              "handicap": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "96489891",
+      "mode": "LIVE",
+      "home": "Paris SG (SAINT) (Esports)",
+      "away": "Manchester City (MARS) (Esports)",
+      "league": "H2H GG League - 2x4 minutes match",
+      "country": "Esoccer",
+      "is_live": true,
+      "start_time": 1796078100000,
+      "score": {
+        "home": "1",
+        "away": "1"
+      },
+      "markets": [
+        {
+          "id": "3092370225",
+          "name": "Match Result",
+          "selections": [
+            {
+              "id": "10932331411",
+              "name": "1",
+              "full_name": "Paris SG (SAINT) (Esports)",
+              "odds": 3.0,
+              "handicap": null
+            },
+            {
+              "id": "10932331412",
+              "name": "X",
+              "full_name": "Draw",
+              "odds": 2.3,
+              "handicap": null
+            },
+            {
+              "id": "10932331413",
+              "name": "2",
+              "full_name": "Manchester City (MARS) (Esports)",
+              "odds": 2.77,
+              "handicap": null
+            }
+          ]
+        },
+        {
+          "id": "3093579938",
+          "name": "Over/Under Total Goals",
+          "selections": [
+            {
+              "id": "10937164306",
+              "name": "Over 3.5",
+              "full_name": "Over",
+              "odds": 2.32,
+              "handicap": 3.5
+            },
+            {
+              "id": "10937164307",
+              "name": "Under 3.5",
+              "full_name": "Under",
+              "odds": 1.52,
+              "handicap": 3.5
+            }
+          ]
+        },
+        {
+          "id": "3093580682",
+          "name": "Next Team to Score (Goal 3)",
+          "selections": [
+            {
+              "id": "10937166548",
+              "name": "Paris SG (SAINT) (Esports)",
+              "full_name": "Paris SG (SAINT) (Esports)",
+              "odds": 2.47,
+              "handicap": null
+            },
+            {
+              "id": "10937166549",
+              "name": "No Score",
+              "full_name": "No Score",
+              "odds": 3.35,
+              "handicap": null
+            },
+            {
+              "id": "10937166550",
+              "name": "Manchester City (MARS) (Esports)",
+              "full_name": "Manchester City (MARS) (Esports)",
+              "odds": 2.32,
+              "handicap": null
+            }
+          ]
+        },
+        {
+          "id": "3092370222",
+          "name": "Double Chance",
+          "selections": [
+            {
+              "id": "10932331406",
+              "name": "1X",
+              "full_name": "1X",
+              "odds": 1.33,
+              "handicap": null
+            },
+            {
+              "id": "10932331407",
+              "name": "X2",
+              "full_name": "X2",
+              "odds": 1.27,
+              "handicap": null
+            },
+            {
+              "id": "10932331408",
+              "name": "12",
+              "full_name": "12",
+              "odds": 1.4,
               "handicap": null
             }
           ]
@@ -1090,7 +1395,7 @@
       "start_time": 1796078040000,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "markets": [
         {
@@ -1101,115 +1406,68 @@
               "id": "10931373497",
               "name": "1",
               "full_name": "S.L. Benfica (JKey) (Esports)",
-              "odds": 2.2,
+              "odds": 6.5,
               "handicap": null
             },
             {
               "id": "10931373498",
               "name": "X",
               "full_name": "Draw",
-              "odds": 4.4,
+              "odds": 3.8,
               "handicap": null
             },
             {
               "id": "10931373499",
               "name": "2",
               "full_name": "SC Braga (R0ge) (Esports)",
-              "odds": 2.22,
+              "odds": 1.4,
               "handicap": null
             }
           ]
         },
         {
-          "id": "3093573906",
+          "id": "3093578364",
           "name": "Over/Under Total Goals",
           "selections": [
             {
-              "id": "10937131249",
-              "name": "Over 4.5",
+              "id": "10937155333",
+              "name": "Over 2.5",
               "full_name": "Over",
-              "odds": 2.0,
-              "handicap": 4.5
+              "odds": 1.75,
+              "handicap": 2.5
             },
             {
-              "id": "10937131250",
-              "name": "Under 4.5",
+              "id": "10937155334",
+              "name": "Under 2.5",
               "full_name": "Under",
-              "odds": 1.7,
-              "handicap": 4.5
+              "odds": 1.93,
+              "handicap": 2.5
             }
           ]
         },
         {
-          "id": "3092139113",
-          "name": "Next Team to Score (Goal 1)",
+          "id": "3093580274",
+          "name": "Next Team to Score (Goal 2)",
           "selections": [
             {
-              "id": "10931373500",
+              "id": "10937165614",
               "name": "S.L. Benfica (JKey) (Esports)",
               "full_name": "S.L. Benfica (JKey) (Esports)",
-              "odds": 1.8,
+              "odds": 2.12,
               "handicap": null
             },
             {
-              "id": "10931373501",
+              "id": "10937165615",
               "name": "No Score",
               "full_name": "No Score",
-              "odds": 35.0,
+              "odds": 4.75,
               "handicap": null
             },
             {
-              "id": "10931373502",
+              "id": "10937165616",
               "name": "SC Braga (R0ge) (Esports)",
               "full_name": "SC Braga (R0ge) (Esports)",
-              "odds": 1.83,
-              "handicap": null
-            }
-          ]
-        },
-        {
-          "id": "3093574932",
-          "name": "Over/Under First Half Goals",
-          "selections": [
-            {
-              "id": "10937137502",
-              "name": "Over 1.5",
-              "full_name": "Over",
-              "odds": 1.52,
-              "handicap": 1.5
-            },
-            {
-              "id": "10937137503",
-              "name": "Under 1.5",
-              "full_name": "Under",
-              "odds": 2.27,
-              "handicap": 1.5
-            }
-          ]
-        },
-        {
-          "id": "3092139109",
-          "name": "Double Chance",
-          "selections": [
-            {
-              "id": "10931373492",
-              "name": "1X",
-              "full_name": "1X",
-              "odds": 1.47,
-              "handicap": null
-            },
-            {
-              "id": "10931373493",
-              "name": "X2",
-              "full_name": "X2",
-              "odds": 1.47,
-              "handicap": null
-            },
-            {
-              "id": "10931373494",
-              "name": "12",
-              "full_name": "12",
-              "odds": 1.13,
+              "odds": 2.25,
               "handicap": null
             }
           ]
@@ -1222,14 +1480,14 @@
               "id": "10931373490",
               "name": "Yes",
               "full_name": "Yes",
-              "odds": 1.14,
+              "odds": 1.52,
               "handicap": null
             },
             {
               "id": "10931373491",
               "name": "No",
               "full_name": "No",
-              "odds": 4.55,
+              "odds": 2.27,
               "handicap": null
             }
           ]
@@ -1246,8 +1504,8 @@
       "is_live": true,
       "start_time": 1796078100000,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "2",
+        "away": "3"
       },
       "markets": [
         {
@@ -1258,88 +1516,68 @@
               "id": "10920244728",
               "name": "1",
               "full_name": "Spain (Iron) (Esports)",
-              "odds": 2.6,
+              "odds": 5.3,
               "handicap": null
             },
             {
               "id": "10920244729",
               "name": "X",
               "full_name": "Draw",
-              "odds": 4.9,
+              "odds": 4.45,
               "handicap": null
             },
             {
               "id": "10920244730",
               "name": "2",
               "full_name": "France (Kristof) (Esports)",
-              "odds": 1.85,
+              "odds": 1.4,
               "handicap": null
             }
           ]
         },
         {
-          "id": "3093534255",
+          "id": "3093582001",
           "name": "Over/Under Total Goals",
           "selections": [
             {
-              "id": "10936970924",
-              "name": "Over 6.5",
+              "id": "10937171763",
+              "name": "Over 8.5",
               "full_name": "Over",
-              "odds": 2.02,
-              "handicap": 6.5
+              "odds": 1.93,
+              "handicap": 8.5
             },
             {
-              "id": "10936970925",
-              "name": "Under 6.5",
+              "id": "10937171764",
+              "name": "Under 8.5",
               "full_name": "Under",
-              "odds": 1.65,
-              "handicap": 6.5
+              "odds": 1.72,
+              "handicap": 8.5
             }
           ]
         },
         {
-          "id": "3089170622",
-          "name": "Next Team to Score (Goal 1)",
+          "id": "3093582000",
+          "name": "Next Team to Score (Goal 6)",
           "selections": [
             {
-              "id": "10920244731",
+              "id": "10937171760",
               "name": "Spain (Iron) (Esports)",
               "full_name": "Spain (Iron) (Esports)",
-              "odds": 1.9,
+              "odds": 2.05,
               "handicap": null
             },
             {
-              "id": "10920244733",
+              "id": "10937171761",
+              "name": "No Score",
+              "full_name": "No Score",
+              "odds": 37.0,
+              "handicap": null
+            },
+            {
+              "id": "10937171762",
               "name": "France (Kristof) (Esports)",
               "full_name": "France (Kristof) (Esports)",
-              "odds": 1.67,
-              "handicap": null
-            }
-          ]
-        },
-        {
-          "id": "3089170618",
-          "name": "Double Chance",
-          "selections": [
-            {
-              "id": "10920244723",
-              "name": "1X",
-              "full_name": "1X",
               "odds": 1.62,
-              "handicap": null
-            },
-            {
-              "id": "10920244724",
-              "name": "X2",
-              "full_name": "X2",
-              "odds": 1.33,
-              "handicap": null
-            },
-            {
-              "id": "10920244725",
-              "name": "12",
-              "full_name": "12",
-              "odds": 1.13,
               "handicap": null
             }
           ]
@@ -1357,7 +1595,7 @@
       "start_time": 1796078040000,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "2"
       },
       "markets": [
         {
@@ -1368,115 +1606,68 @@
               "id": "10931383301",
               "name": "1",
               "full_name": "Sporting CP (RossFCDK) (Esports)",
-              "odds": 2.27,
+              "odds": 10.25,
               "handicap": null
             },
             {
               "id": "10931383302",
               "name": "X",
               "full_name": "Draw",
-              "odds": 4.3,
+              "odds": 4.5,
               "handicap": null
             },
             {
               "id": "10931383303",
               "name": "2",
               "full_name": "Vitoria SC (Inquisitor) (Esports)",
-              "odds": 2.2,
+              "odds": 1.23,
               "handicap": null
             }
           ]
         },
         {
-          "id": "3093573805",
+          "id": "3093573804",
           "name": "Over/Under Total Goals",
           "selections": [
             {
-              "id": "10937130656",
-              "name": "Over 5.5",
+              "id": "10937130654",
+              "name": "Over 4.5",
               "full_name": "Over",
-              "odds": 1.8,
-              "handicap": 5.5
+              "odds": 1.85,
+              "handicap": 4.5
             },
             {
-              "id": "10937130657",
-              "name": "Under 5.5",
+              "id": "10937130655",
+              "name": "Under 4.5",
               "full_name": "Under",
-              "odds": 1.88,
-              "handicap": 5.5
+              "odds": 1.82,
+              "handicap": 4.5
             }
           ]
         },
         {
-          "id": "3093574912",
-          "name": "Next Team to Score (Goal 2)",
+          "id": "3093580472",
+          "name": "Next Team to Score (Goal 4)",
           "selections": [
             {
-              "id": "10937137461",
+              "id": "10937166084",
               "name": "Sporting CP (RossFCDK) (Esports)",
               "full_name": "Sporting CP (RossFCDK) (Esports)",
-              "odds": 2.25,
+              "odds": 2.65,
               "handicap": null
             },
             {
-              "id": "10937137462",
+              "id": "10937166085",
               "name": "No Score",
               "full_name": "No Score",
-              "odds": 40.0,
+              "odds": 4.75,
               "handicap": null
             },
             {
-              "id": "10937137463",
+              "id": "10937166086",
               "name": "Vitoria SC (Inquisitor) (Esports)",
               "full_name": "Vitoria SC (Inquisitor) (Esports)",
-              "odds": 1.52,
-              "handicap": null
-            }
-          ]
-        },
-        {
-          "id": "3093574915",
-          "name": "Over/Under First Half Goals",
-          "selections": [
-            {
-              "id": "10937137468",
-              "name": "Over 3.5",
-              "full_name": "Over",
-              "odds": 2.37,
-              "handicap": 3.5
-            },
-            {
-              "id": "10937137469",
-              "name": "Under 3.5",
-              "full_name": "Under",
-              "odds": 1.47,
-              "handicap": 3.5
-            }
-          ]
-        },
-        {
-          "id": "3092141537",
-          "name": "Double Chance",
-          "selections": [
-            {
-              "id": "10931383296",
-              "name": "1X",
-              "full_name": "1X",
-              "odds": 1.47,
-              "handicap": null
-            },
-            {
-              "id": "10931383297",
-              "name": "X2",
-              "full_name": "X2",
-              "odds": 1.44,
-              "handicap": null
-            },
-            {
-              "id": "10931383298",
-              "name": "12",
-              "full_name": "12",
-              "odds": 1.14,
+              "odds": 1.85,
               "handicap": null
             }
           ]
@@ -1484,62 +1675,109 @@
       ]
     },
     {
-      "event_id": "96481734",
+      "event_id": "96489564",
       "mode": "LIVE",
-      "home": "Athletic Club (dani) (Esports)",
-      "away": "Atleti (marto1505) (Esports)",
-      "league": "Battle - La Liga - 2x4 minutes match",
+      "home": "Spain (AGENT) (Esports)",
+      "away": "Portugal (ORACLE) (Esports)",
+      "league": "H2H GG League - 2x4 minutes match",
       "country": "Esoccer",
       "is_live": true,
-      "start_time": 1796077680000,
+      "start_time": 1796078280000,
       "score": {
-        "home": "3",
-        "away": "1"
+        "home": "1",
+        "away": "0"
       },
       "markets": [
         {
-          "id": "3093558702",
-          "name": "Over/Under Total Goals",
+          "id": "3092360555",
+          "name": "Match Result",
           "selections": [
             {
-              "id": "10937069663",
-              "name": "Over 5.5",
-              "full_name": "Over",
-              "odds": 1.65,
-              "handicap": 5.5
+              "id": "10932301152",
+              "name": "1",
+              "full_name": "Spain (AGENT) (Esports)",
+              "odds": 1.36,
+              "handicap": null
             },
             {
-              "id": "10937069664",
-              "name": "Under 5.5",
-              "full_name": "Under",
-              "odds": 2.07,
-              "handicap": 5.5
+              "id": "10932301153",
+              "name": "X",
+              "full_name": "Draw",
+              "odds": 4.7,
+              "handicap": null
+            },
+            {
+              "id": "10932301154",
+              "name": "2",
+              "full_name": "Portugal (ORACLE) (Esports)",
+              "odds": 5.4,
+              "handicap": null
             }
           ]
         },
         {
-          "id": "3093575526",
-          "name": "Next Team to Score (Goal 5)",
+          "id": "3093580723",
+          "name": "Over/Under Total Goals",
           "selections": [
             {
-              "id": "10937141302",
-              "name": "Athletic Club (dani) (Esports)",
-              "full_name": "Athletic Club (dani) (Esports)",
-              "odds": 1.8,
+              "id": "10937166644",
+              "name": "Over 4.5",
+              "full_name": "Over",
+              "odds": 2.07,
+              "handicap": 4.5
+            },
+            {
+              "id": "10937166645",
+              "name": "Under 4.5",
+              "full_name": "Under",
+              "odds": 1.65,
+              "handicap": 4.5
+            }
+          ]
+        },
+        {
+          "id": "3093580722",
+          "name": "Next Team to Score (Goal 2)",
+          "selections": [
+            {
+              "id": "10937166641",
+              "name": "Spain (AGENT) (Esports)",
+              "full_name": "Spain (AGENT) (Esports)",
+              "odds": 1.67,
               "handicap": null
             },
             {
-              "id": "10937141303",
+              "id": "10937166642",
               "name": "No Score",
               "full_name": "No Score",
-              "odds": 5.7,
+              "odds": 19.0,
               "handicap": null
             },
             {
-              "id": "10937141304",
-              "name": "Atleti (marto1505) (Esports)",
-              "full_name": "Atleti (marto1505) (Esports)",
-              "odds": 2.5,
+              "id": "10937166643",
+              "name": "Portugal (ORACLE) (Esports)",
+              "full_name": "Portugal (ORACLE) (Esports)",
+              "odds": 2.07,
+              "handicap": null
+            }
+          ]
+        },
+        {
+          "id": "3092360551",
+          "name": "Both Teams to Score",
+          "selections": [
+            {
+              "id": "10932301145",
+              "name": "Yes",
+              "full_name": "Yes",
+              "odds": 1.22,
+              "handicap": null
+            },
+            {
+              "id": "10932301146",
+              "name": "No",
+              "full_name": "No",
+              "odds": 3.6,
               "handicap": null
             }
           ]
@@ -1568,14 +1806,14 @@
               "id": "10934654229",
               "name": "Over 4.5",
               "full_name": "Over",
-              "odds": 1.47,
+              "odds": 1.9,
               "handicap": 4.5
             },
             {
               "id": "10934654230",
               "name": "Under 4.5",
               "full_name": "Under",
-              "odds": 2.35,
+              "odds": 1.75,
               "handicap": 4.5
             }
           ]
@@ -1588,21 +1826,21 @@
               "id": "10936930859",
               "name": "CD Olimpia II",
               "full_name": "CD Olimpia II",
-              "odds": 1.55,
+              "odds": 2.0,
               "handicap": null
             },
             {
               "id": "10936930860",
               "name": "No Score",
               "full_name": "No Score",
-              "odds": 2.37,
+              "odds": 1.75,
               "handicap": null
             },
             {
               "id": "10936930861",
               "name": "Estrella Roja II",
               "full_name": "Estrella Roja II",
-              "odds": 27.0,
+              "odds": 25.0,
               "handicap": null
             }
           ]
@@ -1615,14 +1853,14 @@
               "id": "10932875635",
               "name": "Yes",
               "full_name": "Yes",
-              "odds": 9.25,
+              "odds": 9.5,
               "handicap": null
             },
             {
               "id": "10932875636",
               "name": "No",
               "full_name": "No",
-              "odds": 1.02,
+              "odds": 1.015,
               "handicap": null
             }
           ]
@@ -1639,8 +1877,8 @@
       "is_live": true,
       "start_time": 1796077800000,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "2",
+        "away": "1"
       },
       "markets": [
         {
@@ -1651,68 +1889,111 @@
               "id": "10928147492",
               "name": "1",
               "full_name": "FC Barcelona (Voodoo) (Esports)",
-              "odds": 2.42,
+              "odds": 1.33,
               "handicap": null
             },
             {
               "id": "10928147493",
               "name": "X",
               "full_name": "Draw",
-              "odds": 3.6,
+              "odds": 3.75,
               "handicap": null
             },
             {
               "id": "10928147494",
               "name": "2",
               "full_name": "Arsenal (Kenzo) (Esports)",
-              "odds": 2.32,
+              "odds": 9.75,
               "handicap": null
             }
           ]
         },
         {
-          "id": "3093573726",
+          "id": "3093514666",
           "name": "Over/Under Total Goals",
           "selections": [
             {
-              "id": "10937130238",
-              "name": "Over 2.5",
+              "id": "10936890860",
+              "name": "Over 4.5",
               "full_name": "Over",
-              "odds": 1.62,
-              "handicap": 2.5
+              "odds": 2.57,
+              "handicap": 4.5
             },
             {
-              "id": "10937130239",
-              "name": "Under 2.5",
+              "id": "10936890861",
+              "name": "Under 4.5",
               "full_name": "Under",
-              "odds": 2.07,
-              "handicap": 2.5
+              "odds": 1.4,
+              "handicap": 4.5
             }
           ]
         },
         {
-          "id": "3091289968",
-          "name": "Next Team to Score (Goal 1)",
+          "id": "3093581148",
+          "name": "Next Team to Score (Goal 4)",
           "selections": [
             {
-              "id": "10928147495",
+              "id": "10937167858",
               "name": "FC Barcelona (Voodoo) (Esports)",
               "full_name": "FC Barcelona (Voodoo) (Esports)",
-              "odds": 1.9,
+              "odds": 2.42,
               "handicap": null
             },
             {
-              "id": "10928147496",
+              "id": "10937167859",
               "name": "No Score",
               "full_name": "No Score",
-              "odds": 16.0,
+              "odds": 3.15,
               "handicap": null
             },
             {
-              "id": "10928147497",
+              "id": "10937167860",
               "name": "Arsenal (Kenzo) (Esports)",
               "full_name": "Arsenal (Kenzo) (Esports)",
-              "odds": 1.85,
+              "odds": 2.52,
+              "handicap": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "96399396",
+      "mode": "LIVE",
+      "home": "Real Madrid (Andrew) (Esports)",
+      "away": "Paris Saint Germain (George) (Esports)",
+      "league": "eAdriatic League - Champions League - 2x5 minutes match",
+      "country": "Esoccer",
+      "is_live": false,
+      "start_time": 1796078700000,
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "markets": [
+        {
+          "id": "3089167269",
+          "name": "Match Result",
+          "selections": [
+            {
+              "id": "10920235629",
+              "name": "1",
+              "full_name": "Real Madrid (Andrew) (Esports)",
+              "odds": 2.27,
+              "handicap": null
+            },
+            {
+              "id": "10920235630",
+              "name": "X",
+              "full_name": "Draw",
+              "odds": 4.05,
+              "handicap": null
+            },
+            {
+              "id": "10920235631",
+              "name": "2",
+              "full_name": "Paris Saint Germain (George) (Esports)",
+              "odds": 2.37,
               "handicap": null
             }
           ]
@@ -1726,158 +2007,13 @@
       "away": "England (tizzy) (Esports)",
       "league": "Battle - World Cup - 2x4 minutes match",
       "country": "Esoccer",
-      "is_live": true,
+      "is_live": false,
       "start_time": 1796077860000,
       "score": {
-        "home": "2",
-        "away": "1"
+        "home": "5",
+        "away": "2"
       },
-      "markets": [
-        {
-          "id": "3092137472",
-          "name": "Match Result",
-          "selections": [
-            {
-              "id": "10931368678",
-              "name": "1",
-              "full_name": "Spain (reddevil) (Esports)",
-              "odds": 3.55,
-              "handicap": null
-            },
-            {
-              "id": "10931368679",
-              "name": "X",
-              "full_name": "Draw",
-              "odds": 4.2,
-              "handicap": null
-            },
-            {
-              "id": "10931368680",
-              "name": "2",
-              "full_name": "England (tizzy) (Esports)",
-              "odds": 1.65,
-              "handicap": null
-            }
-          ]
-        },
-        {
-          "id": "3093572856",
-          "name": "Over/Under Total Goals",
-          "selections": [
-            {
-              "id": "10937127971",
-              "name": "Over 7.5",
-              "full_name": "Over",
-              "odds": 2.22,
-              "handicap": 7.5
-            },
-            {
-              "id": "10937127972",
-              "name": "Under 7.5",
-              "full_name": "Under",
-              "odds": 1.57,
-              "handicap": 7.5
-            }
-          ]
-        },
-        {
-          "id": "3093574285",
-          "name": "Next Team to Score (Goal 4)",
-          "selections": [
-            {
-              "id": "10937133597",
-              "name": "Spain (reddevil) (Esports)",
-              "full_name": "Spain (reddevil) (Esports)",
-              "odds": 3.25,
-              "handicap": null
-            },
-            {
-              "id": "10937133598",
-              "name": "No Score",
-              "full_name": "No Score",
-              "odds": 32.0,
-              "handicap": null
-            },
-            {
-              "id": "10937133599",
-              "name": "England (tizzy) (Esports)",
-              "full_name": "England (tizzy) (Esports)",
-              "odds": 1.26,
-              "handicap": null
-            }
-          ]
-        },
-        {
-          "id": "3092137469",
-          "name": "Double Chance",
-          "selections": [
-            {
-              "id": "10931368673",
-              "name": "1X",
-              "full_name": "1X",
-              "odds": 1.88,
-              "handicap": null
-            },
-            {
-              "id": "10931368674",
-              "name": "X2",
-              "full_name": "X2",
-              "odds": 1.19,
-              "handicap": null
-            },
-            {
-              "id": "10931368675",
-              "name": "12",
-              "full_name": "12",
-              "odds": 1.14,
-              "handicap": null
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "event_id": "96489968",
-      "mode": "LIVE",
-      "home": "Newcastle UTD (EXECUTIONER) (Esports)",
-      "away": "Aston Villa (FAITH) (Esports)",
-      "league": "H2H GG League - 2x4 minutes match",
-      "country": "Esoccer",
-      "is_live": true,
-      "start_time": 1796077620000,
-      "score": {
-        "home": "1",
-        "away": "1"
-      },
-      "markets": [
-        {
-          "id": "3093572294",
-          "name": "Next Team to Score (Goal 3)",
-          "selections": [
-            {
-              "id": "10937125848",
-              "name": "Newcastle UTD (EXECUTIONER) (Esports)",
-              "full_name": "Newcastle UTD (EXECUTIONER) (Esports)",
-              "odds": 3.55,
-              "handicap": null
-            },
-            {
-              "id": "10937125849",
-              "name": "No Score",
-              "full_name": "No Score",
-              "odds": 1.83,
-              "handicap": null
-            },
-            {
-              "id": "10937125850",
-              "name": "Aston Villa (FAITH) (Esports)",
-              "full_name": "Aston Villa (FAITH) (Esports)",
-              "odds": 3.3,
-              "handicap": null
-            }
-          ]
-        }
-      ]
+      "markets": []
     },
     {
       "event_id": "96481258",
@@ -1886,108 +2022,13 @@
       "away": "Brazil (goldfer) (Esports)",
       "league": "Battle - World Cup - 2x4 minutes match",
       "country": "Esoccer",
-      "is_live": true,
+      "is_live": false,
       "start_time": 1796077860000,
       "score": {
-        "home": "0",
+        "home": "2",
         "away": "2"
       },
-      "markets": [
-        {
-          "id": "3092137276",
-          "name": "Match Result",
-          "selections": [
-            {
-              "id": "10931368174",
-              "name": "1",
-              "full_name": "France (Grellz) (Esports)",
-              "odds": 7.3,
-              "handicap": null
-            },
-            {
-              "id": "10931368175",
-              "name": "X",
-              "full_name": "Draw",
-              "odds": 6.0,
-              "handicap": null
-            },
-            {
-              "id": "10931368176",
-              "name": "2",
-              "full_name": "Brazil (goldfer) (Esports)",
-              "odds": 1.21,
-              "handicap": null
-            }
-          ]
-        },
-        {
-          "id": "3093572885",
-          "name": "Over/Under Total Goals",
-          "selections": [
-            {
-              "id": "10937128065",
-              "name": "Over 4.5",
-              "full_name": "Over",
-              "odds": 1.5,
-              "handicap": 4.5
-            },
-            {
-              "id": "10937128066",
-              "name": "Under 4.5",
-              "full_name": "Under",
-              "odds": 2.35,
-              "handicap": 4.5
-            }
-          ]
-        },
-        {
-          "id": "3093573896",
-          "name": "Next Team to Score (Goal 3)",
-          "selections": [
-            {
-              "id": "10937131166",
-              "name": "France (Grellz) (Esports)",
-              "full_name": "France (Grellz) (Esports)",
-              "odds": 1.8,
-              "handicap": null
-            },
-            {
-              "id": "10937131167",
-              "name": "No Score",
-              "full_name": "No Score",
-              "odds": 17.0,
-              "handicap": null
-            },
-            {
-              "id": "10937131168",
-              "name": "Brazil (goldfer) (Esports)",
-              "full_name": "Brazil (goldfer) (Esports)",
-              "odds": 1.95,
-              "handicap": null
-            }
-          ]
-        },
-        {
-          "id": "3092137272",
-          "name": "Both Teams to Score",
-          "selections": [
-            {
-              "id": "10931368167",
-              "name": "Yes",
-              "full_name": "Yes",
-              "odds": 1.12,
-              "handicap": null
-            },
-            {
-              "id": "10931368168",
-              "name": "No",
-              "full_name": "No",
-              "odds": 4.9,
-              "handicap": null
-            }
-          ]
-        }
-      ]
+      "markets": []
     },
     {
       "event_id": "96395928",
@@ -2011,7 +2052,7 @@
               "id": "10919783646",
               "name": "1",
               "full_name": "Atletico Indepediente II",
-              "odds": 40.0,
+              "odds": 45.0,
               "handicap": null
             },
             {
@@ -2025,7 +2066,7 @@
               "id": "10919783648",
               "name": "2",
               "full_name": "CD Platense II",
-              "odds": 1.01,
+              "odds": 1.008,
               "handicap": null
             }
           ]
@@ -2038,14 +2079,14 @@
               "id": "10936751963",
               "name": "Over 2.5",
               "full_name": "Over",
-              "odds": 1.6,
+              "odds": 1.93,
               "handicap": 2.5
             },
             {
               "id": "10936751964",
               "name": "Under 2.5",
               "full_name": "Under",
-              "odds": 2.1,
+              "odds": 1.72,
               "handicap": 2.5
             }
           ]
@@ -2058,21 +2099,21 @@
               "id": "10937099523",
               "name": "Atletico Indepediente II",
               "full_name": "Atletico Indepediente II",
-              "odds": 4.55,
+              "odds": 5.1,
               "handicap": null
             },
             {
               "id": "10937099524",
               "name": "No Score",
               "full_name": "No Score",
-              "odds": 2.12,
+              "odds": 1.75,
               "handicap": null
             },
             {
               "id": "10937099525",
               "name": "CD Platense II",
               "full_name": "CD Platense II",
-              "odds": 2.35,
+              "odds": 2.9,
               "handicap": null
             }
           ]
@@ -2085,104 +2126,14 @@
               "id": "10919783630",
               "name": "Yes",
               "full_name": "Yes",
-              "odds": 3.5,
+              "odds": 4.1,
               "handicap": null
             },
             {
               "id": "10919783631",
               "name": "No",
               "full_name": "No",
-              "odds": 1.24,
-              "handicap": null
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "event_id": "96481738",
-      "mode": "LIVE",
-      "home": "Barcelona (Dov1n) (Esports)",
-      "away": "Real Madrid (malverz) (Esports)",
-      "league": "Battle - La Liga - 2x4 minutes match",
-      "country": "Esoccer",
-      "is_live": true,
-      "start_time": 1796077680000,
-      "score": {
-        "home": "3",
-        "away": "2"
-      },
-      "markets": [
-        {
-          "id": "3092144328",
-          "name": "Match Result",
-          "selections": [
-            {
-              "id": "10931390965",
-              "name": "1",
-              "full_name": "Barcelona (Dov1n) (Esports)",
-              "odds": 1.42,
-              "handicap": null
-            },
-            {
-              "id": "10931390966",
-              "name": "X",
-              "full_name": "Draw",
-              "odds": 4.25,
-              "handicap": null
-            },
-            {
-              "id": "10931390967",
-              "name": "2",
-              "full_name": "Real Madrid (malverz) (Esports)",
-              "odds": 5.2,
-              "handicap": null
-            }
-          ]
-        },
-        {
-          "id": "3093558947",
-          "name": "Over/Under Total Goals",
-          "selections": [
-            {
-              "id": "10937070248",
-              "name": "Over 7.5",
-              "full_name": "Over",
-              "odds": 1.72,
-              "handicap": 7.5
-            },
-            {
-              "id": "10937070249",
-              "name": "Under 7.5",
-              "full_name": "Under",
-              "odds": 1.98,
-              "handicap": 7.5
-            }
-          ]
-        },
-        {
-          "id": "3093573724",
-          "name": "Next Team to Score (Goal 6)",
-          "selections": [
-            {
-              "id": "10937130233",
-              "name": "Barcelona (Dov1n) (Esports)",
-              "full_name": "Barcelona (Dov1n) (Esports)",
-              "odds": 1.8,
-              "handicap": null
-            },
-            {
-              "id": "10937130234",
-              "name": "No Score",
-              "full_name": "No Score",
-              "odds": 12.5,
-              "handicap": null
-            },
-            {
-              "id": "10937130235",
-              "name": "Real Madrid (malverz) (Esports)",
-              "full_name": "Real Madrid (malverz) (Esports)",
-              "odds": 2.02,
+              "odds": 1.18,
               "handicap": null
             }
           ]
@@ -2211,21 +2162,21 @@
               "id": "10885891407",
               "name": "1",
               "full_name": "Waterhouse",
-              "odds": 1.42,
+              "odds": 1.47,
               "handicap": null
             },
             {
               "id": "10885891408",
               "name": "X",
               "full_name": "Draw",
-              "odds": 3.9,
+              "odds": 3.65,
               "handicap": null
             },
             {
               "id": "10885891409",
               "name": "2",
               "full_name": "Molynes United",
-              "odds": 6.9,
+              "odds": 6.5,
               "handicap": null
             }
           ]
@@ -2238,14 +2189,14 @@
               "id": "10931847381",
               "name": "Over 2.5",
               "full_name": "Over",
-              "odds": 2.1,
+              "odds": 2.32,
               "handicap": 2.5
             },
             {
               "id": "10931847382",
               "name": "Under 2.5",
               "full_name": "Under",
-              "odds": 1.62,
+              "odds": 1.52,
               "handicap": 2.5
             }
           ]
@@ -2258,21 +2209,21 @@
               "id": "10885891559",
               "name": "Waterhouse",
               "full_name": "Waterhouse",
-              "odds": 1.39,
+              "odds": 1.42,
               "handicap": null
             },
             {
               "id": "10885891560",
               "name": "No Score",
               "full_name": "No Score",
-              "odds": 8.0,
+              "odds": 7.0,
               "handicap": null
             },
             {
               "id": "10885891561",
               "name": "Molynes United",
               "full_name": "Molynes United",
-              "odds": 3.75,
+              "odds": 3.85,
               "handicap": null
             }
           ]
@@ -2285,14 +2236,14 @@
               "id": "10931847360",
               "name": "Over 0.5",
               "full_name": "Over",
-              "odds": 1.93,
+              "odds": 2.37,
               "handicap": 0.5
             },
             {
               "id": "10931847361",
               "name": "Under 0.5",
               "full_name": "Under",
-              "odds": 1.75,
+              "odds": 1.5,
               "handicap": 0.5
             }
           ]
@@ -2305,21 +2256,21 @@
               "id": "10885891551",
               "name": "1X",
               "full_name": "1X",
-              "odds": 1.09,
+              "odds": 1.1,
               "handicap": null
             },
             {
               "id": "10885891552",
               "name": "X2",
               "full_name": "X2",
-              "odds": 2.72,
+              "odds": 2.55,
               "handicap": null
             },
             {
               "id": "10885891553",
               "name": "12",
               "full_name": "12",
-              "odds": 1.21,
+              "odds": 1.23,
               "handicap": null
             }
           ]
@@ -2332,14 +2283,14 @@
               "id": "10885891554",
               "name": "Yes",
               "full_name": "Yes",
-              "odds": 2.35,
+              "odds": 2.5,
               "handicap": null
             },
             {
               "id": "10885891555",
               "name": "No",
               "full_name": "No",
-              "odds": 1.5,
+              "odds": 1.45,
               "handicap": null
             }
           ]
@@ -2352,14 +2303,14 @@
               "id": "10885891549",
               "name": "Waterhouse",
               "full_name": "Waterhouse",
-              "odds": 1.1,
+              "odds": 1.12,
               "handicap": null
             },
             {
               "id": "10885891550",
               "name": "Molynes United",
               "full_name": "Molynes United",
-              "odds": 5.5,
+              "odds": 5.1,
               "handicap": null
             }
           ]
@@ -2376,132 +2327,10 @@
       "is_live": true,
       "start_time": 1796077860000,
       "score": {
-        "home": "1",
-        "away": "0"
+        "home": "2",
+        "away": "2"
       },
-      "markets": [
-        {
-          "id": "3092352613",
-          "name": "Match Result",
-          "selections": [
-            {
-              "id": "10932276098",
-              "name": "1",
-              "full_name": "Liverpool (RESISTANCE) (Esports)",
-              "odds": 1.52,
-              "handicap": null
-            },
-            {
-              "id": "10932276099",
-              "name": "X",
-              "full_name": "Draw",
-              "odds": 3.7,
-              "handicap": null
-            },
-            {
-              "id": "10932276100",
-              "name": "2",
-              "full_name": "Atletico De Madrid (CHASER) (Esports)",
-              "odds": 5.0,
-              "handicap": null
-            }
-          ]
-        },
-        {
-          "id": "3093575738",
-          "name": "Over/Under Total Goals",
-          "selections": [
-            {
-              "id": "10937142457",
-              "name": "Over 2.5",
-              "full_name": "Over",
-              "odds": 1.52,
-              "handicap": 2.5
-            },
-            {
-              "id": "10937142458",
-              "name": "Under 2.5",
-              "full_name": "Under",
-              "odds": 2.32,
-              "handicap": 2.5
-            }
-          ]
-        },
-        {
-          "id": "3093573283",
-          "name": "Next Team to Score (Goal 2)",
-          "selections": [
-            {
-              "id": "10937129201",
-              "name": "Liverpool (RESISTANCE) (Esports)",
-              "full_name": "Liverpool (RESISTANCE) (Esports)",
-              "odds": 2.15,
-              "handicap": null
-            },
-            {
-              "id": "10937129202",
-              "name": "No Score",
-              "full_name": "No Score",
-              "odds": 6.2,
-              "handicap": null
-            },
-            {
-              "id": "10937129203",
-              "name": "Atletico De Madrid (CHASER) (Esports)",
-              "full_name": "Atletico De Madrid (CHASER) (Esports)",
-              "odds": 1.98,
-              "handicap": null
-            }
-          ]
-        },
-        {
-          "id": "3092352610",
-          "name": "Double Chance",
-          "selections": [
-            {
-              "id": "10932276093",
-              "name": "1X",
-              "full_name": "1X",
-              "odds": 1.12,
-              "handicap": null
-            },
-            {
-              "id": "10932276094",
-              "name": "X2",
-              "full_name": "X2",
-              "odds": 1.95,
-              "handicap": null
-            },
-            {
-              "id": "10932276095",
-              "name": "12",
-              "full_name": "12",
-              "odds": 1.19,
-              "handicap": null
-            }
-          ]
-        },
-        {
-          "id": "3092352609",
-          "name": "Both Teams to Score",
-          "selections": [
-            {
-              "id": "10932276091",
-              "name": "Yes",
-              "full_name": "Yes",
-              "odds": 1.4,
-              "handicap": null
-            },
-            {
-              "id": "10932276092",
-              "name": "No",
-              "full_name": "No",
-              "odds": 2.57,
-              "handicap": null
-            }
-          ]
-        }
-      ]
+      "markets": []
     },
     {
       "event_id": "96395929",
@@ -2525,21 +2354,21 @@
               "id": "10919783854",
               "name": "1",
               "full_name": "CD Choloma II",
-              "odds": 1.4,
+              "odds": 1.16,
               "handicap": null
             },
             {
               "id": "10919783855",
               "name": "X",
               "full_name": "Draw",
-              "odds": 3.35,
+              "odds": 4.85,
               "handicap": null
             },
             {
               "id": "10919783856",
               "name": "2",
               "full_name": "Real Espana II",
-              "odds": 10.0,
+              "odds": 26.0,
               "handicap": null
             }
           ]
@@ -2552,14 +2381,14 @@
               "id": "10930230864",
               "name": "Over 3.5",
               "full_name": "Over",
-              "odds": 1.47,
+              "odds": 1.8,
               "handicap": 3.5
             },
             {
               "id": "10930230865",
               "name": "Under 3.5",
               "full_name": "Under",
-              "odds": 2.37,
+              "odds": 1.83,
               "handicap": 3.5
             }
           ]
@@ -2572,21 +2401,21 @@
               "id": "10937118320",
               "name": "CD Choloma II",
               "full_name": "CD Choloma II",
-              "odds": 3.35,
+              "odds": 2.87,
               "handicap": null
             },
             {
               "id": "10937118321",
               "name": "No Score",
               "full_name": "No Score",
-              "odds": 2.42,
+              "odds": 1.85,
               "handicap": null
             },
             {
               "id": "10937118322",
               "name": "Real Espana II",
               "full_name": "Real Espana II",
-              "odds": 2.47,
+              "odds": 4.35,
               "handicap": null
             }
           ]
@@ -2599,21 +2428,21 @@
               "id": "10919783835",
               "name": "1X",
               "full_name": "1X",
-              "odds": 1.06,
+              "odds": 1.01,
               "handicap": null
             },
             {
               "id": "10919783836",
               "name": "X2",
               "full_name": "X2",
-              "odds": 2.77,
+              "odds": 5.1,
               "handicap": null
             },
             {
               "id": "10919783837",
               "name": "12",
               "full_name": "12",
-              "odds": 1.24,
+              "odds": 1.11,
               "handicap": null
             }
           ]
@@ -2626,14 +2455,14 @@
               "id": "10919783833",
               "name": "CD Choloma II",
               "full_name": "CD Choloma II",
-              "odds": 1.06,
+              "odds": 1.01,
               "handicap": null
             },
             {
               "id": "10919783834",
               "name": "Real Espana II",
               "full_name": "Real Espana II",
-              "odds": 7.4,
+              "odds": 11.0,
               "handicap": null
             }
           ]
