@@ -3,70 +3,98 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NEXUS | ODDS MOVEMENT</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXUS ODDS MOVEMENT</title>
 <style>
+:root{
+ --bg:#070a11;--panel:#101725;--panel2:#0c1320;
+ --border:#202c40;--text:#edf3ff;--muted:#8492a8;
+ --blue:#2684ff;--cyan:#25d7ed;--green:#25d995;
+ --red:#ff647c;
+}
 *{box-sizing:border-box}
-body{margin:0;background:#05070c;color:#e8efff;font-family:Arial,sans-serif}
-header{padding:20px 25px;background:#0b1220;border-bottom:1px solid #20334e;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.logo{font-size:23px;font-weight:900;letter-spacing:3px}
-.logo span{color:#249bff}
-.status{font-size:12px;color:#39d99b}
-main{max-width:1450px;margin:auto;padding:25px}
-h2{font-size:17px;color:#42baff}
-h3{font-size:14px;color:#9eacc2}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}
-.card,.panel{background:#101a2b;border:1px solid #20334e;border-radius:10px;padding:18px}
-.card small{color:#8e9db5;font-size:11px}
-.value{font-size:25px;color:#39baff;font-weight:bold;margin-top:10px}
-.controls{display:grid;grid-template-columns:2fr 1.3fr 1.3fr;gap:12px}
-label{display:block;color:#9eacc2;font-size:11px;margin-bottom:7px}
-select,input{width:100%;padding:12px;background:#080f1c;border:1px solid #30445f;border-radius:6px;color:white}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
-.stat{background:#091322;border:1px solid #20334e;padding:15px;border-radius:8px}
-.stat small{display:block;color:#8e9db5;font-size:11px}
-.stat strong{display:block;margin-top:8px;font-size:22px}
-.positive{color:#39d99b}
-.negative{color:#ff7373}
-.chart-wrap{height:360px;position:relative;width:100%}
+body{
+ margin:0;background:var(--bg);color:var(--text);
+ font-family:Inter,Arial,sans-serif;
+}
+header{
+ padding:25px 5%;border-bottom:1px solid var(--border);
+ background:#090f1b;
+}
+.brand{font-size:23px;font-weight:900;letter-spacing:2px}
+.status{color:var(--green);font-size:12px;margin-top:8px}
+main{max-width:1450px;margin:auto;padding:25px 5%}
+h2{font-size:17px;margin:0 0 18px}
+.stats{
+ display:grid;grid-template-columns:repeat(4,1fr);
+ gap:13px;margin-bottom:25px
+}
+.stat,.panel{
+ background:var(--panel);border:1px solid var(--border);
+ border-radius:12px;padding:18px
+}
+.stat span{display:block;color:var(--muted);font-size:11px;letter-spacing:1px}
+.stat strong{display:block;font-size:27px;margin-top:9px}
+.controls{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:14px;margin-bottom:18px
+}
+label{display:block;color:var(--muted);font-size:11px;margin-bottom:8px}
+select{
+ width:100%;padding:13px;background:var(--panel2);
+ color:var(--text);border:1px solid var(--border);
+ border-radius:8px;font-size:13px;outline:none
+}
+.metrics{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:13px;margin-bottom:18px
+}
+.metric{background:var(--panel2);border:1px solid var(--border);padding:17px;border-radius:10px}
+.metric span{font-size:11px;color:var(--muted)}
+.metric strong{display:block;font-size:25px;margin-top:8px}
+#movement.positive{color:var(--green)}
+#movement.negative{color:var(--red)}
+.chart-wrap{height:340px;position:relative;width:100%}
 canvas{width:100%;height:100%;display:block}
-.chart-empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;color:#8493aa;padding:20px;pointer-events:none}
-table{width:100%;border-collapse:collapse;min-width:650px;font-size:12px}
-th,td{text-align:left;padding:12px;border-bottom:1px solid #25334a}
-th{color:#8da3c0}
-td{color:#dce7fa}
-button{background:#1679d3;border:0;padding:8px 12px;color:white;border-radius:5px;cursor:pointer}
+.chart-note{font-size:12px;color:var(--muted);margin-top:12px}
 .table-wrap{overflow-x:auto}
-.muted{color:#8493aa;font-size:12px}
-footer{padding:20px;color:#64758d;text-align:center;font-size:11px}
+table{width:100%;border-collapse:collapse;min-width:650px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--border);font-size:12px}
+th{color:var(--muted);font-weight:600}
+td{color:#dce6f6}
+.view{
+ background:#142c4c;color:#72b5ff;border:1px solid #244c7b;
+ padding:7px 12px;border-radius:6px;cursor:pointer
+}
+.view:hover{background:#1b3d68}
+.empty{color:var(--muted);text-align:center;padding:35px 10px;font-size:13px}
+.section{margin-top:20px}
+.footer{color:var(--muted);font-size:11px;text-align:center;padding:25px}
 @media(max-width:750px){
- main{padding:13px}
- header{padding:15px}
- .logo{font-size:17px}
- .grid{grid-template-columns:repeat(2,1fr)}
+ main{padding:18px 4%}
+ .stats{grid-template-columns:repeat(2,1fr)}
  .controls{grid-template-columns:1fr}
- .stats{grid-template-columns:1fr}
+ .metrics{grid-template-columns:1fr 1fr}
+ .metric:last-child{grid-column:span 2}
  .chart-wrap{height:280px}
 }
 </style>
 </head>
 <body>
 <header>
- <div class="logo">NEXUS <span>ODDS MOVEMENT</span></div>
- <div id="status" class="status">● CONNECTING</div>
+ <div class="brand">NEXUS <span style="color:#278cff">ODDS MOVEMENT</span></div>
+ <div class="status" id="connection">● CONNECTING TO DATA...</div>
 </header>
 
 <main>
- <h2>ODDS MOVEMENT TERMINAL</h2>
-
- <div class="grid">
-  <div class="card"><small>LIVE MATCHES</small><div class="value" id="liveCount">--</div></div>
-  <div class="card"><small>PREMATCH MATCHES</small><div class="value" id="preCount">--</div></div>
-  <div class="card"><small>TRACKED SELECTIONS</small><div class="value" id="selectionCount">--</div></div>
-  <div class="card"><small>HISTORY RECORDS</small><div class="value" id="snapshotCount">--</div></div>
+ <div class="stats">
+  <div class="stat"><span>LIVE MATCHES</span><strong id="liveCount">--</strong></div>
+  <div class="stat"><span>PREMATCH MATCHES</span><strong id="preCount">--</strong></div>
+  <div class="stat"><span>TRACKED SELECTIONS</span><strong id="selectionCount">--</strong></div>
+  <div class="stat"><span>HISTORY RECORDS</span><strong id="historyCount">--</strong></div>
  </div>
 
- <div class="panel">
+ <section class="panel">
   <h2>SELECT MARKET</h2>
   <div class="controls">
    <div>
@@ -83,129 +111,168 @@ footer{padding:20px;color:#64758d;text-align:center;font-size:11px}
    </div>
   </div>
 
-  <div class="stats">
-   <div class="stat"><small>OPENING ODDS</small><strong id="opening">--</strong></div>
-   <div class="stat"><small>CURRENT ODDS</small><strong id="current">--</strong></div>
-   <div class="stat"><small>ODDS MOVEMENT</small><strong id="movement">--</strong></div>
+  <div class="metrics">
+   <div class="metric">
+    <span>OPENING ODDS</span>
+    <strong id="opening">--</strong>
+   </div>
+   <div class="metric">
+    <span>CURRENT ODDS</span>
+    <strong id="current">--</strong>
+   </div>
+   <div class="metric">
+    <span>ODDS MOVEMENT</span>
+    <strong id="movement">Awaiting history</strong>
+   </div>
   </div>
- </div>
+ </section>
 
- <div class="panel">
+ <section class="panel section">
   <h2>ODDS HISTORY CHART</h2>
-  <p class="muted">Horizontal axis: recording time | Vertical axis: decimal odds</p>
   <div class="chart-wrap">
    <canvas id="chart"></canvas>
-   <div id="chartEmpty" class="chart-empty">Select a market to view its odds history.</div>
   </div>
-  <p class="muted" id="chartInfo">Waiting for historical data...</p>
- </div>
+  <div class="chart-note" id="chartNote">
+   Horizontal axis: recording time | Vertical axis: decimal odds
+  </div>
+ </section>
 
- <div class="panel">
+ <section class="panel section">
   <h2>AVAILABLE ODDS</h2>
   <div class="table-wrap">
    <table>
     <thead>
-     <tr><th>Match</th><th>Market</th><th>Selection</th><th>Odds</th><th>History</th></tr>
+     <tr>
+      <th>Match</th><th>Market</th><th>Selection</th>
+      <th>Odds</th><th>History</th>
+     </tr>
     </thead>
-    <tbody id="oddsTable">
-     <tr><td colspan="5">Loading...</td></tr>
-    </tbody>
+    <tbody id="oddsTable"></tbody>
    </table>
   </div>
- </div>
-
- <div class="panel">
-  <h2>DATA INFORMATION</h2>
-  <p class="muted">Provider: Stoiximan</p>
-  <p class="muted">Last update: <span id="lastUpdate">--</span></p>
-  <p class="muted">Last history recording: <span id="historyUpdate">--</span></p>
-  <p class="muted">Each successful scan adds a timestamped odds snapshot. Historical points are not invented.</p>
- </div>
+ </section>
 </main>
 
-<footer>NEXUS MARKET FLOW | ODDS MOVEMENT TERMINAL</footer>
+<div class="footer">NEXUS ODDS MOVEMENT · STOIXIMAN DATA</div>
 
 <script>
-let marketData=null;
-let historyData=null;
-let matches=[];
-let selectionsByKey={};
+const $ = id => document.getElementById(id);
 
-const $=id=>document.getElementById(id);
+let normalized = {};
+let historyData = {};
+let matches = [];
+let rows = [];
+let selectedRow = null;
 
-function safe(value){
- return String(value??'').replace(/[&<>"']/g,c=>({
-  '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+function fmt(value){
+ const n = Number(value);
+ return Number.isFinite(n) ? n.toFixed(2) : "--";
+}
+
+function escapeHTML(value){
+ return String(value ?? "").replace(/[&<>"']/g,c=>({
+  "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
  }[c]));
 }
 
-function oddsFormat(value){
- const n=Number(value);
- return Number.isFinite(n)&&n>1?n.toFixed(2):'--';
-}
+function makeRows(){
+ const result = [];
 
-function localTime(value){
- const date=new Date(value);
- if(Number.isNaN(date.getTime())) return String(value);
- return date.toLocaleString([],{
-  day:'2-digit',month:'2-digit',
-  hour:'2-digit',minute:'2-digit'
- });
-}
-
-function matchLabel(match){
- return `${match.home} - ${match.away}`;
-}
-
-function selectionKey(match,market,selection){
- return [
-  match.mode,match.event_id,market.id,selection.id
- ].join('|');
-}
-
-function allRows(){
- const rows=[];
  matches.forEach(match=>{
-  (match.markets||[]).forEach(market=>{
-   (market.selections||[]).forEach(selection=>{
-    const key=selectionKey(match,market,selection);
-    const row={key,match,market,selection};
-    rows.push(row);
-    selectionsByKey[key]=row;
+  (match.markets || []).forEach(market=>{
+   (market.selections || []).forEach(selection=>{
+    const key = [
+     match.mode,
+     match.event_id,
+     market.id,
+     selection.id
+    ].join("|");
+
+    result.push({
+     key,match,market,selection
+    });
    });
   });
  });
- return rows;
+
+ return result;
+}
+
+function getPoints(key){
+ const snapshots = historyData.snapshots || [];
+ const points = [];
+
+ snapshots.forEach(snapshot=>{
+  const item = snapshot.odds?.[key];
+  if(!item) return;
+
+  const value = Number(item.odds);
+  const date = new Date(snapshot.timestamp);
+
+  if(!Number.isFinite(value) || !Number.isFinite(date.getTime())) return;
+
+  points.push({
+   time:date,
+   odds:value
+  });
+ });
+
+ return points.sort((a,b)=>a.time-b.time);
+}
+
+function matchName(match){
+ return `${match.mode === "LIVE" ? "LIVE" : "PREMATCH"} | ${match.home} - ${match.away}`;
 }
 
 function populateMatches(){
- const select=$('matchSelect');
- const old=select.value;
- select.innerHTML='';
+ const select = $("matchSelect");
+ select.innerHTML = "";
 
  matches.forEach((match,index)=>{
-  const option=document.createElement('option');
-  option.value=String(index);
-  option.textContent=
-   `${match.is_live?'LIVE':'PREMATCH'} | ${matchLabel(match)}`;
+  const option = document.createElement("option");
+  option.value = String(index);
+  option.textContent = matchName(match);
   select.appendChild(option);
  });
 
- if(old!==''&&Number(old)<matches.length) select.value=old;
- populateMarkets();
+ if(!matches.length){
+  select.innerHTML = '<option value="">No matches available</option>';
+ }
+}
+
+function currentMatch(){
+ return matches[Number($("matchSelect").value)];
+}
+
+function currentMarket(){
+ const match = currentMatch();
+ if(!match) return null;
+
+ return (match.markets || []).find(
+  market=>String(market.id) === $("marketSelect").value
+ ) || null;
+}
+
+function currentSelection(){
+ const market = currentMarket();
+ if(!market) return null;
+
+ return (market.selections || []).find(
+  selection=>String(selection.id) === $("selectionSelect").value
+ ) || null;
 }
 
 function populateMarkets(){
- const match=matches[Number($('matchSelect').value)];
- const select=$('marketSelect');
- select.innerHTML='';
+ const match = currentMatch();
+ const select = $("marketSelect");
+ select.innerHTML = "";
 
  if(!match) return;
 
- (match.markets||[]).forEach(market=>{
-  const option=document.createElement('option');
-  option.value=market.id;
-  option.textContent=market.name;
+ (match.markets || []).forEach(market=>{
+  const option = document.createElement("option");
+  option.value = String(market.id);
+  option.textContent = market.name;
   select.appendChild(option);
  });
 
@@ -213,284 +280,293 @@ function populateMarkets(){
 }
 
 function populateSelections(){
- const match=matches[Number($('matchSelect').value)];
- const market=match?.markets?.find(
-  m=>String(m.id)===$('marketSelect').value
- );
-
- const select=$('selectionSelect');
- select.innerHTML='';
+ const market = currentMarket();
+ const select = $("selectionSelect");
+ select.innerHTML = "";
 
  if(!market) return;
 
- (market.selections||[]).forEach(selection=>{
-  const option=document.createElement('option');
-  option.value=selection.id;
-  option.textContent=
-   `${selection.name||selection.full_name} @ ${oddsFormat(selection.odds)}`;
+ (market.selections || []).forEach(selection=>{
+  const option = document.createElement("option");
+  option.value = String(selection.id);
+  option.textContent = `${selection.name} @ ${fmt(selection.odds)}`;
   select.appendChild(option);
  });
 
  drawSelected();
 }
 
-function selectedKey(){
- const match=matches[Number($('matchSelect').value)];
- if(!match) return null;
-
- const market=match.markets.find(
-  m=>String(m.id)===$('marketSelect').value
- );
- if(!market) return null;
-
- const selection=market.selections.find(
-  s=>String(s.id)===$('selectionSelect').value
- );
- if(!selection) return null;
-
- return selectionKey(match,market,selection);
-}
-
-function getPoints(key){
- const snapshots=historyData?.snapshots||[];
- const points=[];
-
- snapshots.forEach(snapshot=>{
-  const item=snapshot.odds?.[key];
-  if(!item) return;
-
-  const time=new Date(snapshot.timestamp).getTime();
-  const odds=Number(item.odds);
-
-  if(Number.isFinite(time)&&Number.isFinite(odds)&&odds>1){
-   points.push({time,odds,rawTime:snapshot.timestamp});
-  }
- });
-
- return points.sort((a,b)=>a.time-b.time);
-}
-
 function drawSelected(){
- const key=selectedKey();
- const points=key?getPoints(key):[];
+ const match = currentMatch();
+ const market = currentMarket();
+ const selection = currentSelection();
 
- const match=matches[Number($('matchSelect').value)];
- const market=match?.markets?.find(
-  m=>String(m.id)===$('marketSelect').value
- );
- const selection=market?.selections?.find(
-  s=>String(s.id)===$('selectionSelect').value
- );
-
- const opening=points.length?points[0].odds:selection?.odds;
- const current=selection?.odds;
-
- $('opening').textContent=opening?oddsFormat(opening):'--';
- $('current').textContent=current?oddsFormat(current):'--';
-
- const movement=$('movement');
- movement.className='';
-
- if(opening&&current&&points.length>=2){
-  const percent=(current-opening)/opening*100;
-  movement.textContent=(percent>0?'+':'')+percent.toFixed(2)+'%';
-  movement.classList.add(percent<0?'negative':percent>0?'positive':'');
- }else{
-  movement.textContent='Awaiting history';
- }
-
- drawChart(points);
-
- $('chartInfo').textContent=
-  `${points.length} historical recording(s) for this selection.`;
-}
-
-function drawChart(points){
- const canvas=$('chart');
- const ctx=canvas.getContext('2d');
- const rect=canvas.getBoundingClientRect();
- const ratio=window.devicePixelRatio||1;
-
- canvas.width=Math.max(1,rect.width*ratio);
- canvas.height=Math.max(1,rect.height*ratio);
- ctx.setTransform(ratio,0,0,ratio,0,0);
-
- const width=rect.width;
- const height=rect.height;
- ctx.clearRect(0,0,width,height);
-
- const empty=$('chartEmpty');
-
- if(!points.length){
-  empty.style.display='flex';
-  empty.textContent='No historical recording yet. The first successful scan creates the first point.';
+ if(!match || !market || !selection){
+  selectedRow = null;
+  $("opening").textContent = "--";
+  $("current").textContent = "--";
+  $("movement").textContent = "Awaiting history";
+  $("chartNote").textContent = "No selection available.";
+  drawChart([]);
   return;
  }
 
- empty.style.display='none';
+ const key = [
+  match.mode,match.event_id,market.id,selection.id
+ ].join("|");
 
- const left=55,right=20,top=20,bottom=48;
- const plotW=width-left-right;
- const plotH=height-top-bottom;
+ selectedRow = rows.find(row=>row.key===key) || null;
 
- const values=points.map(p=>p.odds);
- let min=Math.min(...values);
- let max=Math.max(...values);
+ const points = getPoints(key);
+ const opening = points.length ? points[0].odds : Number(selection.odds);
+ const current = Number(selection.odds);
 
- if(min===max){
-  min-=0.1;
-  max+=0.1;
+ $("opening").textContent = fmt(opening);
+ $("current").textContent = fmt(current);
+
+ const movement = $("movement");
+ movement.className = "";
+
+ if(points.length >= 2 && opening > 0){
+  const change = ((current-opening)/opening)*100;
+  movement.textContent = `${change > 0 ? "+" : ""}${change.toFixed(2)}%`;
+  movement.className = change > 0 ? "positive" : change < 0 ? "negative" : "";
  }else{
-  const padding=(max-min)*0.15;
-  min-=padding;
-  max+=padding;
+  movement.textContent = "Awaiting history";
  }
 
- const minTime=points[0].time;
- const maxTime=points[points.length-1].time;
- const timeRange=maxTime-minTime;
+ $("chartNote").textContent =
+  `${points.length} historical recording(s) for this selection.`;
 
- const x=p=>left+(timeRange===0?plotW/2:(p.time-minTime)/timeRange*plotW);
- const y=value=>top+(max-value)/(max-min)*plotH;
+ drawChart(points);
+}
 
- ctx.font='11px Arial';
- ctx.fillStyle='#8493aa';
- ctx.strokeStyle='#25334a';
- ctx.lineWidth=1;
+function autoSelectBestHistory(){
+ let best = null;
+ let bestCount = 1;
+
+ rows.forEach(row=>{
+  const count = getPoints(row.key).length;
+
+  if(count > bestCount){
+   best = row;
+   bestCount = count;
+  }
+ });
+
+ if(!best) return false;
+
+ const matchIndex = matches.indexOf(best.match);
+ $("matchSelect").value = String(matchIndex);
+
+ const match = currentMatch();
+ $("marketSelect").innerHTML = "";
+
+ (match.markets || []).forEach(market=>{
+  const option = document.createElement("option");
+  option.value = String(market.id);
+  option.textContent = market.name;
+  $("marketSelect").appendChild(option);
+ });
+
+ $("marketSelect").value = String(best.market.id);
+
+ const market = currentMarket();
+ $("selectionSelect").innerHTML = "";
+
+ (market.selections || []).forEach(selection=>{
+  const option = document.createElement("option");
+  option.value = String(selection.id);
+  option.textContent = `${selection.name} @ ${fmt(selection.odds)}`;
+  $("selectionSelect").appendChild(option);
+ });
+
+ $("selectionSelect").value = String(best.selection.id);
+ drawSelected();
+
+ return true;
+}
+
+function drawChart(points){
+ const canvas = $("chart");
+ const ctx = canvas.getContext("2d");
+ const rect = canvas.getBoundingClientRect();
+ const dpr = window.devicePixelRatio || 1;
+
+ canvas.width = Math.max(1,rect.width*dpr);
+ canvas.height = Math.max(1,rect.height*dpr);
+ ctx.setTransform(dpr,0,0,dpr,0,0);
+
+ const width = rect.width;
+ const height = rect.height;
+ ctx.clearRect(0,0,width,height);
+
+ const left = 58;
+ const right = 18;
+ const top = 20;
+ const bottom = 48;
+ const chartW = width-left-right;
+ const chartH = height-top-bottom;
+
+ ctx.font = "11px Arial";
+ ctx.fillStyle = "#8492a8";
+ ctx.strokeStyle = "#253247";
+ ctx.lineWidth = 1;
+
+ if(points.length === 0){
+  ctx.textAlign = "center";
+  ctx.fillText("NO HISTORICAL DATA",width/2,height/2);
+  return;
+ }
+
+ const values = points.map(p=>p.odds);
+ let min = Math.min(...values);
+ let max = Math.max(...values);
+
+ if(min === max){
+  min -= 0.1;
+  max += 0.1;
+ }else{
+  const pad = (max-min)*0.18;
+  min -= pad;
+  max += pad;
+ }
+
+ const x = index => left + (
+  points.length === 1 ? chartW/2 : index/(points.length-1)*chartW
+ );
+ const y = value => top + (max-value)/(max-min)*chartH;
 
  for(let i=0;i<=4;i++){
-  const value=min+(max-min)*i/4;
-  const py=y(value);
+  const value = min+(max-min)*i/4;
+  const py = y(value);
+
   ctx.beginPath();
   ctx.moveTo(left,py);
   ctx.lineTo(width-right,py);
   ctx.stroke();
-  ctx.fillText(value.toFixed(2),5,py+4);
+
+  ctx.textAlign = "right";
+  ctx.fillText(value.toFixed(2),left-10,py+4);
  }
 
- const labels=Math.min(points.length,5);
- for(let i=0;i<labels;i++){
-  const index=labels===1?0:Math.round(i*(points.length-1)/(labels-1));
-  const point=points[index];
-  const px=x(point);
-  ctx.fillStyle='#8493aa';
-  ctx.textAlign='center';
-  ctx.fillText(
-   new Date(point.time).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}),
-   px,height-25
-  );
-  ctx.fillText(
-   new Date(point.time).toLocaleDateString([],{day:'2-digit',month:'2-digit'}),
-   px,height-10
-  );
- }
-
- ctx.textAlign='left';
-
- if(points.length===1){
-  ctx.fillStyle='#29baff';
+ points.forEach((point,index)=>{
+  const px = x(index);
+  ctx.strokeStyle = "#253247";
   ctx.beginPath();
-  ctx.arc(x(points[0]),y(points[0].odds),5,0,Math.PI*2);
-  ctx.fill();
- }else{
-  ctx.strokeStyle='#29baff';
-  ctx.lineWidth=2.5;
-  ctx.beginPath();
+  ctx.moveTo(px,top);
+  ctx.lineTo(px,height-bottom);
+  ctx.stroke();
 
+  ctx.fillStyle = "#8492a8";
+  ctx.textAlign = "center";
+  const label = point.time.toLocaleTimeString([],{
+   hour:"2-digit",minute:"2-digit"
+  });
+  ctx.fillText(label,px,height-bottom+20);
+ });
+
+ if(points.length > 1){
+  ctx.beginPath();
   points.forEach((point,index)=>{
-   const px=x(point);
-   const py=y(point.odds);
+   const px=x(index),py=y(point.odds);
    if(index===0) ctx.moveTo(px,py);
    else ctx.lineTo(px,py);
   });
-
+  ctx.strokeStyle="#2684ff";
+  ctx.lineWidth=3;
   ctx.stroke();
-
-  points.forEach(point=>{
-   ctx.fillStyle='#39d99b';
-   ctx.beginPath();
-   ctx.arc(x(point),y(point.odds),3.5,0,Math.PI*2);
-   ctx.fill();
-  });
  }
 
- ctx.fillStyle='#e8efff';
- ctx.font='bold 11px Arial';
- ctx.fillText('ODDS',left,12);
+ points.forEach((point,index)=>{
+  const px=x(index),py=y(point.odds);
+  ctx.beginPath();
+  ctx.arc(px,py,5,0,Math.PI*2);
+  ctx.fillStyle="#25d7ed";
+  ctx.fill();
+  ctx.strokeStyle="#0c1320";
+  ctx.lineWidth=2;
+  ctx.stroke();
+ });
 }
 
 function renderTable(){
- const rows=allRows();
- $('oddsTable').innerHTML=rows.map(row=>`
-  <tr>
-   <td>${safe(matchLabel(row.match))}</td>
-   <td>${safe(row.market.name)}</td>
-   <td>${safe(row.selection.name||row.selection.full_name)}</td>
-   <td>${oddsFormat(row.selection.odds)}</td>
-   <td><button data-key="${safe(row.key)}">VIEW CHART</button></td>
-  </tr>
- `).join('')||'<tr><td colspan="5">No selections available.</td></tr>';
+ const body = $("oddsTable");
+ body.innerHTML = "";
 
- $('oddsTable').querySelectorAll('button[data-key]').forEach(button=>{
-  button.addEventListener('click',()=>{
-   const row=selectionsByKey[button.dataset.key];
-   if(!row) return;
+ rows.forEach(row=>{
+  const tr = document.createElement("tr");
+  const count = getPoints(row.key).length;
 
-   const matchIndex=matches.indexOf(row.match);
-   $('matchSelect').value=String(matchIndex);
+  tr.innerHTML = `
+   <td>${escapeHTML(row.match.home)} - ${escapeHTML(row.match.away)}</td>
+   <td>${escapeHTML(row.market.name)}</td>
+   <td>${escapeHTML(row.selection.name)}</td>
+   <td>${fmt(row.selection.odds)}</td>
+   <td><button class="view" type="button">VIEW CHART</button></td>
+  `;
+
+  tr.querySelector("button").addEventListener("click",()=>{
+   $("matchSelect").value = String(matches.indexOf(row.match));
    populateMarkets();
-   $('marketSelect').value=row.market.id;
+   $("marketSelect").value = String(row.market.id);
    populateSelections();
-   $('selectionSelect').value=row.selection.id;
+   $("selectionSelect").value = String(row.selection.id);
    drawSelected();
-   window.scrollTo({top:0,behavior:'smooth'});
+   window.scrollTo({top:0,behavior:"smooth"});
   });
+
+  body.appendChild(tr);
  });
+}
+
+function updateStats(){
+ $("liveCount").textContent = normalized.live_matches ?? "--";
+ $("preCount").textContent = normalized.prematch_matches ?? "--";
+ $("selectionCount").textContent = normalized.total_selections ?? rows.length;
+ $("historyCount").textContent = historyData.snapshot_count ?? (historyData.snapshots || []).length;
 }
 
 async function start(){
  try{
-  const [marketResponse,historyResponse]=await Promise.all([
-   fetch('./data/normalized.json?t='+Date.now(),{cache:'no-store'}),
-   fetch('./data/odds_history.json?t='+Date.now(),{cache:'no-store'})
+  const [normalResponse,historyResponse] = await Promise.all([
+   fetch("./data/normalized.json?t="+Date.now(),{cache:"no-store"}),
+   fetch("./data/odds_history.json?t="+Date.now(),{cache:"no-store"})
   ]);
 
-  if(!marketResponse.ok) throw new Error('normalized.json HTTP '+marketResponse.status);
-  if(!historyResponse.ok) throw new Error('odds_history.json HTTP '+historyResponse.status);
+  if(!normalResponse.ok) throw new Error("Could not load normalized.json");
+  if(!historyResponse.ok) throw new Error("Could not load odds_history.json");
 
-  marketData=await marketResponse.json();
-  historyData=await historyResponse.json();
+  normalized = await normalResponse.json();
+  historyData = await historyResponse.json();
 
-  matches=marketData.matches||[];
+  matches = normalized.matches || [];
+  rows = makeRows();
 
-  $('liveCount').textContent=matches.filter(m=>m.is_live).length;
-  $('preCount').textContent=matches.filter(m=>!m.is_live).length;
-  $('selectionCount').textContent=allRows().length;
-  $('snapshotCount').textContent=historyData.snapshot_count??historyData.snapshots?.length??0;
-
-  $('lastUpdate').textContent=marketData.updated_at||'--';
-
-  const snapshots=historyData.snapshots||[];
-  $('historyUpdate').textContent=
-   snapshots.length?localTime(snapshots[snapshots.length-1].timestamp):'--';
-
+  updateStats();
   populateMatches();
+
+  $("matchSelect").addEventListener("change",populateMarkets);
+  $("marketSelect").addEventListener("change",populateSelections);
+  $("selectionSelect").addEventListener("change",drawSelected);
+
+  populateMarkets();
+  autoSelectBestHistory();
   renderTable();
 
-  $('status').textContent='● DATA CONNECTED';
+  $("connection").textContent = "● DATA CONNECTED";
+  $("connection").style.color = "var(--green)";
+
  }catch(error){
   console.error(error);
-  $('status').textContent='● DATA ERROR';
-  $('status').style.color='#ff7373';
-  $('chartEmpty').textContent=
-   'Could not load market/history data. Check GitHub Pages files.';
+  $("connection").textContent = "● DATA ERROR: "+error.message;
+  $("connection").style.color = "var(--red)";
  }
 }
 
-$('matchSelect').addEventListener('change',populateMarkets);
-$('marketSelect').addEventListener('change',populateSelections);
-$('selectionSelect').addEventListener('change',drawSelected);
-window.addEventListener('resize',drawSelected);
+window.addEventListener("resize",()=>{
+ if(selectedRow) drawChart(getPoints(selectedRow.key));
+});
 
 start();
 </script>
