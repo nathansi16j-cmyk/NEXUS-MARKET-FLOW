@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXUS MARKET FLOW 2.0</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#05070c;color:#e8efff;font-family:Arial,sans-serif}
+header{height:76px;background:#0b1220;border-bottom:1px solid #1b3150;padding:15px 25px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:25px;font-weight:900;letter-spacing:4px}
+.logo span{color:#249bff}
+.status{color:#39d99b;font-size:12px}
+.layout{display:flex;min-height:calc(100vh - 76px)}
+nav{width:220px;background:#09101c;padding:20px 12px;border-right:1px solid #17263b}
+nav button{display:block;width:100%;padding:13px;margin:4px 0;background:transparent;color:#9eacc2;border:0;text-align:left;border-radius:7px;cursor:pointer}
+nav button:hover,nav button.active{background:#142744;color:#39baff}
+main{flex:1;padding:25px;min-width:0}
+h2{font-size:19px;color:#42baff;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px;margin-bottom:25px}
+.card{background:#101a2b;border:1px solid #20334e;border-radius:10px;padding:20px}
+.card small{color:#8e9db5}
+.value{font-size:26px;font-weight:bold;color:#36baff;margin-top:12px}
+.panel{background:#101a2b;border:1px solid #20334e;border-radius:10px;padding:20px;margin-bottom:20px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:13px;border-bottom:1px solid #25334a}
+th{color:#8da3c0}
+.empty{text-align:center;color:#8493aa;padding:30px}
+input{background:#080f1c;border:1px solid #30445f;border-radius:6px;padding:10px;color:white;width:100%;margin:7px 0 15px}
+label{color:#9eacc2;font-size:12px}
+.action{background:#1679d3;border:0;padding:11px 17px;color:white;border-radius:6px;cursor:pointer}
+.result{font-size:22px;color:#39baff;margin-top:15px}
+.page{display:none}
+.page.active{display:block}
+footer{color:#64758d;font-size:11px;margin-top:30px}
+@media(max-width:700px){.layout{display:block}nav{width:100%;display:flex;overflow-x:auto}nav button{min-width:130px}main{padding:15px}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">NEXUS <span>MARKET FLOW</span></div>
+ <div class="status">● DASHBOARD ONLINE</div>
+</header>
+
+<div class="layout">
+<nav>
+ <button class="active" onclick="showPage('dashboard',this)">Dashboard</button>
+ <button onclick="showPage('live',this)">Live Scanner</button>
+ <button onclick="showPage('prematch',this)">Prematch Scanner</button>
+ <button onclick="showPage('wrong',this)">Wrong Lines</button>
+ <button onclick="showPage('drops',this)">Dropping Odds</button>
+ <button onclick="showPage('steam',this)">Steam Moves</button>
+ <button onclick="showPage('ev',this)">+EV Scanner</button>
+ <button onclick="showPage('calculators',this)">Calculators</button>
+ <button onclick="showPage('clv',this)">CLV Tracker</button>
+ <button onclick="showPage('history',this)">History</button>
+ <button onclick="showPage('settings',this)">Settings</button>
+</nav>
+
+<main>
+
+<section id="dashboard" class="page active">
+<h2>MARKET OVERVIEW</h2>
+<div class="grid">
+ <div class="card"><small>LIVE MATCHES</small><div class="value">--</div></div>
+ <div class="card"><small>WRONG LINES</small><div class="value">--</div></div>
+ <div class="card"><small>ODDS DROPS</small><div class="value">--</div></div>
+ <div class="card"><small>STRONG SIGNALS</small><div class="value">--</div></div>
+</div>
+<div class="panel">
+<h2>MARKET SCANNER</h2>
+<table>
+<thead><tr><th>Match</th><th>Market</th><th>Bookmaker</th><th>Odds</th><th>Signal</th></tr></thead>
+<tbody><tr><td colspan="5" class="empty">Waiting for real market data...</td></tr></tbody>
+</table>
+</div>
+<div class="panel">
+<h2>INTELLIGENCE MODULES</h2>
+<div class="grid">
+<div class="card">WRONG LINE DETECTOR</div>
+<div class="card">ODDS DROP DETECTOR</div>
+<div class="card">STEAM MOVE DETECTOR</div>
+<div class="card">MONEY FLOW ANALYSIS</div>
+<div class="card">+EV ANALYSIS</div>
+<div class="card">HISTORICAL ANALYSIS</div>
+</div>
+</div>
+</section>
+
+<section id="live" class="page">
+<h2>LIVE SCANNER</h2>
+<div class="panel">Live football market data will appear here after provider integration.</div>
+</section>
+
+<section id="prematch" class="page">
+<h2>PREMATCH SCANNER</h2>
+<div class="panel">Prematch football market data will appear here after provider integration.</div>
+</section>
+
+<section id="wrong" class="page">
+<h2>WRONG LINE DETECTOR</h2>
+<div class="panel">Stoiximan vs market fair odds comparison.</div>
+</section>
+
+<section id="drops" class="page">
+<h2>DROPPING ODDS</h2>
+<div class="panel">Historical odds movements and drop detection.</div>
+</section>
+
+<section id="steam" class="page">
+<h2>STEAM MOVES</h2>
+<div class="panel">Multiple bookmaker movement detection.</div>
+</section>
+
+<section id="ev" class="page">
+<h2>+EV SCANNER</h2>
+<div class="panel">Positive expected value opportunities will appear here.</div>
+</section>
+
+<section id="calculators" class="page">
+<h2>VALUE CALCULATORS</h2>
+<div class="grid">
+<div class="panel">
+<h3>EV CALCULATOR</h3>
+<label>Odds</label>
+<input id="evOdds" type="number" step="0.01" value="2.10">
+<label>Estimated probability (%)</label>
+<input id="evProb" type="number" step="0.1" value="55">
+<label>Stake (€)</label>
+<input id="evStake" type="number" value="10">
+<button class="action" onclick="calculateEV()">Calculate EV</button>
+<div class="result" id="evResult">--</div>
+</div>
+<div class="panel">
+<h3>NO-VIG CALCULATOR</h3>
+<label>Home odds</label>
+<input id="homeOdds" type="number" step="0.01" value="2.00">
+<label>Draw odds</label>
+<input id="drawOdds" type="number" step="0.01" value="3.40">
+<label>Away odds</label>
+<input id="awayOdds" type="number" step="0.01" value="3.80">
+<button class="action" onclick="calculateNoVig()">Calculate No-Vig</button>
+<div class="result" id="noVigResult">--</div>
+</div>
+</div>
+</section>
+
+<section id="clv" class="page">
+<h2>CLV TRACKER</h2>
+<div class="panel">Track entry odds against closing odds. Historical tracking will be connected later.</div>
+</section>
+
+<section id="history" class="page">
+<h2>MARKET HISTORY</h2>
+<div class="panel">Historical matches, odds snapshots and previous signals.</div>
+</section>
+
+<section id="settings" class="page">
+<h2>SYSTEM SETTINGS</h2>
+<div class="panel">
+<p>Scanner: LIVE + PREMATCH</p>
+<p>Alerts: NORMAL + STRONG</p>
+<p>Target bookmaker: STOIXIMAN</p>
+<p>Deployment: FREE CLOUD SCHEDULED SCANNING</p>
+<p>Data providers: Pending configuration</p>
+</div>
+</section>
+
+<footer>NEXUS MARKET FLOW 2.0 | INTELLIGENCE TERMINAL</footer>
+</main>
+</div>
+
+<script>
+function showPage(id,button){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ document.getElementById(id).classList.add('active');
+ document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+ button.classList.add('active');
+}
+
+function calculateEV(){
+ const odds=Number(document.getElementById('evOdds').value);
+ const probability=Number(document.getElementById('evProb').value)/100;
+ const stake=Number(document.getElementById('evStake').value);
+ if(odds<=1||probability<=0||probability>1||stake<=0){
+  document.getElementById('evResult').textContent='Invalid inputs';
+  return;
+ }
+ const ev=(probability*odds-1)*100;
+ const money=stake*(probability*odds-1);
+ document.getElementById('evResult').textContent=
+  'EV: '+ev.toFixed(2)+'% | Expected value: €'+money.toFixed(2);
+}
+
+function calculateNoVig(){
+ const values=[
+  Number(document.getElementById('homeOdds').value),
+  Number(document.getElementById('drawOdds').value),
+  Number(document.getElementById('awayOdds').value)
+ ];
+ if(values.some(x=>x<=1)){
+  document.getElementById('noVigResult').textContent='Invalid odds';
+  return;
+ }
+ const probs=values.map(x=>1/x);
+ const total=probs.reduce((a,b)=>a+b,0);
+ const fair=probs.map(p=>(p/total*100).toFixed(2)+'%');
+ document.getElementById('noVigResult').textContent=
+  'Home: '+fair[0]+' | Draw: '+fair[1]+' | Away: '+fair[2];
+}
+</script>
+</body>
+</html>
