@@ -1,13 +1,12 @@
 {
   "company": "stoiximan",
   "file": "site_live_stoiximan.json",
-  "updated_at": "2026-11-30T22:15:31Z",
+  "updated_at": "2026-11-30T22:16:10Z",
   "data": {
     "sports": {
       "byId": {
         "FOOT": {
           "zoneIdList": [
-            11382,
             10004,
             11340,
             11333,
@@ -65,15 +64,6 @@
           "name": "Table Tennis",
           "displayOrder": 10
         },
-        "DART": {
-          "zoneIdList": [
-            189737
-          ],
-          "id": "DART",
-          "sportId": 48,
-          "name": "Darts",
-          "displayOrder": 17
-        },
         "FUTS": {
           "zoneIdList": [
             10675
@@ -103,12 +93,10 @@
         "VOLL",
         "TABL",
         "VRTS",
-        "FUTS",
-        "DART"
+        "FUTS"
       ],
       "byIdLeagueIdList": {
         "FOOT": [
-          17083,
           186757,
           17249,
           182872,
@@ -117,6 +105,7 @@
           194781,
           204604,
           201034,
+          195867,
           203860,
           206059
         ],
@@ -147,9 +136,6 @@
           204894,
           204851
         ],
-        "DART": [
-          198840
-        ],
         "FUTS": [
           195862
         ],
@@ -162,15 +148,6 @@
       }
     },
     "zones": {
-      "11382": {
-        "id": 11382,
-        "name": "Portugal",
-        "leagueIdList": [
-          17083
-        ],
-        "code": "portugal",
-        "displayOrder": -58000
-      },
       "11326": {
         "id": 11326,
         "name": "USA",
@@ -384,15 +361,6 @@
         "code": "copa-america",
         "displayOrder": 0
       },
-      "189737": {
-        "id": 189737,
-        "name": "WDF",
-        "leagueIdList": [
-          198840
-        ],
-        "code": "wdf",
-        "displayOrder": 200
-      },
       "189438": {
         "id": 189438,
         "name": "Esoccer",
@@ -401,7 +369,8 @@
           201034,
           203860,
           204604,
-          206059
+          206059,
+          195867
         ],
         "code": "esoccer",
         "displayOrder": 21000
@@ -415,14 +384,6 @@
           96510642
         ],
         "displayOrder": 70
-      },
-      "17083": {
-        "id": 17083,
-        "name": "Primeira Liga",
-        "eventIdList": [
-          95434767
-        ],
-        "displayOrder": 1340
       },
       "17249": {
         "id": 17249,
@@ -542,7 +503,8 @@
         "name": "Stars League",
         "eventIdList": [
           96523081,
-          96523082
+          96523082,
+          96524967
         ],
         "displayOrder": 3
       },
@@ -612,14 +574,6 @@
         ],
         "displayOrder": 30320
       },
-      "198840": {
-        "id": 198840,
-        "name": "World Championship",
-        "eventIdList": [
-          96494950
-        ],
-        "displayOrder": 119823
-      },
       "201034": {
         "id": 201034,
         "name": "eAdriatic League - International - 2x5 minutes match",
@@ -633,7 +587,6 @@
         "id": 203063,
         "name": "Copa America",
         "eventIdList": [
-          96523877,
           96523869,
           96523873
         ],
@@ -652,9 +605,9 @@
         "id": 204604,
         "name": "H2H GG League - 2x4 minutes match",
         "eventIdList": [
-          96489965,
           96489586,
-          96489800
+          96489800,
+          96512873
         ],
         "displayOrder": 75135
       },
@@ -675,7 +628,6 @@
         "id": 204851,
         "name": "Czechia",
         "eventIdList": [
-          96525795,
           96526145,
           96526206
         ],
@@ -736,11 +688,21 @@
           96523229
         ],
         "displayOrder": 1
+      },
+      "195867": {
+        "id": 195867,
+        "name": "GT Leagues - 2x6 minutes match",
+        "eventIdList": [
+          96457625,
+          96457726,
+          96458246
+        ],
+        "displayOrder": 75980
       }
     },
-    "version": 263340001119081,
-    "contentVersion": 263340000379349,
-    "availabilitiesVersion": 62810,
+    "version": 263340001119561,
+    "contentVersion": 263340000379537,
+    "availabilitiesVersion": 62822,
     "events": {
       "96395930": {
         "id": 96395930,
@@ -804,8 +766,8 @@
           3093558486,
           3093536062
         ],
-        "version": 461,
-        "contentVersion": 104,
+        "version": 470,
+        "contentVersion": 105,
         "totalMarketsAvailable": 74,
         "url": "/live/maria-aran-teixido-garcia-carolina-meligeni-rodrigues-alves/96478360/",
         "participants": [
@@ -832,7 +794,7 @@
         "liveData": {
           "score": {
             "home": "40",
-            "away": "15"
+            "away": "30"
           },
           "results": {
             "serverAway": true,
@@ -873,7 +835,7 @@
           3093558186,
           3092368149
         ],
-        "version": 36,
+        "version": 40,
         "contentVersion": 6,
         "totalMarketsAvailable": 5,
         "url": "/live/aston-villa-faith-esports-arsenal-unleashed-esports/96489800/",
@@ -898,7 +860,7 @@
             "away": "1"
           },
           "clock": {
-            "secondsSinceStart": 169
+            "secondsSinceStart": 209
           },
           "results": {
             "sportId": 1,
@@ -1066,44 +1028,6 @@
         "displayOrder": 11,
         "betradarMatchId": 77272966
       },
-      "96494950": {
-        "id": 96494950,
-        "zoneId": 189737,
-        "leagueId": 198840,
-        "sportId": "DART",
-        "ardSportId": 48,
-        "marketIdList": [
-          3092506664
-        ],
-        "version": 9,
-        "contentVersion": 9,
-        "totalMarketsAvailable": 1,
-        "url": "/live/matthew-edgar-tomoya-goto/96494950/",
-        "participants": [
-          {
-            "name": "Matthew Edgar",
-            "isHome": true
-          },
-          {
-            "name": "Tomoya Goto"
-          }
-        ],
-        "willGoLive": true,
-        "startTime": 1796076900000,
-        "liveData": {
-          "results": {
-            "matchScore": {
-              "home": "0",
-              "away": "0"
-            },
-            "sportId": 48,
-            "sortingIndex": 0
-          },
-          "periodDescription": "Leg 0"
-        },
-        "displayOrder": 55,
-        "betradarMatchId": 76631964
-      },
       "96525250": {
         "id": 96525250,
         "zoneId": 189542,
@@ -1116,8 +1040,8 @@
           3093512948,
           3093512939
         ],
-        "version": 1,
-        "contentVersion": 1,
+        "version": 2,
+        "contentVersion": 2,
         "totalMarketsAvailable": 40,
         "url": "/virtuals/soccer/greek/96525250/?igmen=false",
         "participants": [
@@ -1131,6 +1055,7 @@
             "teamId": 1978286
           }
         ],
+        "isSuspended": true,
         "isVirtual": true,
         "startTime": 1796076960000,
         "liveData": {
@@ -1250,7 +1175,7 @@
           3091592176,
           3091592174
         ],
-        "version": 92,
+        "version": 94,
         "contentVersion": 15,
         "totalMarketsAvailable": 34,
         "url": "/live/vila-real-ce-cefat-ce/96465341/",
@@ -1278,7 +1203,7 @@
             "away": "0"
           },
           "clock": {
-            "secondsSinceStart": 898
+            "secondsSinceStart": 938
           },
           "results": {
             "sportId": 1,
@@ -1298,8 +1223,8 @@
           3093558449,
           3093558461
         ],
-        "version": 26,
-        "contentVersion": 12,
+        "version": 32,
+        "contentVersion": 14,
         "totalMarketsAvailable": 24,
         "url": "/live/leonel-cesar-castro-juan-cruz-alcon/96524061/",
         "participants": [
@@ -1358,8 +1283,8 @@
         "sportId": "TABL",
         "ardSportId": 21,
         "marketIdList": [],
-        "version": 140,
-        "contentVersion": 140,
+        "version": 148,
+        "contentVersion": 148,
         "totalMarketsAvailable": 0,
         "url": "/live/jakub-komorowicz-mateusz-michta/96525791/",
         "participants": [
@@ -1376,8 +1301,8 @@
         "startTime": 1796076000000,
         "liveData": {
           "score": {
-            "home": "5",
-            "away": "7"
+            "home": "8",
+            "away": "8"
           },
           "results": {
             "serverAway": true,
@@ -1418,11 +1343,12 @@
         "sportId": "FUTS",
         "ardSportId": 24,
         "marketIdList": [
-          3093480917
+          3093480917,
+          3093553444
         ],
-        "version": 518,
+        "version": 525,
         "contentVersion": 290,
-        "totalMarketsAvailable": 3,
+        "totalMarketsAvailable": 4,
         "url": "/live/belenenses-sc-barbarense/96468321/",
         "participants": [
           {
@@ -1516,8 +1442,8 @@
           3093556829,
           3093558688
         ],
-        "version": 170,
-        "contentVersion": 86,
+        "version": 177,
+        "contentVersion": 91,
         "totalMarketsAvailable": 39,
         "url": "/live/dominik-marasek-matej-myler/96525241/",
         "participants": [
@@ -1534,12 +1460,12 @@
         "startTime": 1796076300000,
         "liveData": {
           "score": {
-            "home": "11",
-            "away": "7"
+            "home": "0",
+            "away": "2"
           },
           "results": {
-            "serverAway": true,
-            "currentSetNumber": 2,
+            "serverHome": true,
+            "currentSetNumber": 3,
             "currentScore": {
               "home": "1",
               "away": "1"
@@ -1548,15 +1474,19 @@
               {
                 "home": "10",
                 "away": "12"
+              },
+              {
+                "home": "11",
+                "away": "7"
               }
             ],
             "totalSetsScore": {
-              "home": "0",
+              "home": "1",
               "away": "1"
             },
             "sportId": 21
           },
-          "periodDescription": "Game 2"
+          "periodDescription": "Game 3"
         },
         "displayOrder": 0
       },
@@ -1569,10 +1499,10 @@
         "marketIdList": [
           3091792538,
           3093558889,
-          3093558921
+          3093558895
         ],
-        "version": 12,
-        "contentVersion": 8,
+        "version": 27,
+        "contentVersion": 16,
         "totalMarketsAvailable": 39,
         "url": "/live/dmitri-culaghin-maxim-turcanu/96470992/",
         "participants": [
@@ -1589,8 +1519,8 @@
         "startTime": 1796076900000,
         "liveData": {
           "score": {
-            "home": "1",
-            "away": "0"
+            "home": "3",
+            "away": "2"
           },
           "results": {
             "serverHome": true,
@@ -1666,8 +1596,8 @@
           3093558210,
           3093544491
         ],
-        "version": 1265,
-        "contentVersion": 292,
+        "version": 1269,
+        "contentVersion": 293,
         "totalMarketsAvailable": 6,
         "url": "/live/scarlett-nicholson-shihomi-li-xuan-leong/96437632/",
         "participants": [
@@ -1694,7 +1624,7 @@
         "liveData": {
           "score": {
             "home": "15",
-            "away": "0"
+            "away": "15"
           },
           "results": {
             "serverHome": true,
@@ -1784,9 +1714,9 @@
           3090877907,
           3093558110
         ],
-        "version": 180,
-        "contentVersion": 113,
-        "totalMarketsAvailable": 11,
+        "version": 200,
+        "contentVersion": 123,
+        "totalMarketsAvailable": 3,
         "url": "/live/oliwier-sokolowski-grzegorz-marud/96447272/",
         "participants": [
           {
@@ -1804,8 +1734,8 @@
         "startTime": 1796076300000,
         "liveData": {
           "score": {
-            "home": "8",
-            "away": "6"
+            "home": "10",
+            "away": "8"
           },
           "results": {
             "serverHome": true,
@@ -1846,9 +1776,9 @@
           3093533939,
           3093473502
         ],
-        "version": 1328,
+        "version": 1338,
         "contentVersion": 125,
-        "totalMarketsAvailable": 14,
+        "totalMarketsAvailable": 13,
         "url": "/live/mushuc-runa-cd-tecnico-universitario/96128672/",
         "participants": [
           {
@@ -1877,7 +1807,7 @@
             "away": "3"
           },
           "clock": {
-            "secondsSinceStart": 5175
+            "secondsSinceStart": 5215
           },
           "results": {
             "sportId": 1,
@@ -1970,8 +1900,8 @@
           3093556339,
           3093558518
         ],
-        "version": 234,
-        "contentVersion": 118,
+        "version": 250,
+        "contentVersion": 126,
         "totalMarketsAvailable": 39,
         "url": "/live/oleh-napirko-dmytro-neborak/96471382/",
         "participants": [
@@ -1989,8 +1919,8 @@
         "startTime": 1796076000000,
         "liveData": {
           "score": {
-            "home": "1",
-            "away": "1"
+            "home": "3",
+            "away": "3"
           },
           "results": {
             "serverHome": true,
@@ -2099,11 +2029,11 @@
         "ardSportId": 2,
         "marketIdList": [
           3092363088,
-          3093558141,
-          3093512432
+          3093557871,
+          3093558139
         ],
-        "version": 101,
-        "contentVersion": 15,
+        "version": 122,
+        "contentVersion": 18,
         "totalMarketsAvailable": 10,
         "url": "/live/miami-heat-spooky-toronto-raptors-gravity/96489643/",
         "participants": [
@@ -2123,11 +2053,11 @@
         "startTime": 1796076660000,
         "liveData": {
           "score": {
-            "home": "10",
-            "away": "15"
+            "home": "14",
+            "away": "17"
           },
           "clock": {
-            "secondsSinceStart": 50
+            "secondsSinceStart": 12
           },
           "results": {
             "sportId": 2,
@@ -2180,6 +2110,46 @@
         },
         "displayOrder": 0
       },
+      "96512873": {
+        "id": 96512873,
+        "zoneId": 189438,
+        "leagueId": 204604,
+        "sportId": "FOOT",
+        "ardSportId": 1,
+        "marketIdList": [],
+        "version": 4,
+        "contentVersion": 2,
+        "totalMarketsAvailable": 0,
+        "url": "/live/liverpool-resistance-esports-barcelona-salamander-esports/96512873/",
+        "participants": [
+          {
+            "name": "Liverpool (RESISTANCE) (Esports)",
+            "isHome": true,
+            "teamId": 2081029
+          },
+          {
+            "name": "Barcelona (SALAMANDER) (Esports)",
+            "teamId": 2079557
+          }
+        ],
+        "isLive": true,
+        "willGoLive": true,
+        "startTime": 1796076960000,
+        "liveData": {
+          "score": {
+            "home": "0",
+            "away": "0"
+          },
+          "clock": {
+            "secondsSinceStart": 8
+          },
+          "results": {
+            "sportId": 1,
+            "sortingIndex": 1
+          }
+        },
+        "displayOrder": 12
+      },
       "96455833": {
         "id": 96455833,
         "zoneId": 189456,
@@ -2189,8 +2159,8 @@
         "marketIdList": [
           3093558817
         ],
-        "version": 161,
-        "contentVersion": 34,
+        "version": 170,
+        "contentVersion": 38,
         "totalMarketsAvailable": 7,
         "url": "/live/virtus-bologna-thanos-esports-baskonia-tapachan-esports/96455833/",
         "participants": [
@@ -2210,11 +2180,11 @@
         "startTime": 1796076300000,
         "liveData": {
           "score": {
-            "home": "43",
-            "away": "21"
+            "home": "45",
+            "away": "25"
           },
           "clock": {
-            "secondsSinceStart": 76
+            "secondsSinceStart": 39
           },
           "results": {
             "sportId": 2,
@@ -2231,14 +2201,14 @@
         "sportId": "TENN",
         "ardSportId": 3,
         "marketIdList": [
-          3093557482,
+          3093559286,
           3089950262,
           3093557470,
           3093517077
         ],
-        "version": 382,
-        "contentVersion": 101,
-        "totalMarketsAvailable": 20,
+        "version": 391,
+        "contentVersion": 104,
+        "totalMarketsAvailable": 19,
         "url": "/live/juan-sebastian-osorio-sebastian-serrano-brandon-perez-lorenzo-claverie/96417933/",
         "participants": [
           {
@@ -2265,7 +2235,7 @@
         "startTime": 1796073600000,
         "liveData": {
           "score": {
-            "home": "0",
+            "home": "15",
             "away": "0"
           },
           "results": {
@@ -2309,11 +2279,11 @@
         "marketIdList": [
           3093512177,
           3093558589,
-          3093556775
+          3093559199
         ],
-        "version": 121,
-        "contentVersion": 63,
-        "totalMarketsAvailable": 27,
+        "version": 137,
+        "contentVersion": 71,
+        "totalMarketsAvailable": 25,
         "url": "/live/dalibor-velky-jr-laurent-lasota/96525244/",
         "participants": [
           {
@@ -2329,8 +2299,8 @@
         "startTime": 1796076600000,
         "liveData": {
           "score": {
-            "home": "2",
-            "away": "3"
+            "home": "3",
+            "away": "6"
           },
           "results": {
             "serverAway": true,
@@ -2364,11 +2334,11 @@
         "ardSportId": 1,
         "marketIdList": [
           3092141699,
-          3093557142,
-          3093558810
+          3093559145,
+          3093559264
         ],
-        "version": 85,
-        "contentVersion": 15,
+        "version": 105,
+        "contentVersion": 19,
         "totalMarketsAvailable": 13,
         "url": "/live/sl-benfica-jkey-esports-sporting-cp-rossfcdk-esports/96481514/",
         "participants": [
@@ -2388,11 +2358,11 @@
         "startTime": 1796076600000,
         "liveData": {
           "score": {
-            "home": "1",
-            "away": "3"
+            "home": "2",
+            "away": "4"
           },
           "clock": {
-            "secondsSinceStart": 260
+            "secondsSinceStart": 299
           },
           "results": {
             "sportId": 1,
@@ -2410,10 +2380,10 @@
         "marketIdList": [
           3093547860,
           3093558612,
-          3093558469
+          3093558238
         ],
-        "version": 112,
-        "contentVersion": 62,
+        "version": 128,
+        "contentVersion": 71,
         "totalMarketsAvailable": 25,
         "url": "/live/jirasek-martin-stanislav-kafka/96526394/",
         "participants": [
@@ -2430,8 +2400,8 @@
         "startTime": 1796076600000,
         "liveData": {
           "score": {
-            "home": "4",
-            "away": "1"
+            "home": "5",
+            "away": "4"
           },
           "results": {
             "serverHome": true,
@@ -2466,11 +2436,11 @@
         "marketIdList": [
           3090591962,
           3091689694,
-          3093558104,
+          3093559305,
           3093553332
         ],
-        "version": 75,
-        "contentVersion": 24,
+        "version": 82,
+        "contentVersion": 27,
         "totalMarketsAvailable": 23,
         "url": "/live/fanming-meng-william-mcewan/96437544/",
         "participants": [
@@ -2488,7 +2458,6 @@
             ]
           }
         ],
-        "isSuspended": true,
         "isStreamingAvailable": true,
         "isPitchAvailable": true,
         "isPrettyTechStatsAvailable": true,
@@ -2498,15 +2467,15 @@
         "liveData": {
           "score": {
             "home": "0",
-            "away": "40"
+            "away": "0"
           },
           "results": {
-            "serverAway": true,
-            "currentTennisGame": 3,
+            "serverHome": true,
+            "currentTennisGame": 4,
             "setScoreList": [
               {
                 "home": "0",
-                "away": "2"
+                "away": "3"
               }
             ],
             "completedSetsGamesScore": {
@@ -2515,14 +2484,14 @@
             },
             "currentSetGamesScore": {
               "home": "0",
-              "away": "2"
+              "away": "3"
             },
             "currentSet": "Set 1",
-            "currentGame": "Game 3",
+            "currentGame": "Game 4",
             "tieBreakScoreNeeded": 7,
             "sportId": 3
           },
-          "periodDescription": "Game 3"
+          "periodDescription": "Game 4"
         },
         "displayOrder": -2,
         "betradarMatchId": 77247338
@@ -2539,7 +2508,7 @@
           3093549985,
           3093543384
         ],
-        "version": 554,
+        "version": 555,
         "contentVersion": 138,
         "totalMarketsAvailable": 17,
         "url": "/live/gonzalo-zeitune-andres-medus/96519984/",
@@ -2601,8 +2570,8 @@
         "marketIdList": [
           3090359371
         ],
-        "version": 1567,
-        "contentVersion": 295,
+        "version": 1570,
+        "contentVersion": 296,
         "totalMarketsAvailable": 6,
         "url": "/live/alvaro-guillen-meza-stefan-horia-haita/96429334/",
         "participants": [
@@ -2629,10 +2598,10 @@
         "liveData": {
           "score": {
             "home": "1",
-            "away": "1"
+            "away": "2"
           },
           "results": {
-            "serverAway": true,
+            "serverHome": true,
             "currentTennisGame": 29,
             "setScoreList": [
               {
@@ -2673,12 +2642,11 @@
         "sportId": "BASK",
         "ardSportId": 2,
         "marketIdList": [
-          3093543252,
-          3093558193
+          3093542867
         ],
-        "version": 467,
-        "contentVersion": 64,
-        "totalMarketsAvailable": 6,
+        "version": 481,
+        "contentVersion": 65,
+        "totalMarketsAvailable": 3,
         "url": "/live/boston-celtics-legacy-los-angeles-lakers-aqua/96489664/",
         "participants": [
           {
@@ -2697,11 +2665,11 @@
         "startTime": 1796075700000,
         "liveData": {
           "score": {
-            "home": "47",
+            "home": "49",
             "away": "54"
           },
           "clock": {
-            "secondsSinceStart": 225
+            "secondsSinceStart": 185
           },
           "results": {
             "sportId": 2,
@@ -2721,8 +2689,8 @@
           3093543012,
           3093558145
         ],
-        "version": 250,
-        "contentVersion": 150,
+        "version": 259,
+        "contentVersion": 156,
         "totalMarketsAvailable": 10,
         "url": "/live/tomas-dousek-tadeas-zika/96526145/",
         "participants": [
@@ -2739,11 +2707,11 @@
         "startTime": 1796076000000,
         "liveData": {
           "score": {
-            "home": "3",
-            "away": "3"
+            "home": "4",
+            "away": "5"
           },
           "results": {
-            "serverHome": true,
+            "serverAway": true,
             "currentSetNumber": 4,
             "currentScore": {
               "home": "1",
@@ -2774,48 +2742,50 @@
         "displayOrder": 2,
         "betradarMatchId": 77367204
       },
-      "96489965": {
-        "id": 96489965,
+      "96457625": {
+        "id": 96457625,
         "zoneId": 189438,
-        "leagueId": 204604,
+        "leagueId": 195867,
         "sportId": "FOOT",
         "ardSportId": 1,
-        "marketIdList": [],
-        "version": 117,
-        "contentVersion": 21,
-        "totalMarketsAvailable": 0,
-        "url": "/live/real-madrid-ghost-esports-paris-sg-saint-esports/96489965/",
+        "marketIdList": [
+          3091275594,
+          3093500742,
+          3091275595
+        ],
+        "version": 8,
+        "contentVersion": 2,
+        "totalMarketsAvailable": 5,
+        "url": "/live/borussia-dortmund-king-esports-ssc-napoli-jose-esports/96457625/",
         "participants": [
           {
-            "name": "Real Madrid (GHOST) (Esports)",
+            "name": "Borussia Dortmund (King) (Esports)",
             "isHome": true,
-            "teamId": 2080036
+            "teamId": 2113044
           },
           {
-            "name": "Paris SG (SAINT) (Esports)",
-            "teamId": 2112060
+            "name": "SSC Napoli (Jose) (Esports)",
+            "teamId": 2087208
           }
         ],
-        "isSuspended": true,
-        "isStreamingAvailable": true,
+        "isLive": true,
         "willGoLive": true,
-        "startTime": 1796076300000,
+        "startTime": 1796076900000,
         "liveData": {
           "score": {
-            "home": "1",
-            "away": "2"
+            "home": "0",
+            "away": "0"
           },
           "clock": {
-            "secondsSinceStart": 480,
-            "clockStopped": true
+            "secondsSinceStart": 24
           },
           "results": {
             "sportId": 1,
             "sortingIndex": 1
           }
         },
-        "isEnded": true,
-        "displayOrder": 12
+        "displayOrder": 10,
+        "betradarMatchId": 77317086
       },
       "96033765": {
         "id": 96033765,
@@ -2828,8 +2798,8 @@
           3086040598,
           3093534390
         ],
-        "version": 202,
-        "contentVersion": 81,
+        "version": 204,
+        "contentVersion": 82,
         "totalMarketsAvailable": 23,
         "url": "/live/fluminense-w-pinheiros-w/96033765/",
         "participants": [
@@ -2852,7 +2822,7 @@
         "liveData": {
           "score": {
             "home": "6",
-            "away": "5"
+            "away": "6"
           },
           "results": {
             "serverAway": true,
@@ -2881,8 +2851,8 @@
         "sportId": "FOOT",
         "ardSportId": 1,
         "marketIdList": [],
-        "version": 109,
-        "contentVersion": 19,
+        "version": 110,
+        "contentVersion": 20,
         "totalMarketsAvailable": 0,
         "url": "/live/argentina-kavviro-esports-brazil-goldfer-esports/96481295/",
         "participants": [
@@ -2903,10 +2873,10 @@
         "liveData": {
           "score": {
             "home": "2",
-            "away": "4"
+            "away": "5"
           },
           "clock": {
-            "secondsSinceStart": 455
+            "secondsSinceStart": 494
           },
           "results": {
             "sportId": 1,
@@ -2925,8 +2895,8 @@
           3093347405,
           3093534097
         ],
-        "version": 167,
-        "contentVersion": 48,
+        "version": 172,
+        "contentVersion": 50,
         "totalMarketsAvailable": 2,
         "url": "/live/bruno-kokot-mateo-carballo/96519985/",
         "participants": [
@@ -2949,15 +2919,15 @@
         "startTime": 1796075167937,
         "liveData": {
           "score": {
-            "home": "40",
-            "away": "30"
+            "home": "0",
+            "away": "0"
           },
           "results": {
-            "serverHome": true,
-            "currentTennisGame": 5,
+            "serverAway": true,
+            "currentTennisGame": 6,
             "setScoreList": [
               {
-                "home": "0",
+                "home": "1",
                 "away": "4"
               }
             ],
@@ -2966,15 +2936,15 @@
               "away": "0"
             },
             "currentSetGamesScore": {
-              "home": "0",
+              "home": "1",
               "away": "4"
             },
             "currentSet": "Set 1",
-            "currentGame": "Game 5",
+            "currentGame": "Game 6",
             "tieBreakScoreNeeded": 7,
             "sportId": 3
           },
-          "periodDescription": "Game 5"
+          "periodDescription": "Game 6"
         },
         "displayOrder": 1
       },
@@ -2987,10 +2957,10 @@
         "marketIdList": [
           3091792305,
           3093558897,
-          3093558896
+          3093558924
         ],
-        "version": 14,
-        "contentVersion": 10,
+        "version": 27,
+        "contentVersion": 18,
         "totalMarketsAvailable": 39,
         "url": "/live/yaroslav-tebenko-ivan-fashchevskyi/96470975/",
         "participants": [
@@ -3007,8 +2977,8 @@
         "startTime": 1796076900000,
         "liveData": {
           "score": {
-            "home": "1",
-            "away": "1"
+            "home": "3",
+            "away": "3"
           },
           "results": {
             "serverAway": true,
@@ -3039,8 +3009,8 @@
           3093556740,
           3093511060
         ],
-        "version": 598,
-        "contentVersion": 138,
+        "version": 605,
+        "contentVersion": 140,
         "totalMarketsAvailable": 6,
         "url": "/live/colson-wells-lukas-palovic/96437745/",
         "participants": [
@@ -3066,7 +3036,7 @@
         "startTime": 1796072100000,
         "liveData": {
           "score": {
-            "home": "30",
+            "home": "40",
             "away": "40"
           },
           "results": {
@@ -3104,67 +3074,6 @@
         "displayOrder": -2,
         "betradarMatchId": 77247398
       },
-      "96525795": {
-        "id": 96525795,
-        "zoneId": 190075,
-        "leagueId": 204851,
-        "sportId": "TABL",
-        "ardSportId": 21,
-        "marketIdList": [],
-        "version": 270,
-        "contentVersion": 172,
-        "totalMarketsAvailable": 0,
-        "url": "/live/karel-kapras-jakub-stolfa/96525795/",
-        "participants": [
-          {
-            "name": "Karel Kapras",
-            "isHome": true
-          },
-          {
-            "name": "Jakub Stolfa"
-          }
-        ],
-        "isSuspended": true,
-        "willGoLive": true,
-        "startTime": 1796076000000,
-        "liveData": {
-          "score": {
-            "home": "9",
-            "away": "11"
-          },
-          "results": {
-            "serverHome": true,
-            "currentSetNumber": 4,
-            "currentScore": {
-              "home": "1",
-              "away": "3"
-            },
-            "setScoreList": [
-              {
-                "home": "3",
-                "away": "11"
-              },
-              {
-                "home": "5",
-                "away": "11"
-              },
-              {
-                "home": "11",
-                "away": "9"
-              }
-            ],
-            "totalSetsScore": {
-              "home": "1",
-              "away": "2"
-            },
-            "sportId": 21
-          },
-          "periodDescription": "Game 4"
-        },
-        "isEnded": true,
-        "displayOrder": 2,
-        "betradarMatchId": 77367150
-      },
       "96481425": {
         "id": 96481425,
         "zoneId": 189438,
@@ -3177,7 +3086,7 @@
           3093558783,
           3092139508
         ],
-        "version": 62,
+        "version": 66,
         "contentVersion": 9,
         "totalMarketsAvailable": 14,
         "url": "/live/porto-dangerdim77-esports-vitoria-sc-inquisitor-esports/96481425/",
@@ -3202,7 +3111,7 @@
             "away": "2"
           },
           "clock": {
-            "secondsSinceStart": 266
+            "secondsSinceStart": 306
           },
           "results": {
             "sportId": 1,
@@ -3222,8 +3131,8 @@
           3093523104,
           3092503617
         ],
-        "version": 450,
-        "contentVersion": 62,
+        "version": 454,
+        "contentVersion": 63,
         "totalMarketsAvailable": 16,
         "url": "/live/cd-olimpia-ii-estrella-roja-ii/96494835/",
         "participants": [
@@ -3246,7 +3155,7 @@
             "away": "0"
           },
           "clock": {
-            "secondsSinceStart": 3456
+            "secondsSinceStart": 3496
           },
           "results": {
             "sportId": 1,
@@ -3261,12 +3170,10 @@
         "leagueId": 204604,
         "sportId": "FOOT",
         "ardSportId": 1,
-        "marketIdList": [
-          3093558579
-        ],
-        "version": 126,
-        "contentVersion": 21,
-        "totalMarketsAvailable": 1,
+        "marketIdList": [],
+        "version": 132,
+        "contentVersion": 22,
+        "totalMarketsAvailable": 0,
         "url": "/live/france-castle-esports-spain-agent-esports/96489586/",
         "participants": [
           {
@@ -3286,10 +3193,10 @@
         "liveData": {
           "score": {
             "home": "1",
-            "away": "2"
+            "away": "3"
           },
           "clock": {
-            "secondsSinceStart": 410
+            "secondsSinceStart": 449
           },
           "results": {
             "sportId": 1,
@@ -3297,6 +3204,51 @@
           }
         },
         "displayOrder": 12
+      },
+      "96458246": {
+        "id": 96458246,
+        "zoneId": 189438,
+        "leagueId": 195867,
+        "sportId": "FOOT",
+        "ardSportId": 1,
+        "marketIdList": [
+          3091294722,
+          3093502231,
+          3091294723
+        ],
+        "version": 11,
+        "contentVersion": 2,
+        "totalMarketsAvailable": 5,
+        "url": "/live/real-madrid-habibi-esports-lille-osc-fred-esports/96458246/",
+        "participants": [
+          {
+            "name": "Real Madrid (Habibi) (Esports)",
+            "isHome": true,
+            "teamId": 2083358
+          },
+          {
+            "name": "Lille OSC (Fred) (Esports)",
+            "teamId": 2086162
+          }
+        ],
+        "isLive": true,
+        "willGoLive": true,
+        "startTime": 1796076900000,
+        "liveData": {
+          "score": {
+            "home": "0",
+            "away": "0"
+          },
+          "clock": {
+            "secondsSinceStart": 32
+          },
+          "results": {
+            "sportId": 1,
+            "sortingIndex": 1
+          }
+        },
+        "displayOrder": 10,
+        "betradarMatchId": 77316446
       },
       "96437636": {
         "id": 96437636,
@@ -3310,8 +3262,8 @@
           3093556743,
           3093553957
         ],
-        "version": 271,
-        "contentVersion": 64,
+        "version": 275,
+        "contentVersion": 65,
         "totalMarketsAvailable": 21,
         "url": "/live/zoe-hammond-valeriia-krokhotina/96437636/",
         "participants": [
@@ -3338,7 +3290,7 @@
         "liveData": {
           "score": {
             "home": "40",
-            "away": "40"
+            "away": "A"
           },
           "results": {
             "serverAway": true,
@@ -3367,6 +3319,51 @@
         "displayOrder": -2,
         "betradarMatchId": 77247662
       },
+      "96457726": {
+        "id": 96457726,
+        "zoneId": 189438,
+        "leagueId": 195867,
+        "sportId": "FOOT",
+        "ardSportId": 1,
+        "marketIdList": [
+          3091280719,
+          3093500758,
+          3091280720
+        ],
+        "version": 10,
+        "contentVersion": 2,
+        "totalMarketsAvailable": 5,
+        "url": "/live/stade-rennais-walnut-esports-tsg-1899-hoffenheim-kenzo-esports/96457726/",
+        "participants": [
+          {
+            "name": "Stade Rennais (Walnut) (Esports)",
+            "isHome": true,
+            "teamId": 2110970
+          },
+          {
+            "name": "TSG 1899 Hoffenheim (Kenzo) (Esports)",
+            "teamId": 2115878
+          }
+        ],
+        "isLive": true,
+        "willGoLive": true,
+        "startTime": 1796076900000,
+        "liveData": {
+          "score": {
+            "home": "0",
+            "away": "0"
+          },
+          "clock": {
+            "secondsSinceStart": 39
+          },
+          "results": {
+            "sportId": 1,
+            "sortingIndex": 1
+          }
+        },
+        "displayOrder": 10,
+        "betradarMatchId": 77317006
+      },
       "96519986": {
         "id": 96519986,
         "zoneId": 10009,
@@ -3376,12 +3373,12 @@
         "marketIdList": [
           3093347433,
           3093479508,
-          3093543481,
+          3093559290,
           3093524510
         ],
-        "version": 405,
-        "contentVersion": 131,
-        "totalMarketsAvailable": 16,
+        "version": 414,
+        "contentVersion": 135,
+        "totalMarketsAvailable": 23,
         "url": "/live/sergio-monges-diego-giraldo/96519986/",
         "participants": [
           {
@@ -3403,32 +3400,36 @@
         "startTime": 1796072314930,
         "liveData": {
           "score": {
-            "home": "40",
-            "away": "A"
+            "home": "0",
+            "away": "0"
           },
           "results": {
-            "serverHome": true,
-            "currentTennisGame": 12,
+            "serverAway": true,
+            "currentTennisGame": 13,
             "setScoreList": [
               {
                 "home": "5",
-                "away": "6"
+                "away": "7"
+              },
+              {
+                "home": "0",
+                "away": "0"
               }
             ],
             "completedSetsGamesScore": {
               "home": "0",
-              "away": "0"
+              "away": "1"
             },
             "currentSetGamesScore": {
-              "home": "5",
-              "away": "6"
+              "home": "0",
+              "away": "0"
             },
-            "currentSet": "Set 1",
-            "currentGame": "Game 12",
+            "currentSet": "Set 2",
+            "currentGame": "Game 1",
             "tieBreakScoreNeeded": 7,
             "sportId": 3
           },
-          "periodDescription": "Game 12"
+          "periodDescription": "Game 13"
         },
         "displayOrder": 1
       },
@@ -3441,9 +3442,9 @@
         "marketIdList": [
           3093558604
         ],
-        "version": 162,
-        "contentVersion": 104,
-        "totalMarketsAvailable": 9,
+        "version": 173,
+        "contentVersion": 111,
+        "totalMarketsAvailable": 10,
         "url": "/live/jaroslaw-rolak-dawid-pelczar/96447206/",
         "participants": [
           {
@@ -3461,7 +3462,7 @@
         "startTime": 1796076300000,
         "liveData": {
           "score": {
-            "home": "4",
+            "home": "8",
             "away": "3"
           },
           "results": {
@@ -3504,8 +3505,8 @@
           3093446122,
           3093446121
         ],
-        "version": 1,
-        "contentVersion": 1,
+        "version": 2,
+        "contentVersion": 2,
         "totalMarketsAvailable": 25,
         "url": "/virtuals/soccer/euro/96523276/?igmen=false",
         "participants": [
@@ -3519,6 +3520,7 @@
             "teamId": 2054036
           }
         ],
+        "isSuspended": true,
         "isVirtual": true,
         "startTime": 1796076960000,
         "liveData": {
@@ -3546,8 +3548,8 @@
           3093449880,
           3093464072
         ],
-        "version": 365,
-        "contentVersion": 76,
+        "version": 368,
+        "contentVersion": 77,
         "totalMarketsAvailable": 3,
         "url": "/live/deportes-tolima-u19-llaneros-fc-u19/96465556/",
         "participants": [
@@ -3572,7 +3574,7 @@
             "away": "0"
           },
           "clock": {
-            "secondsSinceStart": 5554
+            "secondsSinceStart": 5593
           },
           "results": {
             "injuryTime": 4,
@@ -3684,12 +3686,10 @@
         "leagueId": 204851,
         "sportId": "TABL",
         "ardSportId": 21,
-        "marketIdList": [
-          3093558024
-        ],
-        "version": 144,
-        "contentVersion": 78,
-        "totalMarketsAvailable": 8,
+        "marketIdList": [],
+        "version": 155,
+        "contentVersion": 85,
+        "totalMarketsAvailable": 0,
         "url": "/live/zbynek-pagac-vladimir-adamczyk/96526206/",
         "participants": [
           {
@@ -3705,8 +3705,8 @@
         "startTime": 1796076000000,
         "liveData": {
           "score": {
-            "home": "8",
-            "away": "3"
+            "home": "10",
+            "away": "5"
           },
           "results": {
             "serverAway": true,
@@ -3740,73 +3740,16 @@
         "displayOrder": 2,
         "betradarMatchId": 77367208
       },
-      "95434767": {
-        "id": 95434767,
-        "zoneId": 11382,
-        "leagueId": 17083,
-        "sportId": "FOOT",
-        "ardSportId": 1,
-        "marketIdList": [],
-        "version": 1884,
-        "contentVersion": 165,
-        "totalMarketsAvailable": 0,
-        "url": "/live/casa-pia-ac-sc-braga/95434767/",
-        "participants": [
-          {
-            "name": "Casa Pia AC",
-            "isHome": true,
-            "color": "#2d3745",
-            "shortName": "Casa Pia",
-            "teamId": 1893251
-          },
-          {
-            "name": "SC Braga",
-            "color": "#de1212",
-            "shortName": "Braga",
-            "teamId": 107604
-          }
-        ],
-        "isSuspended": true,
-        "isStreamingAvailable": true,
-        "isPitchAvailable": true,
-        "isPrettyTechStatsAvailable": true,
-        "willGoLive": true,
-        "startTime": 1796069700000,
-        "liveData": {
-          "score": {
-            "home": "1",
-            "away": "1"
-          },
-          "clock": {
-            "secondsSinceStart": 5400,
-            "clockStopped": true
-          },
-          "results": {
-            "red": {
-              "home": "1",
-              "away": "1"
-            },
-            "sportId": 1,
-            "sortingIndex": 2
-          }
-        },
-        "isEnded": true,
-        "displayOrder": 2,
-        "betradarMatchId": 72531022
-      },
       "96489867": {
         "id": 96489867,
         "zoneId": 189456,
         "leagueId": 204599,
         "sportId": "BASK",
         "ardSportId": 2,
-        "marketIdList": [
-          3093559091,
-          3093559018
-        ],
-        "version": 11,
-        "contentVersion": 4,
-        "totalMarketsAvailable": 7,
+        "marketIdList": [],
+        "version": 22,
+        "contentVersion": 5,
+        "totalMarketsAvailable": 0,
         "url": "/live/chicago-bulls-blade-miami-heat-ultimate/96489867/",
         "participants": [
           {
@@ -3826,11 +3769,11 @@
         "startTime": 1796076900000,
         "liveData": {
           "score": {
-            "home": "0",
+            "home": "2",
             "away": "0"
           },
           "clock": {
-            "secondsSinceStart": 280
+            "secondsSinceStart": 241
           },
           "results": {
             "sportId": 2,
@@ -3849,12 +3792,12 @@
         "marketIdList": [
           3093347468,
           3093479526,
-          3093551440,
-          3093479542
+          3093559185,
+          3093479704
         ],
-        "version": 453,
-        "contentVersion": 115,
-        "totalMarketsAvailable": 18,
+        "version": 459,
+        "contentVersion": 116,
+        "totalMarketsAvailable": 20,
         "url": "/live/alberto-odiseo-alvarado-berrospi-joaquin-sabina/96519987/",
         "participants": [
           {
@@ -3876,19 +3819,19 @@
         "startTime": 1796072349683,
         "liveData": {
           "score": {
-            "home": "A",
-            "away": "40"
+            "home": "0",
+            "away": "0"
           },
           "results": {
-            "serverAway": true,
-            "currentTennisGame": 14,
+            "serverHome": true,
+            "currentTennisGame": 15,
             "setScoreList": [
               {
                 "home": "2",
                 "away": "6"
               },
               {
-                "home": "2",
+                "home": "3",
                 "away": "3"
               }
             ],
@@ -3897,48 +3840,47 @@
               "away": "1"
             },
             "currentSetGamesScore": {
-              "home": "2",
+              "home": "3",
               "away": "3"
             },
             "currentSet": "Set 2",
-            "currentGame": "Game 6",
+            "currentGame": "Game 7",
             "tieBreakScoreNeeded": 7,
             "sportId": 3
           },
-          "periodDescription": "Game 14"
+          "periodDescription": "Game 15"
         },
         "displayOrder": 1
       },
-      "96523877": {
-        "id": 96523877,
-        "zoneId": 189979,
-        "leagueId": 203063,
+      "96524967": {
+        "id": 96524967,
+        "zoneId": 189614,
+        "leagueId": 196691,
         "sportId": "VRTS",
         "ardSportId": 105,
         "marketIdList": [
-          3093475606,
-          3093475638,
-          3093475605,
-          3093475604
+          3093503350,
+          3093503437,
+          3093503349,
+          3093503348
         ],
-        "version": 2,
-        "contentVersion": 2,
+        "version": 1,
+        "contentVersion": 1,
         "totalMarketsAvailable": 25,
-        "url": "/virtuals/soccer/copa-america/96523877/?igmen=false",
+        "url": "/virtuals/soccer/stars-league/96524967/?igmen=false",
         "participants": [
           {
-            "name": "Ecuador",
+            "name": "Amsterdam",
             "isHome": true,
-            "teamId": 2054070
+            "teamId": 1985319
           },
           {
-            "name": "Jamaica",
-            "teamId": 2054074
+            "name": "City",
+            "teamId": 1978208
           }
         ],
-        "isSuspended": true,
         "isVirtual": true,
-        "startTime": 1796076840000,
+        "startTime": 1796077260000,
         "liveData": {
           "score": {
             "home": "0",
@@ -3962,10 +3904,10 @@
         "marketIdList": [
           3082625725,
           3093558785,
-          3093559103
+          3093559069
         ],
-        "version": 115,
-        "contentVersion": 44,
+        "version": 130,
+        "contentVersion": 49,
         "totalMarketsAvailable": 61,
         "url": "/live/winthrop-eagles-w-hampton-pirates-w/96200277/",
         "participants": [
@@ -3988,8 +3930,7 @@
             "away": "11"
           },
           "clock": {
-            "secondsSinceStart": 254,
-            "clockStopped": true
+            "secondsSinceStart": 249
           },
           "results": {
             "sportId": 2,
@@ -4009,12 +3950,12 @@
         "marketIdList": [
           3089702831,
           3089702829,
-          3093554340,
+          3093559218,
           3093498552
         ],
-        "version": 482,
-        "contentVersion": 136,
-        "totalMarketsAvailable": 18,
+        "version": 487,
+        "contentVersion": 137,
+        "totalMarketsAvailable": 21,
         "url": "/live/matias-soto-milledge-cossu-wilson-leite-joao-victor-couto-loureiro/96412008/",
         "participants": [
           {
@@ -4042,11 +3983,11 @@
         "liveData": {
           "score": {
             "home": "0",
-            "away": "40"
+            "away": "0"
           },
           "results": {
-            "serverAway": true,
-            "currentTennisGame": 13,
+            "serverHome": true,
+            "currentTennisGame": 14,
             "setScoreList": [
               {
                 "home": "5",
@@ -4054,7 +3995,7 @@
               },
               {
                 "home": "0",
-                "away": "0"
+                "away": "1"
               }
             ],
             "completedSetsGamesScore": {
@@ -4063,14 +4004,14 @@
             },
             "currentSetGamesScore": {
               "home": "0",
-              "away": "0"
+              "away": "1"
             },
             "currentSet": "Set 2",
-            "currentGame": "Game 1",
+            "currentGame": "Game 2",
             "tieBreakScoreNeeded": 7,
             "sportId": 3
           },
-          "periodDescription": "Game 13"
+          "periodDescription": "Game 14"
         },
         "displayOrder": -3,
         "betradarMatchId": 77279362,
@@ -4082,13 +4023,10 @@
         "leagueId": 206059,
         "sportId": "FOOT",
         "ardSportId": 1,
-        "marketIdList": [
-          3092137481,
-          3093559090
-        ],
-        "version": 119,
-        "contentVersion": 22,
-        "totalMarketsAvailable": 3,
+        "marketIdList": [],
+        "version": 122,
+        "contentVersion": 23,
+        "totalMarketsAvailable": 0,
         "url": "/live/spain-reddevil-esports-france-grellz-esports/96481278/",
         "participants": [
           {
@@ -4112,7 +4050,7 @@
             "away": "3"
           },
           "clock": {
-            "secondsSinceStart": 442
+            "secondsSinceStart": 482
           },
           "results": {
             "sportId": 1,
@@ -4131,8 +4069,8 @@
           3090873275,
           3093558696
         ],
-        "version": 80,
-        "contentVersion": 49,
+        "version": 94,
+        "contentVersion": 58,
         "totalMarketsAvailable": 6,
         "url": "/live/michal-machelski-miroslaw-lewczuk/96447048/",
         "participants": [
@@ -4151,8 +4089,8 @@
         "startTime": 1796076600000,
         "liveData": {
           "score": {
-            "home": "4",
-            "away": "0"
+            "home": "6",
+            "away": "3"
           },
           "results": {
             "serverHome": true,
@@ -4192,7 +4130,7 @@
           3089053804,
           3089053802
         ],
-        "version": 293,
+        "version": 294,
         "contentVersion": 54,
         "totalMarketsAvailable": 20,
         "url": "/live/atletico-indepediente-ii-cd-platense-ii/96395928/",
@@ -4218,7 +4156,7 @@
             "away": "1"
           },
           "clock": {
-            "secondsSinceStart": 3444
+            "secondsSinceStart": 3484
           },
           "results": {
             "sportId": 1,
@@ -4239,8 +4177,8 @@
           3093558471,
           3093556498
         ],
-        "version": 65,
-        "contentVersion": 16,
+        "version": 69,
+        "contentVersion": 17,
         "totalMarketsAvailable": 23,
         "url": "/live/charlie-camus-dmitry-kopilevich/96363488/",
         "participants": [
@@ -4267,7 +4205,7 @@
         "liveData": {
           "score": {
             "home": "15",
-            "away": "30"
+            "away": "40"
           },
           "results": {
             "serverAway": true,
@@ -4311,7 +4249,7 @@
           3080488627,
           3080488625
         ],
-        "version": 65,
+        "version": 67,
         "contentVersion": 13,
         "totalMarketsAvailable": 40,
         "url": "/live/waterhouse-molynes-united/96131508/",
@@ -4338,7 +4276,7 @@
             "away": "0"
           },
           "clock": {
-            "secondsSinceStart": 616
+            "secondsSinceStart": 655
           },
           "results": {
             "sportId": 1,
@@ -4354,14 +4292,10 @@
         "leagueId": 204848,
         "sportId": "TABL",
         "ardSportId": 21,
-        "marketIdList": [
-          3091800559,
-          3093552995,
-          3093557505
-        ],
-        "version": 213,
-        "contentVersion": 112,
-        "totalMarketsAvailable": 30,
+        "marketIdList": [],
+        "version": 225,
+        "contentVersion": 118,
+        "totalMarketsAvailable": 0,
         "url": "/live/eduard-buianov-dmitri-goncharov/96471499/",
         "participants": [
           {
@@ -4378,14 +4312,14 @@
         "startTime": 1796076000000,
         "liveData": {
           "score": {
-            "home": "8",
+            "home": "11",
             "away": "6"
           },
           "results": {
             "serverAway": true,
             "currentSetNumber": 3,
             "currentScore": {
-              "home": "2",
+              "home": "3",
               "away": "0"
             },
             "setScoreList": [
@@ -4462,8 +4396,8 @@
           3093556401,
           3093558506
         ],
-        "version": 162,
-        "contentVersion": 79,
+        "version": 172,
+        "contentVersion": 86,
         "totalMarketsAvailable": 39,
         "url": "/live/spartak-abalmaz-dmytro-derevinskyi/96505349/",
         "participants": [
@@ -4480,8 +4414,8 @@
         "startTime": 1796076300000,
         "liveData": {
           "score": {
-            "home": "0",
-            "away": "1"
+            "home": "2",
+            "away": "2"
           },
           "results": {
             "serverHome": true,
@@ -4517,8 +4451,8 @@
         "sportId": "BASK",
         "ardSportId": 2,
         "marketIdList": [],
-        "version": 437,
-        "contentVersion": 62,
+        "version": 440,
+        "contentVersion": 65,
         "totalMarketsAvailable": 0,
         "url": "/live/boston-celtics-vanity-new-york-knicks-cypher/96489479/",
         "participants": [
@@ -4538,11 +4472,11 @@
         "startTime": 1796075460000,
         "liveData": {
           "score": {
-            "home": "50",
-            "away": "39"
+            "home": "52",
+            "away": "44"
           },
           "clock": {
-            "secondsSinceStart": 110
+            "secondsSinceStart": 72
           },
           "results": {
             "sportId": 2,
@@ -4565,7 +4499,7 @@
           3089053876,
           3089053875
         ],
-        "version": 275,
+        "version": 277,
         "contentVersion": 53,
         "totalMarketsAvailable": 17,
         "url": "/live/cd-choloma-ii-real-espana-ii/96395929/",
@@ -4591,7 +4525,7 @@
             "away": "1"
           },
           "clock": {
-            "secondsSinceStart": 3350
+            "secondsSinceStart": 3390
           },
           "results": {
             "sportId": 1,
@@ -4609,10 +4543,10 @@
         "marketIdList": [
           3080651900,
           3093536142,
-          3093491091
+          3093502230
         ],
-        "version": 532,
-        "contentVersion": 251,
+        "version": 537,
+        "contentVersion": 252,
         "totalMarketsAvailable": 7,
         "url": "/live/sc-espinho-w-u21-ca-madalena-w-u21/96137499/",
         "participants": [
@@ -4634,7 +4568,7 @@
         "liveData": {
           "score": {
             "home": "17",
-            "away": "15"
+            "away": "16"
           },
           "results": {
             "serverAway": true,
@@ -4667,11 +4601,11 @@
         "sportId": "BASK",
         "ardSportId": 2,
         "marketIdList": [
-          3093554076,
-          3093556266
+          3093552892,
+          3093553334
         ],
-        "version": 149,
-        "contentVersion": 34,
+        "version": 164,
+        "contentVersion": 37,
         "totalMarketsAvailable": 11,
         "url": "/live/real-madrid-mrkrab-esports-olympiacos-kouroukou-esports/96455829/",
         "participants": [
@@ -4692,10 +4626,10 @@
         "liveData": {
           "score": {
             "home": "20",
-            "away": "24"
+            "away": "29"
           },
           "clock": {
-            "secondsSinceStart": 96
+            "secondsSinceStart": 57
           },
           "results": {
             "sportId": 2,
@@ -4712,8 +4646,8 @@
         "sportId": "BASK",
         "ardSportId": 2,
         "marketIdList": [],
-        "version": 140,
-        "contentVersion": 23,
+        "version": 141,
+        "contentVersion": 24,
         "totalMarketsAvailable": 0,
         "url": "/live/boston-celtics-marine-los-angeles-lakers-karma/96489789/",
         "participants": [
@@ -4733,11 +4667,11 @@
         "startTime": 1796076420000,
         "liveData": {
           "score": {
-            "home": "16",
+            "home": "18",
             "away": "16"
           },
           "clock": {
-            "secondsSinceStart": 169
+            "secondsSinceStart": 129
           },
           "results": {
             "sportId": 2,
@@ -4799,11 +4733,11 @@
         "marketIdList": [
           3093520173,
           3093558733,
-          3093558128
+          3093557191
         ],
-        "version": 113,
-        "contentVersion": 56,
-        "totalMarketsAvailable": 26,
+        "version": 126,
+        "contentVersion": 63,
+        "totalMarketsAvailable": 21,
         "url": "/live/ivan-jemelka-lukas-zustina/96525429/",
         "participants": [
           {
@@ -4819,11 +4753,11 @@
         "startTime": 1796076600000,
         "liveData": {
           "score": {
-            "home": "0",
-            "away": "2"
+            "home": "1",
+            "away": "4"
           },
           "results": {
-            "serverAway": true,
+            "serverHome": true,
             "currentSetNumber": 2,
             "currentScore": {
               "home": "0",
@@ -5152,19 +5086,6 @@
         "id": 3089171702,
         "name": "Match Result"
       },
-      "3092506664": {
-        "selectionIdList": [
-          10932886756,
-          10932886757
-        ],
-        "type": "HTOH",
-        "typeId": 3043,
-        "marketCloseTimeMillis": 0,
-        "renderingLayout": 0,
-        "displayOrder": 50,
-        "id": 3092506664,
-        "name": "Winner"
-      },
       "3093512944": {
         "selectionIdList": [
           10936885130,
@@ -5455,6 +5376,21 @@
         "id": 3093480917,
         "name": "Goals"
       },
+      "3093553444": {
+        "selectionIdList": [
+          10937051976,
+          10937051977,
+          10937051975
+        ],
+        "type": "INTS",
+        "typeId": 2285,
+        "marketCloseTimeMillis": 0,
+        "renderingLayout": 0,
+        "instanceRef": 6,
+        "displayOrder": 40,
+        "id": 3093553444,
+        "name": "Next Team to Score (Goal 6)"
+      },
       "3093512906": {
         "selectionIdList": [
           10936885020,
@@ -5578,18 +5514,18 @@
         "id": 3091792538,
         "name": "Match Head to Head"
       },
-      "3093558921": {
+      "3093558895": {
         "selectionIdList": [
-          10937070184,
-          10937070185
+          10937070132,
+          10937070133
         ],
         "type": "FTPO",
         "typeId": 1620,
-        "handicap": 73.5,
+        "handicap": 74.5,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
         "displayOrder": 2000,
-        "id": 3093558921,
+        "id": 3093558895,
         "name": "Total Points"
       },
       "3089168111": {
@@ -5702,6 +5638,19 @@
         "id": 3093440490,
         "name": "Double Chance"
       },
+      "3090877907": {
+        "selectionIdList": [
+          10926604892,
+          10926604893
+        ],
+        "type": "HTOH",
+        "typeId": 1607,
+        "marketCloseTimeMillis": 0,
+        "renderingLayout": 0,
+        "displayOrder": 1000,
+        "id": 3090877907,
+        "name": "Match Head to Head"
+      },
       "3093558110": {
         "selectionIdList": [
           10937068106,
@@ -5715,19 +5664,6 @@
         "displayOrder": 1991,
         "id": 3093558110,
         "name": "Game Winner (Game 3)"
-      },
-      "3090877907": {
-        "selectionIdList": [
-          10926604892,
-          10926604893
-        ],
-        "type": "HTOH",
-        "typeId": 1607,
-        "marketCloseTimeMillis": 0,
-        "renderingLayout": 0,
-        "displayOrder": 1000,
-        "id": 3090877907,
-        "name": "Match Head to Head"
       },
       "3080410381": {
         "selectionIdList": [
@@ -5901,32 +5837,32 @@
         "id": 3092363088,
         "name": "Winner"
       },
-      "3093558141": {
+      "3093557871": {
         "selectionIdList": [
-          10937068167,
-          10937068168
+          10937067532,
+          10937067533
         ],
         "type": "FHOT",
         "typeId": 156,
-        "handicap": 3.5,
+        "handicap": 1.5,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
         "displayOrder": -9850,
-        "id": 3093558141,
+        "id": 3093557871,
         "name": "Handicap"
       },
-      "3093512432": {
+      "3093558139": {
         "selectionIdList": [
-          10936883890,
-          10936883891
+          10937068163,
+          10937068164
         ],
         "type": "FTPO",
         "typeId": 157,
-        "handicap": 116.5,
+        "handicap": 118.5,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
         "displayOrder": -9830,
-        "id": 3093512432,
+        "id": 3093558139,
         "name": "Total Points"
       },
       "3093475491": {
@@ -6040,20 +5976,20 @@
         "id": 3093557470,
         "name": "Game Winner (Set 2, Game 1)"
       },
-      "3093557482": {
+      "3093559286": {
         "selectionIdList": [
-          10937066742,
-          10937066743
+          10937071191,
+          10937071192
         ],
         "type": "GPWN",
         "typeId": 1493,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
-        "instanceRef": 2,
+        "instanceRef": 3,
         "extra": "2",
         "displayOrder": 8,
-        "id": 3093557482,
-        "name": "Point Winner (Set 2, Game 1, Point 2)"
+        "id": 3093559286,
+        "name": "Point Winner (Set 2, Game 1, Point 3)"
       },
       "3093512177": {
         "selectionIdList": [
@@ -6082,47 +6018,47 @@
         "id": 3093558589,
         "name": "Game Winner (Game 2)"
       },
-      "3093556775": {
+      "3093559199": {
         "selectionIdList": [
-          10937064885,
-          10937064886
+          10937070982,
+          10937070983
         ],
         "type": "FTPO",
         "typeId": 1620,
-        "handicap": 77.5,
+        "handicap": 73.5,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
         "displayOrder": 2000,
-        "id": 3093556775,
+        "id": 3093559199,
         "name": "Total Points"
       },
-      "3093558810": {
+      "3093559264": {
         "selectionIdList": [
-          10937069951,
-          10937069952,
-          10937069953
+          10937071146,
+          10937071147,
+          10937071148
         ],
         "type": "INTS",
         "typeId": 11,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
-        "instanceRef": 5,
+        "instanceRef": 7,
         "displayOrder": 60,
-        "id": 3093558810,
-        "name": "Next Team to Score (Goal 5)"
+        "id": 3093559264,
+        "name": "Next Team to Score (Goal 7)"
       },
-      "3093557142": {
+      "3093559145": {
         "selectionIdList": [
-          10937065911,
-          10937065912
+          10937070858,
+          10937070859
         ],
         "type": "HCTG",
         "typeId": 13,
-        "handicap": 6.5,
+        "handicap": 8.5,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
         "displayOrder": 55,
-        "id": 3093557142,
+        "id": 3093559145,
         "name": "Over/Under Total Goals"
       },
       "3092141699": {
@@ -6166,18 +6102,18 @@
         "id": 3093558612,
         "name": "Game Winner (Game 2)"
       },
-      "3093558469": {
+      "3093558238": {
         "selectionIdList": [
-          10937069137,
-          10937069138
+          10937068398,
+          10937068399
         ],
         "type": "FTPO",
         "typeId": 1620,
-        "handicap": 79.5,
+        "handicap": 78.5,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
         "displayOrder": 2000,
-        "id": 3093558469,
+        "id": 3093558238,
         "name": "Total Points"
       },
       "3090591962": {
@@ -6221,10 +6157,10 @@
         "id": 3093553332,
         "name": "Games"
       },
-      "3093558104": {
+      "3093559305": {
         "selectionIdList": [
-          10937068088,
-          10937068089
+          10937071253,
+          10937071254
         ],
         "type": "SGMW",
         "typeId": 163,
@@ -6232,8 +6168,8 @@
         "renderingLayout": 0,
         "extra": "1",
         "displayOrder": 35,
-        "id": 3093558104,
-        "name": "Game Winner (Set 1, Game 4)"
+        "id": 3093559305,
+        "name": "Game Winner (Set 1, Game 5)"
       },
       "3093347365": {
         "selectionIdList": [
@@ -6303,33 +6239,19 @@
         "id": 3090359371,
         "name": "Winner"
       },
-      "3093543252": {
+      "3093542867": {
         "selectionIdList": [
-          10937002929,
-          10937002930
+          10937001763,
+          10937001764
         ],
         "type": "FHOT",
         "typeId": 156,
-        "handicap": 7.5,
+        "handicap": 5.5,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
         "displayOrder": -9850,
-        "id": 3093543252,
+        "id": 3093542867,
         "name": "Handicap"
-      },
-      "3093558193": {
-        "selectionIdList": [
-          10937068273,
-          10937068274
-        ],
-        "type": "FTPO",
-        "typeId": 157,
-        "handicap": 122.5,
-        "marketCloseTimeMillis": 0,
-        "renderingLayout": 0,
-        "displayOrder": -9830,
-        "id": 3093558193,
-        "name": "Total Points"
       },
       "3093543012": {
         "selectionIdList": [
@@ -6357,6 +6279,49 @@
         "displayOrder": 1991,
         "id": 3093558145,
         "name": "Game Winner (Game 4)"
+      },
+      "3093500742": {
+        "selectionIdList": [
+          10936833329,
+          10936833330
+        ],
+        "type": "HCTG",
+        "typeId": 13,
+        "handicap": 2.5,
+        "marketCloseTimeMillis": 0,
+        "renderingLayout": 0,
+        "displayOrder": 55,
+        "id": 3093500742,
+        "name": "Over/Under Total Goals"
+      },
+      "3091275595": {
+        "selectionIdList": [
+          10928099452,
+          10928099453,
+          10928099454
+        ],
+        "type": "INTS",
+        "typeId": 11,
+        "marketCloseTimeMillis": 0,
+        "renderingLayout": 0,
+        "instanceRef": 1,
+        "displayOrder": 60,
+        "id": 3091275595,
+        "name": "Next Team to Score (Goal 1)"
+      },
+      "3091275594": {
+        "selectionIdList": [
+          10928099449,
+          10928099450,
+          10928099451
+        ],
+        "type": "MRES",
+        "typeId": 1,
+        "marketCloseTimeMillis": 0,
+        "renderingLayout": 0,
+        "displayOrder": 0,
+        "id": 3091275594,
+        "name": "Match Result"
       },
       "3076983201": {
         "selectionIdList": [
@@ -6443,20 +6408,6 @@
         "id": 3093558897,
         "name": "Game Winner (Game 1)"
       },
-      "3093558896": {
-        "selectionIdList": [
-          10937070134,
-          10937070135
-        ],
-        "type": "FTPO",
-        "typeId": 1620,
-        "handicap": 76.5,
-        "marketCloseTimeMillis": 0,
-        "renderingLayout": 0,
-        "displayOrder": 2000,
-        "id": 3093558896,
-        "name": "Total Points"
-      },
       "3091792305": {
         "selectionIdList": [
           10930009626,
@@ -6469,6 +6420,20 @@
         "displayOrder": 1000,
         "id": 3091792305,
         "name": "Match Head to Head"
+      },
+      "3093558924": {
+        "selectionIdList": [
+          10937070196,
+          10937070197
+        ],
+        "type": "FTPO",
+        "typeId": 1620,
+        "handicap": 77.5,
+        "marketCloseTimeMillis": 0,
+        "renderingLayout": 0,
+        "displayOrder": 2000,
+        "id": 3093558924,
+        "name": "Total Points"
       },
       "3090596612": {
         "selectionIdList": [
@@ -6609,20 +6574,48 @@
         "id": 3093483225,
         "name": "Over/Under Total Goals"
       },
-      "3093558579": {
+      "3093502231": {
         "selectionIdList": [
-          10937069379,
-          10937069380,
-          10937069381
+          10936839532,
+          10936839533
+        ],
+        "type": "HCTG",
+        "typeId": 13,
+        "handicap": 4.5,
+        "marketCloseTimeMillis": 0,
+        "renderingLayout": 0,
+        "displayOrder": 55,
+        "id": 3093502231,
+        "name": "Over/Under Total Goals"
+      },
+      "3091294723": {
+        "selectionIdList": [
+          10928167100,
+          10928167101,
+          10928167102
         ],
         "type": "INTS",
         "typeId": 11,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
-        "instanceRef": 4,
+        "instanceRef": 1,
         "displayOrder": 60,
-        "id": 3093558579,
-        "name": "Next Team to Score (Goal 4)"
+        "id": 3091294723,
+        "name": "Next Team to Score (Goal 1)"
+      },
+      "3091294722": {
+        "selectionIdList": [
+          10928167097,
+          10928167098,
+          10928167099
+        ],
+        "type": "MRES",
+        "typeId": 1,
+        "marketCloseTimeMillis": 0,
+        "renderingLayout": 0,
+        "displayOrder": 0,
+        "id": 3091294722,
+        "name": "Match Result"
       },
       "3090594476": {
         "selectionIdList": [
@@ -6679,6 +6672,49 @@
         "id": 3093553957,
         "name": "Games"
       },
+      "3093500758": {
+        "selectionIdList": [
+          10936833361,
+          10936833362
+        ],
+        "type": "HCTG",
+        "typeId": 13,
+        "handicap": 4.5,
+        "marketCloseTimeMillis": 0,
+        "renderingLayout": 0,
+        "displayOrder": 55,
+        "id": 3093500758,
+        "name": "Over/Under Total Goals"
+      },
+      "3091280720": {
+        "selectionIdList": [
+          10928116503,
+          10928116504,
+          10928116505
+        ],
+        "type": "INTS",
+        "typeId": 11,
+        "marketCloseTimeMillis": 0,
+        "renderingLayout": 0,
+        "instanceRef": 1,
+        "displayOrder": 60,
+        "id": 3091280720,
+        "name": "Next Team to Score (Goal 1)"
+      },
+      "3091280719": {
+        "selectionIdList": [
+          10928116500,
+          10928116501,
+          10928116502
+        ],
+        "type": "MRES",
+        "typeId": 1,
+        "marketCloseTimeMillis": 0,
+        "renderingLayout": 0,
+        "displayOrder": 0,
+        "id": 3091280719,
+        "name": "Match Result"
+      },
       "3093347433": {
         "selectionIdList": [
           10936241330,
@@ -6691,20 +6727,6 @@
         "displayOrder": 5,
         "id": 3093347433,
         "name": "Winner"
-      },
-      "3093543481": {
-        "selectionIdList": [
-          10937003553,
-          10937003554
-        ],
-        "type": "SGMW",
-        "typeId": 163,
-        "marketCloseTimeMillis": 0,
-        "renderingLayout": 0,
-        "extra": "1",
-        "displayOrder": 35,
-        "id": 3093543481,
-        "name": "Game Winner (Set 1, Game 12)"
       },
       "3093479508": {
         "selectionIdList": [
@@ -6733,6 +6755,20 @@
         "displayOrder": 44,
         "id": 3093524510,
         "name": "Games"
+      },
+      "3093559290": {
+        "selectionIdList": [
+          10937071199,
+          10937071200
+        ],
+        "type": "SGMW",
+        "typeId": 163,
+        "marketCloseTimeMillis": 0,
+        "renderingLayout": 0,
+        "extra": "2",
+        "displayOrder": 35,
+        "id": 3093559290,
+        "name": "Game Winner (Set 2, Game 2)"
       },
       "3093558604": {
         "selectionIdList": [
@@ -6901,48 +6937,6 @@
         "id": 3093021571,
         "name": "Game Winner (Game 1)"
       },
-      "3093558024": {
-        "selectionIdList": [
-          10937067887,
-          10937067888
-        ],
-        "type": "STWN",
-        "typeId": 1619,
-        "marketCloseTimeMillis": 0,
-        "renderingLayout": 0,
-        "extra": "4",
-        "displayOrder": 1991,
-        "id": 3093558024,
-        "name": "Game Winner (Game 4)"
-      },
-      "3093559018": {
-        "selectionIdList": [
-          10937070575,
-          10937070576
-        ],
-        "type": "FTPO",
-        "typeId": 157,
-        "handicap": 112.5,
-        "marketCloseTimeMillis": 0,
-        "renderingLayout": 0,
-        "displayOrder": -9830,
-        "id": 3093559018,
-        "name": "Total Points"
-      },
-      "3093559091": {
-        "selectionIdList": [
-          10937070750,
-          10937070751
-        ],
-        "type": "FHOT",
-        "typeId": 156,
-        "handicap": -1.5,
-        "marketCloseTimeMillis": 0,
-        "renderingLayout": 0,
-        "displayOrder": -9850,
-        "id": 3093559091,
-        "name": "Handicap"
-      },
       "3093479526": {
         "selectionIdList": [
           10936752512,
@@ -6970,10 +6964,10 @@
         "id": 3093347468,
         "name": "Winner"
       },
-      "3093551440": {
+      "3093559185": {
         "selectionIdList": [
-          10937043593,
-          10937043594
+          10937070942,
+          10937070943
         ],
         "type": "SGMW",
         "typeId": 163,
@@ -6981,41 +6975,41 @@
         "renderingLayout": 0,
         "extra": "2",
         "displayOrder": 35,
-        "id": 3093551440,
-        "name": "Game Winner (Set 2, Game 6)"
+        "id": 3093559185,
+        "name": "Game Winner (Set 2, Game 8)"
       },
-      "3093479542": {
+      "3093479704": {
         "selectionIdList": [
-          10936752592,
-          10936752593
+          10936752969,
+          10936752970
         ],
         "type": "FTGO",
         "typeId": 1541,
-        "handicap": 18.5,
+        "handicap": 19.5,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
         "displayOrder": 44,
-        "id": 3093479542,
+        "id": 3093479704,
         "name": "Games"
       },
-      "3093475606": {
+      "3093503350": {
         "selectionIdList": [
-          10936739455,
-          10936739456,
-          10936739457
+          10936844445,
+          10936844446,
+          10936844447
         ],
         "type": "MRES",
         "typeId": 3303,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
         "displayOrder": 250,
-        "id": 3093475606,
+        "id": 3093503350,
         "name": "Match Result"
       },
-      "3093475638": {
+      "3093503437": {
         "selectionIdList": [
-          10936739685,
-          10936739686
+          10936845007,
+          10936845008
         ],
         "type": "HCTG",
         "typeId": 3308,
@@ -7023,34 +7017,34 @@
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
         "displayOrder": 650,
-        "id": 3093475638,
+        "id": 3093503437,
         "name": "Over/Under Total Goals"
       },
-      "3093475605": {
+      "3093503349": {
         "selectionIdList": [
-          10936739453,
-          10936739454
+          10936844443,
+          10936844444
         ],
         "type": "BTSC",
         "typeId": 3304,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
         "displayOrder": 700,
-        "id": 3093475605,
+        "id": 3093503349,
         "name": "Both Teams to Score"
       },
-      "3093475604": {
+      "3093503348": {
         "selectionIdList": [
-          10936739450,
-          10936739451,
-          10936739452
+          10936844440,
+          10936844441,
+          10936844442
         ],
         "type": "DBLC",
         "typeId": 3307,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
         "displayOrder": 750,
-        "id": 3093475604,
+        "id": 3093503348,
         "name": "Double Chance"
       },
       "3082625725": {
@@ -7080,18 +7074,18 @@
         "id": 3093558785,
         "name": "Handicap"
       },
-      "3093559103": {
+      "3093559069": {
         "selectionIdList": [
-          10937070776,
-          10937070777
+          10937070705,
+          10937070706
         ],
         "type": "FTPO",
         "typeId": 157,
-        "handicap": 120.5,
+        "handicap": 118.5,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
         "displayOrder": -9830,
-        "id": 3093559103,
+        "id": 3093559069,
         "name": "Total Points"
       },
       "3089702831": {
@@ -7135,10 +7129,10 @@
         "id": 3093498552,
         "name": "Games"
       },
-      "3093554340": {
+      "3093559218": {
         "selectionIdList": [
-          10937054876,
-          10937054877
+          10937071017,
+          10937071019
         ],
         "type": "SGMW",
         "typeId": 163,
@@ -7146,37 +7140,8 @@
         "renderingLayout": 0,
         "extra": "2",
         "displayOrder": 35,
-        "id": 3093554340,
-        "name": "Game Winner (Set 2, Game 2)"
-      },
-      "3093559090": {
-        "selectionIdList": [
-          10937070747,
-          10937070748,
-          10937070749
-        ],
-        "type": "INTS",
-        "typeId": 11,
-        "marketCloseTimeMillis": 0,
-        "renderingLayout": 0,
-        "instanceRef": 7,
-        "displayOrder": 60,
-        "id": 3093559090,
-        "name": "Next Team to Score (Goal 7)"
-      },
-      "3092137481": {
-        "selectionIdList": [
-          10931368701,
-          10931368702,
-          10931368703
-        ],
-        "type": "MRES",
-        "typeId": 1,
-        "marketCloseTimeMillis": 0,
-        "renderingLayout": 0,
-        "displayOrder": 0,
-        "id": 3092137481,
-        "name": "Match Result"
+        "id": 3093559218,
+        "name": "Game Winner (Set 2, Game 3)"
       },
       "3090873275": {
         "selectionIdList": [
@@ -7440,47 +7405,6 @@
         "id": 3092253420,
         "name": "Over/Under Total Goals"
       },
-      "3091800559": {
-        "selectionIdList": [
-          10930036628,
-          10930036629
-        ],
-        "type": "HTOH",
-        "typeId": 1607,
-        "marketCloseTimeMillis": 0,
-        "renderingLayout": 0,
-        "displayOrder": 1000,
-        "id": 3091800559,
-        "name": "Match Head to Head"
-      },
-      "3093552995": {
-        "selectionIdList": [
-          10937050932,
-          10937050933
-        ],
-        "type": "STWN",
-        "typeId": 1619,
-        "marketCloseTimeMillis": 0,
-        "renderingLayout": 0,
-        "extra": "3",
-        "displayOrder": 1991,
-        "id": 3093552995,
-        "name": "Game Winner (Game 3)"
-      },
-      "3093557505": {
-        "selectionIdList": [
-          10937066799,
-          10937066800
-        ],
-        "type": "FTPO",
-        "typeId": 1620,
-        "handicap": 57.5,
-        "marketCloseTimeMillis": 0,
-        "renderingLayout": 0,
-        "displayOrder": 2000,
-        "id": 3093557505,
-        "name": "Total Points"
-      },
       "3093444846": {
         "selectionIdList": [
           10936621066,
@@ -7676,48 +7600,48 @@
         "id": 3093536142,
         "name": "Set Winner (Set 3)"
       },
-      "3093491091": {
+      "3093502230": {
         "selectionIdList": [
-          10936804623,
-          10936804624
+          10936839530,
+          10936839531
         ],
         "type": "FOUT",
         "typeId": 979,
-        "handicap": 181.5,
+        "handicap": 183.5,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
         "matchComboExclude": true,
         "displayOrder": 150,
-        "id": 3093491091,
+        "id": 3093502230,
         "name": "Total Points"
       },
-      "3093556266": {
+      "3093552892": {
         "selectionIdList": [
-          10937063467,
-          10937063468
-        ],
-        "type": "FTPO",
-        "typeId": 157,
-        "handicap": 118.5,
-        "marketCloseTimeMillis": 0,
-        "renderingLayout": 0,
-        "displayOrder": -9830,
-        "id": 3093556266,
-        "name": "Total Points"
-      },
-      "3093554076": {
-        "selectionIdList": [
-          10937053850,
-          10937053851
+          10937050675,
+          10937050676
         ],
         "type": "FHOT",
         "typeId": 156,
-        "handicap": 13.5,
+        "handicap": 17.5,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
         "displayOrder": -9850,
-        "id": 3093554076,
+        "id": 3093552892,
         "name": "Handicap"
+      },
+      "3093553334": {
+        "selectionIdList": [
+          10937051712,
+          10937051713
+        ],
+        "type": "FTPO",
+        "typeId": 157,
+        "handicap": 120.5,
+        "marketCloseTimeMillis": 0,
+        "renderingLayout": 0,
+        "displayOrder": -9830,
+        "id": 3093553334,
+        "name": "Total Points"
       },
       "3093475372": {
         "selectionIdList": [
@@ -7801,18 +7725,18 @@
         "id": 3093558733,
         "name": "Game Winner (Game 2)"
       },
-      "3093558128": {
+      "3093557191": {
         "selectionIdList": [
-          10937068142,
-          10937068143
+          10937066011,
+          10937066012
         ],
         "type": "FTPO",
         "typeId": 1620,
-        "handicap": 78.5,
+        "handicap": 76.5,
         "marketCloseTimeMillis": 0,
         "renderingLayout": 0,
         "displayOrder": 2000,
-        "id": 3093558128,
+        "id": 3093557191,
         "name": "Total Points"
       }
     },
@@ -7970,7 +7894,7 @@
         "fullName": "Under"
       },
       "10930996343": {
-        "price": 2.52,
+        "price": 2.67,
         "typeId": 455,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -7980,7 +7904,7 @@
         "fullName": "Maria Aran Teixido Garcia"
       },
       "10930996344": {
-        "price": 1.47,
+        "price": 1.42,
         "typeId": 456,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -7990,7 +7914,7 @@
         "fullName": "Carolina Meligeni Rodrigues Alves"
       },
       "10933160840": {
-        "price": 3.3,
+        "price": 3.8,
         "typeId": 4014,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -8000,7 +7924,7 @@
         "fullName": "Maria Aran Teixido Garcia"
       },
       "10933160841": {
-        "price": 1.29,
+        "price": 1.22,
         "typeId": 4015,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -8010,7 +7934,7 @@
         "fullName": "Carolina Meligeni Rodrigues Alves"
       },
       "10936976841": {
-        "price": 1.85,
+        "price": 1.88,
         "handicap": 22.5,
         "typeId": 4039,
         "renderingLayout": 2,
@@ -8021,7 +7945,7 @@
         "fullName": "Over"
       },
       "10936976842": {
-        "price": 1.83,
+        "price": 1.78,
         "handicap": 22.5,
         "typeId": 4040,
         "renderingLayout": 2,
@@ -8032,7 +7956,7 @@
         "fullName": "Under"
       },
       "10937069177": {
-        "price": 1.75,
+        "price": 1.7,
         "typeId": 461,
         "renderingLayout": 4,
         "columnIndex": 0,
@@ -8042,7 +7966,7 @@
         "fullName": "Maria Aran Teixido Garcia"
       },
       "10937069178": {
-        "price": 1.93,
+        "price": 2,
         "typeId": 462,
         "renderingLayout": 4,
         "columnIndex": 1,
@@ -8052,7 +7976,7 @@
         "fullName": "Carolina Meligeni Rodrigues Alves"
       },
       "10937068258": {
-        "price": 2.15,
+        "price": 2.25,
         "typeId": 33,
         "renderingLayout": 3,
         "columnIndex": 0,
@@ -8062,7 +7986,7 @@
         "fullName": "Aston Villa (FAITH) (Esports)"
       },
       "10937068259": {
-        "price": 4.7,
+        "price": 3.85,
         "typeId": 34,
         "renderingLayout": 3,
         "columnIndex": 1,
@@ -8072,7 +7996,7 @@
         "fullName": "No Score"
       },
       "10937068260": {
-        "price": 2.22,
+        "price": 2.35,
         "typeId": 35,
         "renderingLayout": 3,
         "columnIndex": 2,
@@ -8082,7 +8006,7 @@
         "fullName": "Arsenal (UNLEASHED) (Esports)"
       },
       "10932324887": {
-        "price": 1.53,
+        "price": 1.7,
         "typeId": 43,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -8092,7 +8016,7 @@
         "fullName": "Yes"
       },
       "10932324888": {
-        "price": 2.22,
+        "price": 1.95,
         "typeId": 44,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -8102,7 +8026,7 @@
         "fullName": "No"
       },
       "10932324894": {
-        "price": 5.8,
+        "price": 6.8,
         "typeId": 1,
         "renderingLayout": 4,
         "columnIndex": 0,
@@ -8112,7 +8036,7 @@
         "fullName": "Aston Villa (FAITH) (Esports)"
       },
       "10932324895": {
-        "price": 3.7,
+        "price": 3.65,
         "typeId": 2,
         "renderingLayout": 4,
         "columnIndex": 1,
@@ -8122,7 +8046,7 @@
         "fullName": "Draw"
       },
       "10932324896": {
-        "price": 1.45,
+        "price": 1.42,
         "typeId": 3,
         "renderingLayout": 4,
         "columnIndex": 2,
@@ -8132,7 +8056,7 @@
         "fullName": "Arsenal (UNLEASHED) (Esports)"
       },
       "10936883228": {
-        "price": 1.72,
+        "price": 1.93,
         "handicap": 2.5,
         "typeId": 39,
         "renderingLayout": 2,
@@ -8143,7 +8067,7 @@
         "fullName": "Over"
       },
       "10936883229": {
-        "price": 1.98,
+        "price": 1.75,
         "handicap": 2.5,
         "typeId": 40,
         "renderingLayout": 2,
@@ -8332,26 +8256,6 @@
         "id": 10920247511,
         "name": "2",
         "fullName": "France (Kristof) (Esports)"
-      },
-      "10932886756": {
-        "price": 1.42,
-        "typeId": 7670,
-        "renderingLayout": 2,
-        "columnIndex": 0,
-        "displayOrder": 1,
-        "id": 10932886756,
-        "name": "Matthew Edgar",
-        "fullName": "Matthew Edgar"
-      },
-      "10932886757": {
-        "price": 2.85,
-        "typeId": 7671,
-        "renderingLayout": 2,
-        "columnIndex": 1,
-        "displayOrder": 2,
-        "id": 10932886757,
-        "name": "Tomoya Goto",
-        "fullName": "Tomoya Goto"
       },
       "10936885130": {
         "price": 3.5,
@@ -8610,7 +8514,7 @@
         "fullName": "Under"
       },
       "10929247515": {
-        "price": 2.65,
+        "price": 2.67,
         "typeId": 1,
         "renderingLayout": 4,
         "columnIndex": 0,
@@ -8620,7 +8524,7 @@
         "fullName": "Vila Real CE"
       },
       "10929247516": {
-        "price": 2.7,
+        "price": 2.65,
         "typeId": 2,
         "renderingLayout": 4,
         "columnIndex": 1,
@@ -8630,7 +8534,7 @@
         "fullName": "Draw"
       },
       "10929247517": {
-        "price": 2.77,
+        "price": 2.8,
         "typeId": 3,
         "renderingLayout": 4,
         "columnIndex": 2,
@@ -8640,7 +8544,7 @@
         "fullName": "CEFAT CE"
       },
       "10929247504": {
-        "price": 2.12,
+        "price": 2.18,
         "typeId": 33,
         "renderingLayout": 3,
         "columnIndex": 0,
@@ -8650,7 +8554,7 @@
         "fullName": "Vila Real CE"
       },
       "10929247505": {
-        "price": 5,
+        "price": 4.8,
         "typeId": 34,
         "renderingLayout": 3,
         "columnIndex": 1,
@@ -8660,7 +8564,7 @@
         "fullName": "No Score"
       },
       "10929247506": {
-        "price": 2.22,
+        "price": 2.2,
         "typeId": 35,
         "renderingLayout": 3,
         "columnIndex": 2,
@@ -8670,7 +8574,7 @@
         "fullName": "CEFAT CE"
       },
       "10929247496": {
-        "price": 1.42,
+        "price": 1.4,
         "typeId": 28,
         "renderingLayout": 3,
         "columnIndex": 0,
@@ -8690,7 +8594,7 @@
         "fullName": "X2"
       },
       "10929247498": {
-        "price": 1.38,
+        "price": 1.39,
         "typeId": 30,
         "renderingLayout": 3,
         "columnIndex": 2,
@@ -8700,7 +8604,7 @@
         "fullName": "12"
       },
       "10929247494": {
-        "price": 1.82,
+        "price": 1.8,
         "typeId": 31,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -8720,7 +8624,7 @@
         "fullName": "CEFAT CE"
       },
       "10929247499": {
-        "price": 2.3,
+        "price": 2.35,
         "typeId": 43,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -8740,7 +8644,7 @@
         "fullName": "No"
       },
       "10929247513": {
-        "price": 1.82,
+        "price": 1.8,
         "typeId": 4,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -8750,7 +8654,7 @@
         "fullName": "Vila Real CE"
       },
       "10929247514": {
-        "price": 1.85,
+        "price": 1.87,
         "typeId": 5,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -8782,7 +8686,7 @@
         "fullName": "Under"
       },
       "10937006469": {
-        "price": 1.62,
+        "price": 1.67,
         "handicap": 1.5,
         "typeId": 39,
         "renderingLayout": 2,
@@ -8793,7 +8697,7 @@
         "fullName": "Over"
       },
       "10937006470": {
-        "price": 2.07,
+        "price": 2,
         "handicap": 1.5,
         "typeId": 40,
         "renderingLayout": 2,
@@ -8846,7 +8750,7 @@
         "fullName": "Juan Cruz Alcon"
       },
       "10936755805": {
-        "price": 2.2,
+        "price": 2.32,
         "handicap": 6.5,
         "typeId": 6021,
         "renderingLayout": 2,
@@ -8857,7 +8761,7 @@
         "fullName": "Over"
       },
       "10936755806": {
-        "price": 1.57,
+        "price": 1.52,
         "handicap": 6.5,
         "typeId": 6022,
         "renderingLayout": 2,
@@ -8866,6 +8770,36 @@
         "id": 10936755806,
         "name": "Under 6.5",
         "fullName": "Under"
+      },
+      "10937051976": {
+        "price": 2.4,
+        "typeId": 6009,
+        "renderingLayout": 3,
+        "columnIndex": 0,
+        "displayOrder": 0,
+        "id": 10937051976,
+        "name": "Belenenses",
+        "fullName": "Belenenses"
+      },
+      "10937051977": {
+        "price": 3.1,
+        "typeId": 6010,
+        "renderingLayout": 3,
+        "columnIndex": 1,
+        "displayOrder": 0,
+        "id": 10937051977,
+        "name": "No Score",
+        "fullName": "No Score"
+      },
+      "10937051975": {
+        "price": 2.7,
+        "typeId": 6008,
+        "renderingLayout": 3,
+        "columnIndex": 2,
+        "displayOrder": 1,
+        "id": 10937051975,
+        "name": "SC Barbarense",
+        "fullName": "SC Barbarense"
       },
       "10936885020": {
         "price": 2.2,
@@ -8970,7 +8904,7 @@
         "fullName": "12"
       },
       "10936882203": {
-        "price": 1.72,
+        "price": 2.05,
         "typeId": 4339,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -8980,7 +8914,7 @@
         "fullName": "Dominik Marasek"
       },
       "10936882204": {
-        "price": 2,
+        "price": 1.7,
         "typeId": 4340,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -8990,7 +8924,7 @@
         "fullName": "Matej Myler"
       },
       "10937065055": {
-        "price": 1.78,
+        "price": 2.55,
         "typeId": 4261,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -9000,7 +8934,7 @@
         "fullName": "Dominik Marasek"
       },
       "10937065057": {
-        "price": 1.93,
+        "price": 1.45,
         "typeId": 4262,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -9010,7 +8944,7 @@
         "fullName": "Matej Myler"
       },
       "10937069634": {
-        "price": 1.85,
+        "price": 1.82,
         "handicap": 87.5,
         "typeId": 4257,
         "renderingLayout": 2,
@@ -9021,7 +8955,7 @@
         "fullName": "Over"
       },
       "10937069635": {
-        "price": 1.85,
+        "price": 1.88,
         "handicap": 87.5,
         "typeId": 4258,
         "renderingLayout": 2,
@@ -9071,26 +9005,26 @@
         "name": "Maxim Turcanu",
         "fullName": "Maxim Turcanu"
       },
-      "10937070184": {
-        "price": 1.8,
-        "handicap": 73.5,
+      "10937070132": {
+        "price": 1.85,
+        "handicap": 74.5,
         "typeId": 4257,
         "renderingLayout": 2,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10937070184,
-        "name": "Over 73.5",
+        "id": 10937070132,
+        "name": "Over 74.5",
         "fullName": "Over"
       },
-      "10937070185": {
-        "price": 1.9,
-        "handicap": 73.5,
+      "10937070133": {
+        "price": 1.85,
+        "handicap": 74.5,
         "typeId": 4258,
         "renderingLayout": 2,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10937070185,
-        "name": "Under 73.5",
+        "id": 10937070133,
+        "name": "Under 74.5",
         "fullName": "Under"
       },
       "10920238079": {
@@ -9124,7 +9058,7 @@
         "fullName": "England (Kaizen) (Esports)"
       },
       "10925490460": {
-        "price": 1.15,
+        "price": 1.3,
         "typeId": 455,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -9134,7 +9068,7 @@
         "fullName": "Scarlett Nicholson"
       },
       "10925490461": {
-        "price": 4.5,
+        "price": 3.15,
         "typeId": 456,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -9144,7 +9078,7 @@
         "fullName": "Shihomi Li Xuan Leong"
       },
       "10937006455": {
-        "price": 2.95,
+        "price": 1.93,
         "handicap": 25.5,
         "typeId": 4039,
         "renderingLayout": 2,
@@ -9155,7 +9089,7 @@
         "fullName": "Over"
       },
       "10937006456": {
-        "price": 1.31,
+        "price": 1.72,
         "handicap": 25.5,
         "typeId": 4040,
         "renderingLayout": 2,
@@ -9166,7 +9100,7 @@
         "fullName": "Under"
       },
       "10937068307": {
-        "price": 2.25,
+        "price": 2.15,
         "typeId": 461,
         "renderingLayout": 4,
         "columnIndex": 0,
@@ -9176,7 +9110,7 @@
         "fullName": "Scarlett Nicholson"
       },
       "10937068308": {
-        "price": 1.55,
+        "price": 1.6,
         "typeId": 462,
         "renderingLayout": 4,
         "columnIndex": 1,
@@ -9287,28 +9221,8 @@
         "name": "12",
         "fullName": "12"
       },
-      "10937068106": {
-        "price": 1.28,
-        "typeId": 4261,
-        "renderingLayout": 2,
-        "columnIndex": 0,
-        "displayOrder": 1,
-        "id": 10937068106,
-        "name": "Oliwier Sokolowski",
-        "fullName": "Oliwier Sokolowski"
-      },
-      "10937068107": {
-        "price": 3.1,
-        "typeId": 4262,
-        "renderingLayout": 2,
-        "columnIndex": 1,
-        "displayOrder": 2,
-        "id": 10937068107,
-        "name": "Grzegorz Marud",
-        "fullName": "Grzegorz Marud"
-      },
       "10926604892": {
-        "price": 5.8,
+        "price": 5.3,
         "typeId": 4339,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -9318,7 +9232,7 @@
         "fullName": "Oliwier Sokolowski"
       },
       "10926604893": {
-        "price": 1.1,
+        "price": 1.12,
         "typeId": 4340,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -9327,8 +9241,28 @@
         "name": "Grzegorz Marud",
         "fullName": "Grzegorz Marud"
       },
+      "10937068106": {
+        "price": 1.12,
+        "typeId": 4261,
+        "renderingLayout": 2,
+        "columnIndex": 0,
+        "displayOrder": 1,
+        "id": 10937068106,
+        "name": "Oliwier Sokolowski",
+        "fullName": "Oliwier Sokolowski"
+      },
+      "10937068107": {
+        "price": 4.85,
+        "typeId": 4262,
+        "renderingLayout": 2,
+        "columnIndex": 1,
+        "displayOrder": 2,
+        "id": 10937068107,
+        "name": "Grzegorz Marud",
+        "fullName": "Grzegorz Marud"
+      },
       "10885563720": {
-        "price": 3.7,
+        "price": 4.15,
         "handicap": 4.5,
         "typeId": 39,
         "renderingLayout": 2,
@@ -9339,7 +9273,7 @@
         "fullName": "Over"
       },
       "10885563721": {
-        "price": 1.23,
+        "price": 1.19,
         "handicap": 4.5,
         "typeId": 40,
         "renderingLayout": 2,
@@ -9350,7 +9284,7 @@
         "fullName": "Under"
       },
       "10936970070": {
-        "price": 6.1,
+        "price": 6.7,
         "typeId": 33,
         "renderingLayout": 3,
         "columnIndex": 0,
@@ -9360,7 +9294,7 @@
         "fullName": "Mushuc Runa"
       },
       "10936970071": {
-        "price": 1.23,
+        "price": 1.19,
         "typeId": 34,
         "renderingLayout": 3,
         "columnIndex": 1,
@@ -9370,7 +9304,7 @@
         "fullName": "No Score"
       },
       "10936970072": {
-        "price": 7.3,
+        "price": 8,
         "typeId": 35,
         "renderingLayout": 3,
         "columnIndex": 2,
@@ -9380,7 +9314,7 @@
         "fullName": "CD Tecnico Universitario"
       },
       "10936731630": {
-        "price": 1.47,
+        "price": 1.57,
         "handicap": 6.5,
         "typeId": 153,
         "renderingLayout": 2,
@@ -9391,7 +9325,7 @@
         "fullName": "Over"
       },
       "10936731631": {
-        "price": 2.5,
+        "price": 2.27,
         "handicap": 6.5,
         "typeId": 154,
         "renderingLayout": 2,
@@ -9442,7 +9376,7 @@
         "fullName": "Dmytro Neborak"
       },
       "10937063636": {
-        "price": 2,
+        "price": 1.95,
         "typeId": 4261,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -9452,7 +9386,7 @@
         "fullName": "Oleh Napirko"
       },
       "10937063637": {
-        "price": 1.72,
+        "price": 1.75,
         "typeId": 4262,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -9462,7 +9396,7 @@
         "fullName": "Dmytro Neborak"
       },
       "10937069254": {
-        "price": 1.88,
+        "price": 1.85,
         "handicap": 85.5,
         "typeId": 4257,
         "renderingLayout": 2,
@@ -9473,7 +9407,7 @@
         "fullName": "Over"
       },
       "10937069255": {
-        "price": 1.82,
+        "price": 1.85,
         "handicap": 85.5,
         "typeId": 4258,
         "renderingLayout": 2,
@@ -9672,7 +9606,7 @@
         "shortName": "U 100.5"
       },
       "10932308221": {
-        "price": 2.32,
+        "price": 2.02,
         "typeId": 447,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -9682,7 +9616,7 @@
         "fullName": "Miami Heat (SPOOKY)"
       },
       "10932308222": {
-        "price": 1.5,
+        "price": 1.65,
         "typeId": 448,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -9691,53 +9625,53 @@
         "name": "Toronto Raptors (GRAVITY)",
         "fullName": "Toronto Raptors (GRAVITY)"
       },
-      "10937068167": {
-        "price": 1.8,
-        "handicap": 3.5,
+      "10937067532": {
+        "price": 1.82,
+        "handicap": 1.5,
         "typeId": 449,
         "renderingLayout": 2,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10937068167,
-        "name": "Miami Heat (SPOOKY) +3.5",
+        "id": 10937067532,
+        "name": "Miami Heat (SPOOKY) +1.5",
         "fullName": "Miami Heat (SPOOKY)",
-        "shortName": "+3.5"
+        "shortName": "+1.5"
       },
-      "10937068168": {
-        "price": 1.78,
-        "handicap": -3.5,
+      "10937067533": {
+        "price": 1.75,
+        "handicap": -1.5,
         "typeId": 450,
         "renderingLayout": 2,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10937068168,
-        "name": "Toronto Raptors (GRAVITY) -3.5",
+        "id": 10937067533,
+        "name": "Toronto Raptors (GRAVITY) -1.5",
         "fullName": "Toronto Raptors (GRAVITY)",
-        "shortName": "-3.5"
+        "shortName": "-1.5"
       },
-      "10936883890": {
-        "price": 1.78,
-        "handicap": 116.5,
+      "10937068163": {
+        "price": 1.75,
+        "handicap": 118.5,
         "typeId": 451,
         "renderingLayout": 2,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10936883890,
-        "name": "Over 116.5",
+        "id": 10937068163,
+        "name": "Over 118.5",
         "fullName": "Over",
-        "shortName": "O 116.5"
+        "shortName": "O 118.5"
       },
-      "10936883891": {
-        "price": 1.83,
-        "handicap": 116.5,
+      "10937068164": {
+        "price": 1.87,
+        "handicap": 118.5,
         "typeId": 452,
         "renderingLayout": 2,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10936883891,
-        "name": "Under 116.5",
+        "id": 10937068164,
+        "name": "Under 118.5",
         "fullName": "Under",
-        "shortName": "U 116.5"
+        "shortName": "U 118.5"
       },
       "10936738781": {
         "price": 2,
@@ -9842,7 +9776,7 @@
         "fullName": "12"
       },
       "10937069968": {
-        "price": 1.8,
+        "price": 1.78,
         "handicap": 157.5,
         "typeId": 451,
         "renderingLayout": 2,
@@ -9854,7 +9788,7 @@
         "shortName": "O 157.5"
       },
       "10937069969": {
-        "price": 1.8,
+        "price": 1.83,
         "handicap": 157.5,
         "typeId": 452,
         "renderingLayout": 2,
@@ -9866,7 +9800,7 @@
         "shortName": "U 157.5"
       },
       "10923006660": {
-        "price": 4.7,
+        "price": 4.4,
         "typeId": 4014,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -9876,7 +9810,7 @@
         "fullName": "Sebastian Serrano / Juan Sebastian Osorio"
       },
       "10923006661": {
-        "price": 1.13,
+        "price": 1.15,
         "typeId": 4015,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -9886,7 +9820,7 @@
         "fullName": "Brandon Perez / Lorenzo Claverie"
       },
       "10936901163": {
-        "price": 1.57,
+        "price": 1.5,
         "handicap": 19.5,
         "typeId": 4039,
         "renderingLayout": 2,
@@ -9897,7 +9831,7 @@
         "fullName": "Over"
       },
       "10936901164": {
-        "price": 2.2,
+        "price": 2.37,
         "handicap": 19.5,
         "typeId": 4040,
         "renderingLayout": 2,
@@ -9908,7 +9842,7 @@
         "fullName": "Under"
       },
       "10937066706": {
-        "price": 1.36,
+        "price": 1.19,
         "typeId": 461,
         "renderingLayout": 4,
         "columnIndex": 0,
@@ -9918,7 +9852,7 @@
         "fullName": "Sebastian Serrano / Juan Sebastian Osorio"
       },
       "10937066707": {
-        "price": 2.8,
+        "price": 4,
         "typeId": 462,
         "renderingLayout": 4,
         "columnIndex": 1,
@@ -9927,28 +9861,28 @@
         "name": "Brandon Perez / Lorenzo Claverie",
         "fullName": "Brandon Perez / Lorenzo Claverie"
       },
-      "10937066742": {
+      "10937071191": {
         "price": 1.53,
         "typeId": 3865,
         "renderingLayout": 2,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10937066742,
+        "id": 10937071191,
         "name": "Sebastian Serrano / Juan Sebastian Osorio",
         "fullName": "Sebastian Serrano / Juan Sebastian Osorio"
       },
-      "10937066743": {
+      "10937071192": {
         "price": 2.1,
         "typeId": 3866,
         "renderingLayout": 2,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10937066743,
+        "id": 10937071192,
         "name": "Brandon Perez / Lorenzo Claverie",
         "fullName": "Brandon Perez / Lorenzo Claverie"
       },
       "10936883296": {
-        "price": 2.95,
+        "price": 4.1,
         "typeId": 4339,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -9958,7 +9892,7 @@
         "fullName": "Dalibor Velky Jr"
       },
       "10936883297": {
-        "price": 1.35,
+        "price": 1.2,
         "typeId": 4340,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -9968,7 +9902,7 @@
         "fullName": "Laurent Lasota"
       },
       "10937069401": {
-        "price": 2.3,
+        "price": 3.95,
         "typeId": 4261,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -9978,7 +9912,7 @@
         "fullName": "Dalibor Velky Jr"
       },
       "10937069402": {
-        "price": 1.53,
+        "price": 1.2,
         "typeId": 4262,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -9987,82 +9921,82 @@
         "name": "Laurent Lasota",
         "fullName": "Laurent Lasota"
       },
-      "10937064885": {
-        "price": 1.88,
-        "handicap": 77.5,
+      "10937070982": {
+        "price": 1.85,
+        "handicap": 73.5,
         "typeId": 4257,
         "renderingLayout": 2,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10937064885,
-        "name": "Over 77.5",
+        "id": 10937070982,
+        "name": "Over 73.5",
         "fullName": "Over"
       },
-      "10937064886": {
-        "price": 1.83,
-        "handicap": 77.5,
+      "10937070983": {
+        "price": 1.87,
+        "handicap": 73.5,
         "typeId": 4258,
         "renderingLayout": 2,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10937064886,
-        "name": "Under 77.5",
+        "id": 10937070983,
+        "name": "Under 73.5",
         "fullName": "Under"
       },
-      "10937069951": {
-        "price": 1.75,
+      "10937071146": {
+        "price": 1.78,
         "typeId": 33,
         "renderingLayout": 3,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10937069951,
+        "id": 10937071146,
         "name": "S.L. Benfica (JKey) (Esports)",
         "fullName": "S.L. Benfica (JKey) (Esports)"
       },
-      "10937069952": {
-        "price": 12,
+      "10937071147": {
+        "price": 9.25,
         "typeId": 34,
         "renderingLayout": 3,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10937069952,
+        "id": 10937071147,
         "name": "No Score",
         "fullName": "No Score"
       },
-      "10937069953": {
-        "price": 2.12,
+      "10937071148": {
+        "price": 2.18,
         "typeId": 35,
         "renderingLayout": 3,
         "columnIndex": 2,
         "displayOrder": 3,
-        "id": 10937069953,
+        "id": 10937071148,
         "name": "Sporting CP (RossFCDK) (Esports)",
         "fullName": "Sporting CP (RossFCDK) (Esports)"
       },
-      "10937065911": {
-        "price": 1.75,
-        "handicap": 6.5,
+      "10937070858": {
+        "price": 2.15,
+        "handicap": 8.5,
         "typeId": 39,
         "renderingLayout": 2,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10937065911,
-        "name": "Over 6.5",
+        "id": 10937070858,
+        "name": "Over 8.5",
         "fullName": "Over"
       },
-      "10937065912": {
-        "price": 1.93,
-        "handicap": 6.5,
+      "10937070859": {
+        "price": 1.6,
+        "handicap": 8.5,
         "typeId": 40,
         "renderingLayout": 2,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10937065912,
-        "name": "Under 6.5",
+        "id": 10937070859,
+        "name": "Under 8.5",
         "fullName": "Under"
       },
       "10931383730": {
-        "price": 9.25,
+        "price": 11,
         "typeId": 1,
         "renderingLayout": 4,
         "columnIndex": 0,
@@ -10072,7 +10006,7 @@
         "fullName": "S.L. Benfica (JKey) (Esports)"
       },
       "10931383731": {
-        "price": 4.85,
+        "price": 5,
         "typeId": 2,
         "renderingLayout": 4,
         "columnIndex": 1,
@@ -10082,7 +10016,7 @@
         "fullName": "Draw"
       },
       "10931383732": {
-        "price": 1.23,
+        "price": 1.19,
         "typeId": 3,
         "renderingLayout": 4,
         "columnIndex": 2,
@@ -10092,7 +10026,7 @@
         "fullName": "Sporting CP (RossFCDK) (Esports)"
       },
       "10937024040": {
-        "price": 2,
+        "price": 2.42,
         "typeId": 4339,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10102,7 +10036,7 @@
         "fullName": "Jirasek Martin"
       },
       "10937024041": {
-        "price": 1.72,
+        "price": 1.5,
         "typeId": 4340,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10112,7 +10046,7 @@
         "fullName": "Stanislav Kafka"
       },
       "10937069447": {
-        "price": 1.23,
+        "price": 1.55,
         "typeId": 4261,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10122,7 +10056,7 @@
         "fullName": "Jirasek Martin"
       },
       "10937069448": {
-        "price": 3.6,
+        "price": 2.27,
         "typeId": 4262,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10131,30 +10065,30 @@
         "name": "Stanislav Kafka",
         "fullName": "Stanislav Kafka"
       },
-      "10937069137": {
+      "10937068398": {
         "price": 1.85,
-        "handicap": 79.5,
+        "handicap": 78.5,
         "typeId": 4257,
         "renderingLayout": 2,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10937069137,
-        "name": "Over 79.5",
+        "id": 10937068398,
+        "name": "Over 78.5",
         "fullName": "Over"
       },
-      "10937069138": {
-        "price": 1.85,
-        "handicap": 79.5,
+      "10937068399": {
+        "price": 1.87,
+        "handicap": 78.5,
         "typeId": 4258,
         "renderingLayout": 2,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10937069138,
-        "name": "Under 79.5",
+        "id": 10937068399,
+        "name": "Under 78.5",
         "fullName": "Under"
       },
       "10925482490": {
-        "price": 2.2,
+        "price": 2.22,
         "typeId": 455,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10174,7 +10108,7 @@
         "fullName": "William McEwan"
       },
       "10929611157": {
-        "price": 3.95,
+        "price": 4.1,
         "typeId": 4014,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10184,7 +10118,7 @@
         "fullName": "Fanming Meng"
       },
       "10929611158": {
-        "price": 1.2,
+        "price": 1.18,
         "typeId": 4015,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10194,7 +10128,7 @@
         "fullName": "William McEwan"
       },
       "10937051708": {
-        "price": 1.8,
+        "price": 1.78,
         "handicap": 22.5,
         "typeId": 4039,
         "renderingLayout": 2,
@@ -10205,7 +10139,7 @@
         "fullName": "Over"
       },
       "10937051709": {
-        "price": 1.83,
+        "price": 1.85,
         "handicap": 22.5,
         "typeId": 4040,
         "renderingLayout": 2,
@@ -10215,28 +10149,28 @@
         "name": "Under 22.5",
         "fullName": "Under"
       },
-      "10937068088": {
-        "price": 1.35,
+      "10937071253": {
+        "price": 2.75,
         "typeId": 461,
         "renderingLayout": 4,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10937068088,
+        "id": 10937071253,
         "name": "Fanming Meng",
         "fullName": "Fanming Meng"
       },
-      "10937068089": {
-        "price": 2.87,
+      "10937071254": {
+        "price": 1.38,
         "typeId": 462,
         "renderingLayout": 4,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10937068089,
+        "id": 10937071254,
         "name": "William McEwan",
         "fullName": "William McEwan"
       },
       "10936241184": {
-        "price": 1.78,
+        "price": 1.83,
         "typeId": 455,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10246,7 +10180,7 @@
         "fullName": "Gonzalo Zeitune"
       },
       "10936241185": {
-        "price": 1.88,
+        "price": 1.83,
         "typeId": 456,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10256,7 +10190,7 @@
         "fullName": "Andres Medus"
       },
       "10936241182": {
-        "price": 1.44,
+        "price": 1.45,
         "typeId": 4014,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10266,7 +10200,7 @@
         "fullName": "Gonzalo Zeitune"
       },
       "10936241183": {
-        "price": 2.52,
+        "price": 2.47,
         "typeId": 4015,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10276,7 +10210,7 @@
         "fullName": "Andres Medus"
       },
       "10937003314": {
-        "price": 1.78,
+        "price": 1.8,
         "handicap": 22.5,
         "typeId": 4039,
         "renderingLayout": 2,
@@ -10298,7 +10232,7 @@
         "fullName": "Under"
       },
       "10937035807": {
-        "price": 2.45,
+        "price": 2.47,
         "typeId": 461,
         "renderingLayout": 4,
         "columnIndex": 0,
@@ -10318,7 +10252,7 @@
         "fullName": "Andres Medus"
       },
       "10924545412": {
-        "price": 1.62,
+        "price": 2,
         "typeId": 455,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10328,7 +10262,7 @@
         "fullName": "Alvaro Guillen Meza"
       },
       "10924545413": {
-        "price": 2.07,
+        "price": 1.67,
         "typeId": 456,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10337,56 +10271,32 @@
         "name": "Stefan Horia Haita",
         "fullName": "Stefan Horia Haita"
       },
-      "10937002929": {
+      "10937001763": {
         "price": 1.83,
-        "handicap": 7.5,
+        "handicap": 5.5,
         "typeId": 449,
         "renderingLayout": 2,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10937002929,
-        "name": "Boston Celtics (LEGACY) +7.5",
+        "id": 10937001763,
+        "name": "Boston Celtics (LEGACY) +5.5",
         "fullName": "Boston Celtics (LEGACY)",
-        "shortName": "+7.5"
+        "shortName": "+5.5"
       },
-      "10937002930": {
+      "10937001764": {
         "price": 1.75,
-        "handicap": -7.5,
+        "handicap": -5.5,
         "typeId": 450,
         "renderingLayout": 2,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10937002930,
-        "name": "Los Angeles Lakers (AQUA) -7.5",
+        "id": 10937001764,
+        "name": "Los Angeles Lakers (AQUA) -5.5",
         "fullName": "Los Angeles Lakers (AQUA)",
-        "shortName": "-7.5"
-      },
-      "10937068273": {
-        "price": 1.88,
-        "handicap": 122.5,
-        "typeId": 451,
-        "renderingLayout": 2,
-        "columnIndex": 0,
-        "displayOrder": 1,
-        "id": 10937068273,
-        "name": "Over 122.5",
-        "fullName": "Over",
-        "shortName": "O 122.5"
-      },
-      "10937068274": {
-        "price": 1.72,
-        "handicap": 122.5,
-        "typeId": 452,
-        "renderingLayout": 2,
-        "columnIndex": 1,
-        "displayOrder": 2,
-        "id": 10937068274,
-        "name": "Under 122.5",
-        "fullName": "Under",
-        "shortName": "U 122.5"
+        "shortName": "-5.5"
       },
       "10937002162": {
-        "price": 3.65,
+        "price": 4.65,
         "typeId": 4339,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10396,7 +10306,7 @@
         "fullName": "Tomas Dousek"
       },
       "10937002163": {
-        "price": 1.24,
+        "price": 1.16,
         "typeId": 4340,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10406,7 +10316,7 @@
         "fullName": "Tadeas Zika"
       },
       "10937068175": {
-        "price": 1.9,
+        "price": 2.45,
         "typeId": 4261,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10416,7 +10326,7 @@
         "fullName": "Tomas Dousek"
       },
       "10937068176": {
-        "price": 1.78,
+        "price": 1.47,
         "typeId": 4262,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10425,8 +10335,90 @@
         "name": "Tadeas Zika",
         "fullName": "Tadeas Zika"
       },
+      "10936833329": {
+        "price": 1.95,
+        "handicap": 2.5,
+        "typeId": 39,
+        "renderingLayout": 2,
+        "columnIndex": 0,
+        "displayOrder": 1,
+        "id": 10936833329,
+        "name": "Over 2.5",
+        "fullName": "Over"
+      },
+      "10936833330": {
+        "price": 1.7,
+        "handicap": 2.5,
+        "typeId": 40,
+        "renderingLayout": 2,
+        "columnIndex": 1,
+        "displayOrder": 2,
+        "id": 10936833330,
+        "name": "Under 2.5",
+        "fullName": "Under"
+      },
+      "10928099452": {
+        "price": 2.05,
+        "typeId": 33,
+        "renderingLayout": 2,
+        "columnIndex": 0,
+        "displayOrder": 1,
+        "id": 10928099452,
+        "name": "Borussia Dortmund (King) (Esports)",
+        "fullName": "Borussia Dortmund (King) (Esports)"
+      },
+      "10928099453": {
+        "price": 10,
+        "typeId": 34,
+        "renderingLayout": 2,
+        "columnIndex": 1,
+        "displayOrder": 2,
+        "id": 10928099453,
+        "name": "No Score",
+        "fullName": "No Score"
+      },
+      "10928099454": {
+        "price": 1.85,
+        "typeId": 35,
+        "renderingLayout": 2,
+        "columnIndex": 0,
+        "displayOrder": 3,
+        "id": 10928099454,
+        "name": "SSC Napoli (Jose) (Esports)",
+        "fullName": "SSC Napoli (Jose) (Esports)"
+      },
+      "10928099449": {
+        "price": 2.67,
+        "typeId": 1,
+        "renderingLayout": 4,
+        "columnIndex": 0,
+        "displayOrder": 1,
+        "id": 10928099449,
+        "name": "1",
+        "fullName": "Borussia Dortmund (King) (Esports)"
+      },
+      "10928099450": {
+        "price": 3.3,
+        "typeId": 2,
+        "renderingLayout": 4,
+        "columnIndex": 1,
+        "displayOrder": 2,
+        "id": 10928099450,
+        "name": "X",
+        "fullName": "Draw"
+      },
+      "10928099451": {
+        "price": 2.25,
+        "typeId": 3,
+        "renderingLayout": 4,
+        "columnIndex": 2,
+        "displayOrder": 3,
+        "id": 10928099451,
+        "name": "2",
+        "fullName": "SSC Napoli (Jose) (Esports)"
+      },
       "10872699506": {
-        "price": 1.55,
+        "price": 1.67,
         "typeId": 2530,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10436,7 +10428,7 @@
         "fullName": "Fluminense (W)"
       },
       "10872699505": {
-        "price": 2.3,
+        "price": 2.07,
         "typeId": 2529,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10446,7 +10438,7 @@
         "fullName": "Pinheiros (W)"
       },
       "10907906413": {
-        "price": 1.31,
+        "price": 1.45,
         "typeId": 2615,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10456,7 +10448,7 @@
         "fullName": "Fluminense (W)"
       },
       "10907906414": {
-        "price": 3.2,
+        "price": 2.57,
         "typeId": 2616,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10490,7 +10482,7 @@
         "shortName": "U 183.5"
       },
       "10936241266": {
-        "price": 3.6,
+        "price": 3.85,
         "typeId": 455,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10500,7 +10492,7 @@
         "fullName": "Bruno Kokot"
       },
       "10936241267": {
-        "price": 1.23,
+        "price": 1.2,
         "typeId": 456,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10510,7 +10502,7 @@
         "fullName": "Mateo Carballo"
       },
       "10936970494": {
-        "price": 2.27,
+        "price": 2.45,
         "typeId": 4014,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10520,7 +10512,7 @@
         "fullName": "Bruno Kokot"
       },
       "10936970495": {
-        "price": 1.53,
+        "price": 1.45,
         "typeId": 4015,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10549,28 +10541,6 @@
         "name": "Ivan Fashchevskyi",
         "fullName": "Ivan Fashchevskyi"
       },
-      "10937070134": {
-        "price": 1.82,
-        "handicap": 76.5,
-        "typeId": 4257,
-        "renderingLayout": 2,
-        "columnIndex": 0,
-        "displayOrder": 1,
-        "id": 10937070134,
-        "name": "Over 76.5",
-        "fullName": "Over"
-      },
-      "10937070135": {
-        "price": 1.88,
-        "handicap": 76.5,
-        "typeId": 4258,
-        "renderingLayout": 2,
-        "columnIndex": 1,
-        "displayOrder": 2,
-        "id": 10937070135,
-        "name": "Under 76.5",
-        "fullName": "Under"
-      },
       "10930009626": {
         "price": 1.75,
         "typeId": 4339,
@@ -10591,8 +10561,30 @@
         "name": "Ivan Fashchevskyi",
         "fullName": "Ivan Fashchevskyi"
       },
+      "10937070196": {
+        "price": 1.88,
+        "handicap": 77.5,
+        "typeId": 4257,
+        "renderingLayout": 2,
+        "columnIndex": 0,
+        "displayOrder": 1,
+        "id": 10937070196,
+        "name": "Over 77.5",
+        "fullName": "Over"
+      },
+      "10937070197": {
+        "price": 1.82,
+        "handicap": 77.5,
+        "typeId": 4258,
+        "renderingLayout": 2,
+        "columnIndex": 1,
+        "displayOrder": 2,
+        "id": 10937070197,
+        "name": "Under 77.5",
+        "fullName": "Under"
+      },
       "10925496557": {
-        "price": 3.8,
+        "price": 2.82,
         "typeId": 455,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10602,7 +10594,7 @@
         "fullName": "Colson Wells"
       },
       "10925496558": {
-        "price": 1.21,
+        "price": 1.36,
         "typeId": 456,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10612,7 +10604,7 @@
         "fullName": "Lukas Palovic"
       },
       "10937064785": {
-        "price": 4.3,
+        "price": 3.65,
         "typeId": 461,
         "renderingLayout": 4,
         "columnIndex": 0,
@@ -10622,7 +10614,7 @@
         "fullName": "Colson Wells"
       },
       "10937064786": {
-        "price": 1.17,
+        "price": 1.22,
         "typeId": 462,
         "renderingLayout": 4,
         "columnIndex": 1,
@@ -10632,7 +10624,7 @@
         "fullName": "Lukas Palovic"
       },
       "10936879861": {
-        "price": 1.95,
+        "price": 1.9,
         "handicap": 25.5,
         "typeId": 4039,
         "renderingLayout": 2,
@@ -10643,7 +10635,7 @@
         "fullName": "Over"
       },
       "10936879862": {
-        "price": 1.7,
+        "price": 1.75,
         "handicap": 25.5,
         "typeId": 4040,
         "renderingLayout": 2,
@@ -10654,7 +10646,7 @@
         "fullName": "Under"
       },
       "10937069897": {
-        "price": 2.05,
+        "price": 2.12,
         "typeId": 33,
         "renderingLayout": 3,
         "columnIndex": 0,
@@ -10664,7 +10656,7 @@
         "fullName": "Porto (DangerDim77) (Esports)"
       },
       "10937069898": {
-        "price": 11.5,
+        "price": 7.9,
         "typeId": 34,
         "renderingLayout": 3,
         "columnIndex": 1,
@@ -10674,7 +10666,7 @@
         "fullName": "No Score"
       },
       "10937069899": {
-        "price": 1.8,
+        "price": 1.88,
         "typeId": 35,
         "renderingLayout": 3,
         "columnIndex": 2,
@@ -10684,7 +10676,7 @@
         "fullName": "Vitoria SC (Inquisitor) (Esports)"
       },
       "10937065919": {
-        "price": 1.83,
+        "price": 2.32,
         "handicap": 4.5,
         "typeId": 39,
         "renderingLayout": 2,
@@ -10695,7 +10687,7 @@
         "fullName": "Over"
       },
       "10937065921": {
-        "price": 1.85,
+        "price": 1.52,
         "handicap": 4.5,
         "typeId": 40,
         "renderingLayout": 2,
@@ -10706,7 +10698,7 @@
         "fullName": "Under"
       },
       "10931374520": {
-        "price": 1.26,
+        "price": 1.39,
         "typeId": 43,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10716,7 +10708,7 @@
         "fullName": "Yes"
       },
       "10931374521": {
-        "price": 3.25,
+        "price": 2.65,
         "typeId": 44,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10726,7 +10718,7 @@
         "fullName": "No"
       },
       "10931374527": {
-        "price": 12.5,
+        "price": 14.5,
         "typeId": 1,
         "renderingLayout": 4,
         "columnIndex": 0,
@@ -10736,7 +10728,7 @@
         "fullName": "Porto (DangerDim77) (Esports)"
       },
       "10931374528": {
-        "price": 6.7,
+        "price": 6.8,
         "typeId": 2,
         "renderingLayout": 4,
         "columnIndex": 1,
@@ -10746,7 +10738,7 @@
         "fullName": "Draw"
       },
       "10931374529": {
-        "price": 1.11,
+        "price": 1.1,
         "typeId": 3,
         "renderingLayout": 4,
         "columnIndex": 2,
@@ -10756,7 +10748,7 @@
         "fullName": "Vitoria SC (Inquisitor) (Esports)"
       },
       "10932875635": {
-        "price": 5.7,
+        "price": 6.1,
         "typeId": 43,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10766,7 +10758,7 @@
         "fullName": "Yes"
       },
       "10932875636": {
-        "price": 1.1,
+        "price": 1.08,
         "typeId": 44,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10786,7 +10778,7 @@
         "fullName": "CD Olimpia II"
       },
       "10936930860": {
-        "price": 6.5,
+        "price": 6.3,
         "typeId": 34,
         "renderingLayout": 3,
         "columnIndex": 1,
@@ -10796,7 +10788,7 @@
         "fullName": "No Score"
       },
       "10936930861": {
-        "price": 10.75,
+        "price": 11.75,
         "typeId": 35,
         "renderingLayout": 3,
         "columnIndex": 2,
@@ -10806,7 +10798,7 @@
         "fullName": "Estrella Roja II"
       },
       "10936765422": {
-        "price": 2.35,
+        "price": 2.4,
         "handicap": 6.5,
         "typeId": 39,
         "renderingLayout": 2,
@@ -10827,38 +10819,90 @@
         "name": "Under 6.5",
         "fullName": "Under"
       },
-      "10937069379": {
-        "price": 3.3,
-        "typeId": 33,
-        "renderingLayout": 3,
+      "10936839532": {
+        "price": 1.7,
+        "handicap": 4.5,
+        "typeId": 39,
+        "renderingLayout": 2,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10937069379,
-        "name": "France (CASTLE) (Esports)",
-        "fullName": "France (CASTLE) (Esports)"
+        "id": 10936839532,
+        "name": "Over 4.5",
+        "fullName": "Over"
       },
-      "10937069380": {
-        "price": 2,
-        "typeId": 34,
-        "renderingLayout": 3,
+      "10936839533": {
+        "price": 1.98,
+        "handicap": 4.5,
+        "typeId": 40,
+        "renderingLayout": 2,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10937069380,
+        "id": 10936839533,
+        "name": "Under 4.5",
+        "fullName": "Under"
+      },
+      "10928167100": {
+        "price": 1.8,
+        "typeId": 33,
+        "renderingLayout": 2,
+        "columnIndex": 0,
+        "displayOrder": 1,
+        "id": 10928167100,
+        "name": "Real Madrid (Habibi) (Esports)",
+        "fullName": "Real Madrid (Habibi) (Esports)"
+      },
+      "10928167101": {
+        "price": 100,
+        "typeId": 34,
+        "renderingLayout": 2,
+        "columnIndex": 1,
+        "displayOrder": 2,
+        "id": 10928167101,
         "name": "No Score",
         "fullName": "No Score"
       },
-      "10937069381": {
-        "price": 3.05,
+      "10928167102": {
+        "price": 1.78,
         "typeId": 35,
-        "renderingLayout": 3,
+        "renderingLayout": 2,
+        "columnIndex": 0,
+        "displayOrder": 3,
+        "id": 10928167102,
+        "name": "Lille OSC (Fred) (Esports)",
+        "fullName": "Lille OSC (Fred) (Esports)"
+      },
+      "10928167097": {
+        "price": 2.27,
+        "typeId": 1,
+        "renderingLayout": 4,
+        "columnIndex": 0,
+        "displayOrder": 1,
+        "id": 10928167097,
+        "name": "1",
+        "fullName": "Real Madrid (Habibi) (Esports)"
+      },
+      "10928167098": {
+        "price": 4.45,
+        "typeId": 2,
+        "renderingLayout": 4,
+        "columnIndex": 1,
+        "displayOrder": 2,
+        "id": 10928167098,
+        "name": "X",
+        "fullName": "Draw"
+      },
+      "10928167099": {
+        "price": 2.18,
+        "typeId": 3,
+        "renderingLayout": 4,
         "columnIndex": 2,
         "displayOrder": 3,
-        "id": 10937069381,
-        "name": "Spain (AGENT) (Esports)",
-        "fullName": "Spain (AGENT) (Esports)"
+        "id": 10928167099,
+        "name": "2",
+        "fullName": "Lille OSC (Fred) (Esports)"
       },
       "10925490805": {
-        "price": 1.82,
+        "price": 1.85,
         "typeId": 455,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10868,7 +10912,7 @@
         "fullName": "Zoe Hammond"
       },
       "10925490806": {
-        "price": 1.85,
+        "price": 1.83,
         "typeId": 456,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10878,7 +10922,7 @@
         "fullName": "Valeriia Krokhotina"
       },
       "10928678349": {
-        "price": 3.25,
+        "price": 4.2,
         "typeId": 4014,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10888,7 +10932,7 @@
         "fullName": "Zoe Hammond"
       },
       "10928678350": {
-        "price": 1.28,
+        "price": 1.17,
         "typeId": 4015,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10898,7 +10942,7 @@
         "fullName": "Valeriia Krokhotina"
       },
       "10937064803": {
-        "price": 1.42,
+        "price": 1.38,
         "typeId": 461,
         "renderingLayout": 4,
         "columnIndex": 0,
@@ -10908,7 +10952,7 @@
         "fullName": "Zoe Hammond"
       },
       "10937064804": {
-        "price": 2.6,
+        "price": 2.75,
         "typeId": 462,
         "renderingLayout": 4,
         "columnIndex": 1,
@@ -10918,7 +10962,7 @@
         "fullName": "Valeriia Krokhotina"
       },
       "10937053557": {
-        "price": 1.85,
+        "price": 1.78,
         "handicap": 24.5,
         "typeId": 4039,
         "renderingLayout": 2,
@@ -10929,7 +10973,7 @@
         "fullName": "Over"
       },
       "10937053558": {
-        "price": 1.78,
+        "price": 1.85,
         "handicap": 24.5,
         "typeId": 4040,
         "renderingLayout": 2,
@@ -10939,8 +10983,90 @@
         "name": "Under 24.5",
         "fullName": "Under"
       },
+      "10936833361": {
+        "price": 1.85,
+        "handicap": 4.5,
+        "typeId": 39,
+        "renderingLayout": 2,
+        "columnIndex": 0,
+        "displayOrder": 1,
+        "id": 10936833361,
+        "name": "Over 4.5",
+        "fullName": "Over"
+      },
+      "10936833362": {
+        "price": 1.78,
+        "handicap": 4.5,
+        "typeId": 40,
+        "renderingLayout": 2,
+        "columnIndex": 1,
+        "displayOrder": 2,
+        "id": 10936833362,
+        "name": "Under 4.5",
+        "fullName": "Under"
+      },
+      "10928116503": {
+        "price": 1.85,
+        "typeId": 33,
+        "renderingLayout": 2,
+        "columnIndex": 0,
+        "displayOrder": 1,
+        "id": 10928116503,
+        "name": "Stade Rennais (Walnut) (Esports)",
+        "fullName": "Stade Rennais (Walnut) (Esports)"
+      },
+      "10928116504": {
+        "price": 80,
+        "typeId": 34,
+        "renderingLayout": 2,
+        "columnIndex": 1,
+        "displayOrder": 2,
+        "id": 10928116504,
+        "name": "No Score",
+        "fullName": "No Score"
+      },
+      "10928116505": {
+        "price": 1.72,
+        "typeId": 35,
+        "renderingLayout": 2,
+        "columnIndex": 0,
+        "displayOrder": 3,
+        "id": 10928116505,
+        "name": "TSG 1899 Hoffenheim (Kenzo) (Esports)",
+        "fullName": "TSG 1899 Hoffenheim (Kenzo) (Esports)"
+      },
+      "10928116500": {
+        "price": 2.42,
+        "typeId": 1,
+        "renderingLayout": 4,
+        "columnIndex": 0,
+        "displayOrder": 1,
+        "id": 10928116500,
+        "name": "1",
+        "fullName": "Stade Rennais (Walnut) (Esports)"
+      },
+      "10928116501": {
+        "price": 4.35,
+        "typeId": 2,
+        "renderingLayout": 4,
+        "columnIndex": 1,
+        "displayOrder": 2,
+        "id": 10928116501,
+        "name": "X",
+        "fullName": "Draw"
+      },
+      "10928116502": {
+        "price": 2.1,
+        "typeId": 3,
+        "renderingLayout": 4,
+        "columnIndex": 2,
+        "displayOrder": 3,
+        "id": 10928116502,
+        "name": "2",
+        "fullName": "TSG 1899 Hoffenheim (Kenzo) (Esports)"
+      },
       "10936241330": {
-        "price": 3.75,
+        "price": 5,
         "typeId": 455,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10950,7 +11076,7 @@
         "fullName": "Sergio Monges"
       },
       "10936241331": {
-        "price": 1.21,
+        "price": 1.12,
         "typeId": 456,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -10959,28 +11085,8 @@
         "name": "Diego Giraldo",
         "fullName": "Diego Giraldo"
       },
-      "10937003553": {
-        "price": 2.67,
-        "typeId": 461,
-        "renderingLayout": 4,
-        "columnIndex": 0,
-        "displayOrder": 1,
-        "id": 10937003553,
-        "name": "Sergio Monges",
-        "fullName": "Sergio Monges"
-      },
-      "10937003554": {
-        "price": 1.39,
-        "typeId": 462,
-        "renderingLayout": 4,
-        "columnIndex": 1,
-        "displayOrder": 2,
-        "id": 10937003554,
-        "name": "Diego Giraldo",
-        "fullName": "Diego Giraldo"
-      },
       "10936752424": {
-        "price": 2.72,
+        "price": 2.85,
         "typeId": 4014,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -10990,7 +11096,7 @@
         "fullName": "Sergio Monges"
       },
       "10936752425": {
-        "price": 1.38,
+        "price": 1.34,
         "typeId": 4015,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -11000,7 +11106,7 @@
         "fullName": "Diego Giraldo"
       },
       "10936936186": {
-        "price": 1.6,
+        "price": 1.91,
         "handicap": 21.5,
         "typeId": 4039,
         "renderingLayout": 2,
@@ -11011,7 +11117,7 @@
         "fullName": "Over"
       },
       "10936936187": {
-        "price": 2,
+        "price": 1.67,
         "handicap": 21.5,
         "typeId": 4040,
         "renderingLayout": 2,
@@ -11021,8 +11127,28 @@
         "name": "Under 21.5",
         "fullName": "Under"
       },
+      "10937071199": {
+        "price": 1.6,
+        "typeId": 461,
+        "renderingLayout": 4,
+        "columnIndex": 0,
+        "displayOrder": 1,
+        "id": 10937071199,
+        "name": "Sergio Monges",
+        "fullName": "Sergio Monges"
+      },
+      "10937071200": {
+        "price": 2.15,
+        "typeId": 462,
+        "renderingLayout": 4,
+        "columnIndex": 1,
+        "displayOrder": 2,
+        "id": 10937071200,
+        "name": "Diego Giraldo",
+        "fullName": "Diego Giraldo"
+      },
       "10937069431": {
-        "price": 1.57,
+        "price": 1.04,
         "typeId": 4261,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -11032,7 +11158,7 @@
         "fullName": "Jaroslaw Rolak"
       },
       "10937069432": {
-        "price": 2.18,
+        "price": 7.2,
         "typeId": 4262,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -11144,7 +11270,7 @@
         "fullName": "12"
       },
       "10929296037": {
-        "price": 1.015,
+        "price": 1.01,
         "typeId": 1,
         "renderingLayout": 4,
         "columnIndex": 0,
@@ -11154,7 +11280,7 @@
         "fullName": "Deportes Tolima U19"
       },
       "10929296038": {
-        "price": 8.5,
+        "price": 9,
         "typeId": 2,
         "renderingLayout": 4,
         "columnIndex": 1,
@@ -11164,7 +11290,7 @@
         "fullName": "Draw"
       },
       "10929296039": {
-        "price": 110,
+        "price": 120,
         "typeId": 3,
         "renderingLayout": 4,
         "columnIndex": 2,
@@ -11174,7 +11300,7 @@
         "fullName": "Llaneros FC U19"
       },
       "10936697552": {
-        "price": 10.25,
+        "price": 12,
         "typeId": 33,
         "renderingLayout": 3,
         "columnIndex": 0,
@@ -11184,7 +11310,7 @@
         "fullName": "Deportes Tolima U19"
       },
       "10936697553": {
-        "price": 1.04,
+        "price": 1.025,
         "typeId": 34,
         "renderingLayout": 3,
         "columnIndex": 1,
@@ -11194,7 +11320,7 @@
         "fullName": "No Score"
       },
       "10936697554": {
-        "price": 14.5,
+        "price": 17,
         "typeId": 35,
         "renderingLayout": 3,
         "columnIndex": 2,
@@ -11204,7 +11330,7 @@
         "fullName": "Llaneros FC U19"
       },
       "10936638392": {
-        "price": 7.4,
+        "price": 8.25,
         "handicap": 1.5,
         "typeId": 39,
         "renderingLayout": 2,
@@ -11215,7 +11341,7 @@
         "fullName": "Over"
       },
       "10936638393": {
-        "price": 1.04,
+        "price": 1.02,
         "handicap": 1.5,
         "typeId": 40,
         "renderingLayout": 2,
@@ -11317,76 +11443,8 @@
         "name": "Zbigniew Nocun",
         "fullName": "Zbigniew Nocun"
       },
-      "10937067887": {
-        "price": 1.025,
-        "typeId": 4261,
-        "renderingLayout": 2,
-        "columnIndex": 0,
-        "displayOrder": 1,
-        "id": 10937067887,
-        "name": "Zbynek Pagac",
-        "fullName": "Zbynek Pagac"
-      },
-      "10937067888": {
-        "price": 8.5,
-        "typeId": 4262,
-        "renderingLayout": 2,
-        "columnIndex": 1,
-        "displayOrder": 2,
-        "id": 10937067888,
-        "name": "Vladimir Adamczyk",
-        "fullName": "Vladimir Adamczyk"
-      },
-      "10937070575": {
-        "price": 1.75,
-        "handicap": 112.5,
-        "typeId": 451,
-        "renderingLayout": 2,
-        "columnIndex": 0,
-        "displayOrder": 1,
-        "id": 10937070575,
-        "name": "Over 112.5",
-        "fullName": "Over",
-        "shortName": "O 112.5"
-      },
-      "10937070576": {
-        "price": 1.85,
-        "handicap": 112.5,
-        "typeId": 452,
-        "renderingLayout": 2,
-        "columnIndex": 1,
-        "displayOrder": 2,
-        "id": 10937070576,
-        "name": "Under 112.5",
-        "fullName": "Under",
-        "shortName": "U 112.5"
-      },
-      "10937070750": {
-        "price": 1.82,
-        "handicap": -1.5,
-        "typeId": 449,
-        "renderingLayout": 2,
-        "columnIndex": 0,
-        "displayOrder": 1,
-        "id": 10937070750,
-        "name": "Chicago Bulls (BLADE) -1.5",
-        "fullName": "Chicago Bulls (BLADE)",
-        "shortName": "-1.5"
-      },
-      "10937070751": {
-        "price": 1.75,
-        "handicap": 1.5,
-        "typeId": 450,
-        "renderingLayout": 2,
-        "columnIndex": 1,
-        "displayOrder": 2,
-        "id": 10937070751,
-        "name": "Miami Heat (ULTIMATE) +1.5",
-        "fullName": "Miami Heat (ULTIMATE)",
-        "shortName": "+1.5"
-      },
       "10936752512": {
-        "price": 2.05,
+        "price": 1.47,
         "typeId": 4014,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -11396,7 +11454,7 @@
         "fullName": "Alberto Odiseo Alvarado Berrospi"
       },
       "10936752513": {
-        "price": 1.65,
+        "price": 2.42,
         "typeId": 4015,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -11406,7 +11464,7 @@
         "fullName": "Joaquin Sabina"
       },
       "10936241402": {
-        "price": 3.1,
+        "price": 2.15,
         "typeId": 455,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -11416,7 +11474,7 @@
         "fullName": "Alberto Odiseo Alvarado Berrospi"
       },
       "10936241403": {
-        "price": 1.3,
+        "price": 1.6,
         "typeId": 456,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -11425,152 +11483,152 @@
         "name": "Joaquin Sabina",
         "fullName": "Joaquin Sabina"
       },
-      "10937043593": {
-        "price": 1.57,
+      "10937070942": {
+        "price": 3.25,
         "typeId": 461,
         "renderingLayout": 4,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10937043593,
+        "id": 10937070942,
         "name": "Alberto Odiseo Alvarado Berrospi",
         "fullName": "Alberto Odiseo Alvarado Berrospi"
       },
-      "10937043594": {
-        "price": 2.22,
+      "10937070943": {
+        "price": 1.28,
         "typeId": 462,
         "renderingLayout": 4,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10937043594,
+        "id": 10937070943,
         "name": "Joaquin Sabina",
         "fullName": "Joaquin Sabina"
       },
-      "10936752592": {
-        "price": 1.8,
-        "handicap": 18.5,
+      "10936752969": {
+        "price": 1.88,
+        "handicap": 19.5,
         "typeId": 4039,
         "renderingLayout": 2,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10936752592,
-        "name": "Over 18.5",
+        "id": 10936752969,
+        "name": "Over 19.5",
         "fullName": "Over"
       },
-      "10936752593": {
-        "price": 1.78,
-        "handicap": 18.5,
+      "10936752970": {
+        "price": 1.7,
+        "handicap": 19.5,
         "typeId": 4040,
         "renderingLayout": 2,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10936752593,
-        "name": "Under 18.5",
+        "id": 10936752970,
+        "name": "Under 19.5",
         "fullName": "Under"
       },
-      "10936739455": {
-        "price": 2.24,
+      "10936844445": {
+        "price": 3.1,
         "typeId": 8264,
         "renderingLayout": 4,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10936739455,
+        "id": 10936844445,
         "name": "1",
-        "fullName": "Ecuador"
+        "fullName": "Amsterdam"
       },
-      "10936739456": {
-        "price": 3.25,
+      "10936844446": {
+        "price": 3.35,
         "typeId": 8265,
         "renderingLayout": 4,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10936739456,
+        "id": 10936844446,
         "name": "X",
         "fullName": "Draw"
       },
-      "10936739457": {
-        "price": 3.3,
+      "10936844447": {
+        "price": 2.29,
         "typeId": 8266,
         "renderingLayout": 4,
         "columnIndex": 2,
         "displayOrder": 3,
-        "id": 10936739457,
+        "id": 10936844447,
         "name": "2",
-        "fullName": "Jamaica"
+        "fullName": "City"
       },
-      "10936739685": {
-        "price": 2.58,
+      "10936845007": {
+        "price": 2.38,
         "handicap": 2.5,
         "typeId": 8274,
         "renderingLayout": 2,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10936739685,
+        "id": 10936845007,
         "name": "Over 2.5",
         "fullName": "Over"
       },
-      "10936739686": {
-        "price": 1.5,
+      "10936845008": {
+        "price": 1.58,
         "handicap": 2.5,
         "typeId": 8275,
         "renderingLayout": 2,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10936739686,
+        "id": 10936845008,
         "name": "Under 2.5",
         "fullName": "Under"
       },
-      "10936739453": {
-        "price": 2.2,
+      "10936844443": {
+        "price": 2.07,
         "typeId": 8267,
         "renderingLayout": 2,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10936739453,
+        "id": 10936844443,
         "name": "Yes",
         "fullName": "Yes"
       },
-      "10936739454": {
-        "price": 1.67,
+      "10936844444": {
+        "price": 1.75,
         "typeId": 8268,
         "renderingLayout": 2,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10936739454,
+        "id": 10936844444,
         "name": "No",
         "fullName": "No"
       },
-      "10936739450": {
-        "price": 1.3,
+      "10936844440": {
+        "price": 1.58,
         "typeId": 8271,
         "renderingLayout": 3,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10936739450,
+        "id": 10936844440,
         "name": "1X",
         "fullName": "1X"
       },
-      "10936739451": {
-        "price": 1.6,
+      "10936844441": {
+        "price": 1.33,
         "typeId": 8272,
         "renderingLayout": 3,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10936739451,
+        "id": 10936844441,
         "name": "X2",
         "fullName": "X2"
       },
-      "10936739452": {
-        "price": 1.31,
+      "10936844442": {
+        "price": 1.29,
         "typeId": 8273,
         "renderingLayout": 3,
         "columnIndex": 2,
         "displayOrder": 3,
-        "id": 10936739452,
+        "id": 10936844442,
         "name": "12",
         "fullName": "12"
       },
       "10894464535": {
-        "price": 1.6,
+        "price": 1.57,
         "typeId": 447,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -11580,7 +11638,7 @@
         "fullName": "Winthrop Eagles (W)"
       },
       "10894464536": {
-        "price": 2.15,
+        "price": 2.2,
         "typeId": 448,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -11590,7 +11648,7 @@
         "fullName": "Hampton Pirates (W)"
       },
       "10937069902": {
-        "price": 1.75,
+        "price": 1.78,
         "handicap": -2.5,
         "typeId": 449,
         "renderingLayout": 2,
@@ -11602,7 +11660,7 @@
         "shortName": "-2.5"
       },
       "10937069903": {
-        "price": 1.88,
+        "price": 1.87,
         "handicap": 2.5,
         "typeId": 450,
         "renderingLayout": 2,
@@ -11613,32 +11671,32 @@
         "fullName": "Hampton Pirates (W)",
         "shortName": "+2.5"
       },
-      "10937070776": {
+      "10937070705": {
         "price": 1.78,
-        "handicap": 120.5,
+        "handicap": 118.5,
         "typeId": 451,
         "renderingLayout": 2,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10937070776,
-        "name": "Over 120.5",
+        "id": 10937070705,
+        "name": "Over 118.5",
         "fullName": "Over",
-        "shortName": "O 120.5"
+        "shortName": "O 118.5"
       },
-      "10937070777": {
+      "10937070706": {
         "price": 1.87,
-        "handicap": 120.5,
+        "handicap": 118.5,
         "typeId": 452,
         "renderingLayout": 2,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10937070777,
-        "name": "Under 120.5",
+        "id": 10937070706,
+        "name": "Under 118.5",
         "fullName": "Under",
-        "shortName": "U 120.5"
+        "shortName": "U 118.5"
       },
       "10922167186": {
-        "price": 2.8,
+        "price": 2.77,
         "typeId": 455,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -11678,7 +11736,7 @@
         "fullName": "Joao Victor Couto Loureiro / Wilson Leite"
       },
       "10936827713": {
-        "price": 1.75,
+        "price": 1.6,
         "handicap": 22.5,
         "typeId": 4039,
         "renderingLayout": 2,
@@ -11689,7 +11747,7 @@
         "fullName": "Over"
       },
       "10936827714": {
-        "price": 1.93,
+        "price": 2.18,
         "handicap": 22.5,
         "typeId": 4040,
         "renderingLayout": 2,
@@ -11699,88 +11757,28 @@
         "name": "Under 22.5",
         "fullName": "Under"
       },
-      "10937054876": {
-        "price": 1.16,
+      "10937071017": {
+        "price": 4.15,
         "typeId": 461,
         "renderingLayout": 4,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10937054876,
+        "id": 10937071017,
         "name": "Milledge Cossu / Matias Soto",
         "fullName": "Milledge Cossu / Matias Soto"
       },
-      "10937054877": {
-        "price": 4.35,
+      "10937071019": {
+        "price": 1.18,
         "typeId": 462,
         "renderingLayout": 4,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10937054877,
+        "id": 10937071019,
         "name": "Joao Victor Couto Loureiro / Wilson Leite",
         "fullName": "Joao Victor Couto Loureiro / Wilson Leite"
       },
-      "10937070747": {
-        "price": 4.2,
-        "typeId": 33,
-        "renderingLayout": 3,
-        "columnIndex": 0,
-        "displayOrder": 1,
-        "id": 10937070747,
-        "name": "Spain (reddevil) (Esports)",
-        "fullName": "Spain (reddevil) (Esports)"
-      },
-      "10937070748": {
-        "price": 2.15,
-        "typeId": 34,
-        "renderingLayout": 3,
-        "columnIndex": 1,
-        "displayOrder": 2,
-        "id": 10937070748,
-        "name": "No Score",
-        "fullName": "No Score"
-      },
-      "10937070749": {
-        "price": 2.35,
-        "typeId": 35,
-        "renderingLayout": 3,
-        "columnIndex": 2,
-        "displayOrder": 3,
-        "id": 10937070749,
-        "name": "France (Grellz) (Esports)",
-        "fullName": "France (Grellz) (Esports)"
-      },
-      "10931368701": {
-        "price": 5,
-        "typeId": 1,
-        "renderingLayout": 4,
-        "columnIndex": 0,
-        "displayOrder": 1,
-        "id": 10931368701,
-        "name": "1",
-        "fullName": "Spain (reddevil) (Esports)"
-      },
-      "10931368702": {
-        "price": 1.85,
-        "typeId": 2,
-        "renderingLayout": 4,
-        "columnIndex": 1,
-        "displayOrder": 2,
-        "id": 10931368702,
-        "name": "X",
-        "fullName": "Draw"
-      },
-      "10931368703": {
-        "price": 2.57,
-        "typeId": 3,
-        "renderingLayout": 4,
-        "columnIndex": 2,
-        "displayOrder": 3,
-        "id": 10931368703,
-        "name": "2",
-        "fullName": "France (Grellz) (Esports)"
-      },
       "10926590217": {
-        "price": 4,
+        "price": 4.15,
         "typeId": 4339,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -11790,7 +11788,7 @@
         "fullName": "Michal Machelski"
       },
       "10926590218": {
-        "price": 1.2,
+        "price": 1.19,
         "typeId": 4340,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -11800,7 +11798,7 @@
         "fullName": "Miroslaw Lewczuk"
       },
       "10937069650": {
-        "price": 1.33,
+        "price": 1.37,
         "typeId": 4261,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -11810,7 +11808,7 @@
         "fullName": "Michal Machelski"
       },
       "10937069651": {
-        "price": 2.9,
+        "price": 2.7,
         "typeId": 4262,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -11900,7 +11898,7 @@
         "fullName": "CD Platense II"
       },
       "10919783630": {
-        "price": 2.12,
+        "price": 2.15,
         "typeId": 43,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -11910,7 +11908,7 @@
         "fullName": "Yes"
       },
       "10919783631": {
-        "price": 1.62,
+        "price": 1.6,
         "typeId": 44,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -11961,7 +11959,7 @@
         "fullName": "Over"
       },
       "10936751964": {
-        "price": 1.98,
+        "price": 1.95,
         "handicap": 2.5,
         "typeId": 40,
         "renderingLayout": 2,
@@ -11972,7 +11970,7 @@
         "fullName": "Under"
       },
       "10915781078": {
-        "price": 2.15,
+        "price": 2.22,
         "typeId": 455,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -11982,7 +11980,7 @@
         "fullName": "Charlie Camus"
       },
       "10915781079": {
-        "price": 1.6,
+        "price": 1.57,
         "typeId": 456,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -11992,7 +11990,7 @@
         "fullName": "Dmitry Kopilevich"
       },
       "10929611254": {
-        "price": 3.6,
+        "price": 4,
         "typeId": 4014,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -12002,7 +12000,7 @@
         "fullName": "Charlie Camus"
       },
       "10929611255": {
-        "price": 1.23,
+        "price": 1.19,
         "typeId": 4015,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -12012,7 +12010,7 @@
         "fullName": "Dmitry Kopilevich"
       },
       "10937069141": {
-        "price": 1.29,
+        "price": 1.27,
         "typeId": 461,
         "renderingLayout": 4,
         "columnIndex": 0,
@@ -12022,7 +12020,7 @@
         "fullName": "Charlie Camus"
       },
       "10937069142": {
-        "price": 3.15,
+        "price": 3.3,
         "typeId": 462,
         "renderingLayout": 4,
         "columnIndex": 1,
@@ -12032,7 +12030,7 @@
         "fullName": "Dmitry Kopilevich"
       },
       "10937064020": {
-        "price": 1.78,
+        "price": 1.75,
         "handicap": 22.5,
         "typeId": 4039,
         "renderingLayout": 2,
@@ -12043,7 +12041,7 @@
         "fullName": "Over"
       },
       "10937064021": {
-        "price": 1.87,
+        "price": 1.88,
         "handicap": 22.5,
         "typeId": 4040,
         "renderingLayout": 2,
@@ -12054,7 +12052,7 @@
         "fullName": "Under"
       },
       "10885891407": {
-        "price": 1.31,
+        "price": 1.33,
         "typeId": 1,
         "renderingLayout": 4,
         "columnIndex": 0,
@@ -12064,7 +12062,7 @@
         "fullName": "Waterhouse"
       },
       "10885891408": {
-        "price": 4.3,
+        "price": 4.4,
         "typeId": 2,
         "renderingLayout": 4,
         "columnIndex": 1,
@@ -12074,7 +12072,7 @@
         "fullName": "Draw"
       },
       "10885891409": {
-        "price": 8.75,
+        "price": 7.6,
         "typeId": 3,
         "renderingLayout": 4,
         "columnIndex": 2,
@@ -12084,7 +12082,7 @@
         "fullName": "Molynes United"
       },
       "10885891559": {
-        "price": 1.32,
+        "price": 1.33,
         "typeId": 33,
         "renderingLayout": 3,
         "columnIndex": 0,
@@ -12094,7 +12092,7 @@
         "fullName": "Waterhouse"
       },
       "10885891560": {
-        "price": 13.5,
+        "price": 14,
         "typeId": 34,
         "renderingLayout": 3,
         "columnIndex": 1,
@@ -12104,7 +12102,7 @@
         "fullName": "No Score"
       },
       "10885891561": {
-        "price": 3.55,
+        "price": 3.5,
         "typeId": 35,
         "renderingLayout": 3,
         "columnIndex": 2,
@@ -12114,7 +12112,7 @@
         "fullName": "Molynes United"
       },
       "10931847358": {
-        "price": 2.6,
+        "price": 2.57,
         "handicap": 1.5,
         "typeId": 41,
         "renderingLayout": 2,
@@ -12136,7 +12134,7 @@
         "fullName": "Under"
       },
       "10885891551": {
-        "price": 1.07,
+        "price": 1.08,
         "typeId": 28,
         "renderingLayout": 3,
         "columnIndex": 0,
@@ -12146,7 +12144,7 @@
         "fullName": "1X"
       },
       "10885891552": {
-        "price": 3.25,
+        "price": 3.15,
         "typeId": 29,
         "renderingLayout": 3,
         "columnIndex": 1,
@@ -12166,7 +12164,7 @@
         "fullName": "12"
       },
       "10885891554": {
-        "price": 1.8,
+        "price": 1.83,
         "typeId": 43,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -12176,7 +12174,7 @@
         "fullName": "Yes"
       },
       "10885891555": {
-        "price": 1.87,
+        "price": 1.83,
         "typeId": 44,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -12186,7 +12184,7 @@
         "fullName": "No"
       },
       "10885891549": {
-        "price": 1.06,
+        "price": 1.08,
         "typeId": 31,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -12196,7 +12194,7 @@
         "fullName": "Waterhouse"
       },
       "10885891550": {
-        "price": 6.8,
+        "price": 6.1,
         "typeId": 32,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -12206,7 +12204,7 @@
         "fullName": "Molynes United"
       },
       "10931847381": {
-        "price": 1.53,
+        "price": 1.55,
         "handicap": 2.5,
         "typeId": 39,
         "renderingLayout": 2,
@@ -12217,7 +12215,7 @@
         "fullName": "Over"
       },
       "10931847382": {
-        "price": 2.27,
+        "price": 2.25,
         "handicap": 2.5,
         "typeId": 40,
         "renderingLayout": 2,
@@ -12225,68 +12223,6 @@
         "displayOrder": 2,
         "id": 10931847382,
         "name": "Under 2.5",
-        "fullName": "Under"
-      },
-      "10930036628": {
-        "price": 1.02,
-        "typeId": 4339,
-        "renderingLayout": 2,
-        "columnIndex": 0,
-        "displayOrder": 1,
-        "id": 10930036628,
-        "name": "Eduard Buianov",
-        "fullName": "Eduard Buianov"
-      },
-      "10930036629": {
-        "price": 10,
-        "typeId": 4340,
-        "renderingLayout": 2,
-        "columnIndex": 1,
-        "displayOrder": 2,
-        "id": 10930036629,
-        "name": "Dmitri Goncharov",
-        "fullName": "Dmitri Goncharov"
-      },
-      "10937050932": {
-        "price": 1.23,
-        "typeId": 4261,
-        "renderingLayout": 2,
-        "columnIndex": 0,
-        "displayOrder": 1,
-        "id": 10937050932,
-        "name": "Eduard Buianov",
-        "fullName": "Eduard Buianov"
-      },
-      "10937050933": {
-        "price": 3.75,
-        "typeId": 4262,
-        "renderingLayout": 2,
-        "columnIndex": 1,
-        "displayOrder": 2,
-        "id": 10937050933,
-        "name": "Dmitri Goncharov",
-        "fullName": "Dmitri Goncharov"
-      },
-      "10937066799": {
-        "price": 1.82,
-        "handicap": 57.5,
-        "typeId": 4257,
-        "renderingLayout": 2,
-        "columnIndex": 0,
-        "displayOrder": 1,
-        "id": 10937066799,
-        "name": "Over 57.5",
-        "fullName": "Over"
-      },
-      "10937066800": {
-        "price": 1.88,
-        "handicap": 57.5,
-        "typeId": 4258,
-        "renderingLayout": 2,
-        "columnIndex": 1,
-        "displayOrder": 2,
-        "id": 10937066800,
-        "name": "Under 57.5",
         "fullName": "Under"
       },
       "10936621066": {
@@ -12392,7 +12328,7 @@
         "fullName": "12"
       },
       "10934334237": {
-        "price": 1.93,
+        "price": 1.75,
         "typeId": 4339,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -12402,7 +12338,7 @@
         "fullName": "Spartak Abalmaz"
       },
       "10934334238": {
-        "price": 1.78,
+        "price": 1.95,
         "typeId": 4340,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -12412,7 +12348,7 @@
         "fullName": "Dmytro Derevinskyi"
       },
       "10937063765": {
-        "price": 2.15,
+        "price": 1.8,
         "typeId": 4261,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -12422,7 +12358,7 @@
         "fullName": "Spartak Abalmaz"
       },
       "10937063766": {
-        "price": 1.62,
+        "price": 1.9,
         "typeId": 4262,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -12432,7 +12368,7 @@
         "fullName": "Dmytro Derevinskyi"
       },
       "10937069229": {
-        "price": 1.85,
+        "price": 1.82,
         "handicap": 82.5,
         "typeId": 4257,
         "renderingLayout": 2,
@@ -12443,7 +12379,7 @@
         "fullName": "Over"
       },
       "10937069230": {
-        "price": 1.85,
+        "price": 1.88,
         "handicap": 82.5,
         "typeId": 4258,
         "renderingLayout": 2,
@@ -12454,7 +12390,7 @@
         "fullName": "Under"
       },
       "10919783854": {
-        "price": 4.35,
+        "price": 4.5,
         "typeId": 1,
         "renderingLayout": 4,
         "columnIndex": 0,
@@ -12464,7 +12400,7 @@
         "fullName": "CD Choloma II"
       },
       "10919783855": {
-        "price": 2.87,
+        "price": 2.8,
         "typeId": 2,
         "renderingLayout": 4,
         "columnIndex": 1,
@@ -12474,7 +12410,7 @@
         "fullName": "Draw"
       },
       "10919783856": {
-        "price": 1.87,
+        "price": 1.88,
         "typeId": 3,
         "renderingLayout": 4,
         "columnIndex": 2,
@@ -12504,7 +12440,7 @@
         "fullName": "X2"
       },
       "10919783837": {
-        "price": 1.33,
+        "price": 1.35,
         "typeId": 30,
         "renderingLayout": 3,
         "columnIndex": 2,
@@ -12514,7 +12450,7 @@
         "fullName": "12"
       },
       "10919783833": {
-        "price": 3.1,
+        "price": 3.15,
         "typeId": 31,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -12524,7 +12460,7 @@
         "fullName": "CD Choloma II"
       },
       "10919783834": {
-        "price": 1.32,
+        "price": 1.31,
         "typeId": 32,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -12534,7 +12470,7 @@
         "fullName": "Real Espana II"
       },
       "10936862845": {
-        "price": 3.05,
+        "price": 3.15,
         "typeId": 33,
         "renderingLayout": 3,
         "columnIndex": 0,
@@ -12544,7 +12480,7 @@
         "fullName": "CD Choloma II"
       },
       "10936862846": {
-        "price": 4.85,
+        "price": 4.5,
         "typeId": 34,
         "renderingLayout": 3,
         "columnIndex": 1,
@@ -12554,7 +12490,7 @@
         "fullName": "No Score"
       },
       "10936862847": {
-        "price": 1.7,
+        "price": 1.72,
         "typeId": 35,
         "renderingLayout": 3,
         "columnIndex": 2,
@@ -12564,7 +12500,7 @@
         "fullName": "Real Espana II"
       },
       "10930230864": {
-        "price": 1.67,
+        "price": 1.78,
         "handicap": 3.5,
         "typeId": 39,
         "renderingLayout": 2,
@@ -12575,7 +12511,7 @@
         "fullName": "Over"
       },
       "10930230865": {
-        "price": 1.98,
+        "price": 1.87,
         "handicap": 3.5,
         "typeId": 40,
         "renderingLayout": 2,
@@ -12586,7 +12522,7 @@
         "fullName": "Under"
       },
       "10886570298": {
-        "price": 1.22,
+        "price": 1.34,
         "typeId": 2530,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -12596,7 +12532,7 @@
         "fullName": "SC Espinho (W) U21"
       },
       "10886570297": {
-        "price": 3.6,
+        "price": 2.8,
         "typeId": 2529,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -12606,7 +12542,7 @@
         "fullName": "CA Madalena (W) U21"
       },
       "10936977017": {
-        "price": 1.15,
+        "price": 1.3,
         "typeId": 2615,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -12616,7 +12552,7 @@
         "fullName": "SC Espinho (W) U21"
       },
       "10936977018": {
-        "price": 4.4,
+        "price": 3.05,
         "typeId": 2616,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -12625,77 +12561,77 @@
         "name": "CA Madalena (W) U21",
         "fullName": "CA Madalena (W) U21"
       },
-      "10936804623": {
-        "price": 1.82,
-        "handicap": 181.5,
+      "10936839530": {
+        "price": 1.8,
+        "handicap": 183.5,
         "typeId": 2680,
         "renderingLayout": 2,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10936804623,
-        "name": "Over 181.5",
+        "id": 10936839530,
+        "name": "Over 183.5",
         "fullName": "Over",
-        "shortName": "O 181.5"
+        "shortName": "O 183.5"
       },
-      "10936804624": {
-        "price": 1.82,
-        "handicap": 181.5,
+      "10936839531": {
+        "price": 1.85,
+        "handicap": 183.5,
         "typeId": 2681,
         "renderingLayout": 2,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10936804624,
-        "name": "Under 181.5",
+        "id": 10936839531,
+        "name": "Under 183.5",
         "fullName": "Under",
-        "shortName": "U 181.5"
+        "shortName": "U 183.5"
       },
-      "10937063467": {
-        "price": 1.75,
-        "handicap": 118.5,
-        "typeId": 451,
-        "renderingLayout": 2,
-        "columnIndex": 0,
-        "displayOrder": 1,
-        "id": 10937063467,
-        "name": "Over 118.5",
-        "fullName": "Over",
-        "shortName": "O 118.5"
-      },
-      "10937063468": {
-        "price": 1.85,
-        "handicap": 118.5,
-        "typeId": 452,
-        "renderingLayout": 2,
-        "columnIndex": 1,
-        "displayOrder": 2,
-        "id": 10937063468,
-        "name": "Under 118.5",
-        "fullName": "Under",
-        "shortName": "U 118.5"
-      },
-      "10937053850": {
-        "price": 1.87,
-        "handicap": 13.5,
+      "10937050675": {
+        "price": 1.83,
+        "handicap": 17.5,
         "typeId": 449,
         "renderingLayout": 2,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10937053850,
-        "name": "Real Madrid (MrKrab) (Esports) +13.5",
+        "id": 10937050675,
+        "name": "Real Madrid (MrKrab) (Esports) +17.5",
         "fullName": "Real Madrid (MrKrab) (Esports)",
-        "shortName": "+13.5"
+        "shortName": "+17.5"
       },
-      "10937053851": {
-        "price": 1.72,
-        "handicap": -13.5,
+      "10937050676": {
+        "price": 1.75,
+        "handicap": -17.5,
         "typeId": 450,
         "renderingLayout": 2,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10937053851,
-        "name": "Olympiacos (kouroukou) (Esports) -13.5",
+        "id": 10937050676,
+        "name": "Olympiacos (kouroukou) (Esports) -17.5",
         "fullName": "Olympiacos (kouroukou) (Esports)",
-        "shortName": "-13.5"
+        "shortName": "-17.5"
+      },
+      "10937051712": {
+        "price": 1.85,
+        "handicap": 120.5,
+        "typeId": 451,
+        "renderingLayout": 2,
+        "columnIndex": 0,
+        "displayOrder": 1,
+        "id": 10937051712,
+        "name": "Over 120.5",
+        "fullName": "Over",
+        "shortName": "O 120.5"
+      },
+      "10937051713": {
+        "price": 1.75,
+        "handicap": 120.5,
+        "typeId": 452,
+        "renderingLayout": 2,
+        "columnIndex": 1,
+        "displayOrder": 2,
+        "id": 10937051713,
+        "name": "Under 120.5",
+        "fullName": "Under",
+        "shortName": "U 120.5"
       },
       "10936738097": {
         "price": 2.49,
@@ -12800,7 +12736,7 @@
         "fullName": "12"
       },
       "10936917915": {
-        "price": 2.9,
+        "price": 3.4,
         "typeId": 4339,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -12810,7 +12746,7 @@
         "fullName": "Ivan Jemelka"
       },
       "10936917916": {
-        "price": 1.36,
+        "price": 1.27,
         "typeId": 4340,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -12820,7 +12756,7 @@
         "fullName": "Lukas Zustina"
       },
       "10937069689": {
-        "price": 2.55,
+        "price": 3.3,
         "typeId": 4261,
         "renderingLayout": 2,
         "columnIndex": 0,
@@ -12830,7 +12766,7 @@
         "fullName": "Ivan Jemelka"
       },
       "10937069690": {
-        "price": 1.44,
+        "price": 1.27,
         "typeId": 4262,
         "renderingLayout": 2,
         "columnIndex": 1,
@@ -12839,26 +12775,26 @@
         "name": "Lukas Zustina",
         "fullName": "Lukas Zustina"
       },
-      "10937068142": {
-        "price": 1.9,
-        "handicap": 78.5,
+      "10937066011": {
+        "price": 1.83,
+        "handicap": 76.5,
         "typeId": 4257,
         "renderingLayout": 2,
         "columnIndex": 0,
         "displayOrder": 1,
-        "id": 10937068142,
-        "name": "Over 78.5",
+        "id": 10937066011,
+        "name": "Over 76.5",
         "fullName": "Over"
       },
-      "10937068143": {
-        "price": 1.82,
-        "handicap": 78.5,
+      "10937066012": {
+        "price": 1.87,
+        "handicap": 76.5,
         "typeId": 4258,
         "renderingLayout": 2,
         "columnIndex": 1,
         "displayOrder": 2,
-        "id": 10937068143,
-        "name": "Under 78.5",
+        "id": 10937066012,
+        "name": "Under 76.5",
         "fullName": "Under"
       }
     }
